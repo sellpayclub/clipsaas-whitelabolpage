@@ -1,0 +1,6 @@
+{
+  "name": "Software de Cortes IA - Vitalício",
+  "description": "Página de vendas focada em conversão para software de cortes",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
