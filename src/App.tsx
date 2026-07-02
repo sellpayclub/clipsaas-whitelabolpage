@@ -1,9 +1,7 @@
-import { Check, CheckCircle2, ChevronRight, X, Video, AlertCircle, Play } from 'lucide-react';
-import { useState } from 'react';
+import { Check, CheckCircle2, ChevronRight, X, Video, AlertCircle } from 'lucide-react';
 
 export default function App() {
   const checkoutLink = "https://pay.cakto.com.br/367eedg_954117";
-  const [isPlaying, setIsPlaying] = useState(false);
 
   return (
     <div className="min-h-screen bg-gray-50 text-gray-900 font-sans selection:bg-indigo-500/30 pt-16">
@@ -46,21 +44,13 @@ export default function App() {
             <div className="absolute top-0 inset-x-0 h-7 sm:h-8 flex justify-center z-20 pointer-events-none">
               <div className="w-32 sm:w-40 h-7 sm:h-8 bg-gray-900 rounded-b-3xl"></div>
             </div>
-            
-            {!isPlaying && (
-              <div 
-                onClick={() => setIsPlaying(true)} 
-                className="absolute inset-0 z-30 bg-black/40 flex items-center justify-center cursor-pointer group"
-              >
-                <div className="w-20 h-20 bg-red-600 rounded-full flex items-center justify-center group-hover:scale-110 group-hover:bg-red-500 transition-all shadow-xl shadow-red-600/30">
-                  <Play className="w-10 h-10 text-white fill-white ml-2" />
-                </div>
-              </div>
-            )}
 
+            {/* Transparent overlay over the top portion to prevent clicking on channel name/title */}
+            <div className="absolute top-0 inset-x-0 h-24 z-10 bg-transparent"></div>
+            
             <iframe 
-              className={`w-full h-full rounded-[2.2rem] bg-black ${isPlaying ? 'pointer-events-none' : ''}`}
-              src={`https://www.youtube.com/embed/Tk3lH5JBorA?controls=0&modestbranding=1&rel=0&showinfo=0&iv_load_policy=3&disablekb=1&fs=0${isPlaying ? '&autoplay=1' : ''}`} 
+              className="w-full h-full rounded-[2.2rem] bg-black"
+              src="https://www.youtube.com/embed/Tk3lH5JBorA?controls=0&modestbranding=1&rel=0&showinfo=0&iv_load_policy=3&disablekb=1&fs=0&playsinline=1" 
               title="Demonstração do Software" 
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
               allowFullScreen
