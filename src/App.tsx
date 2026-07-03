@@ -86,7 +86,7 @@ export default function App() {
           </div>
 
           <p className="text-center text-lg md:text-xl text-gray-700 leading-relaxed max-w-3xl mx-auto font-medium">
-            Receba o código completo (White Label), instale em menos de 5 minutos com a aula passo a passo e seja dono do seu próprio software de cortes automáticos e <strong className="text-indigo-600 underline decoration-indigo-200 underline-offset-4">ILIMITADO!</strong>
+            Receba o acesso online imediato e o código completo (White Label), instale em menos de 5 minutos com a aula passo a passo e seja dono do seu próprio software de cortes automáticos <strong className="text-indigo-600 underline decoration-indigo-200 underline-offset-4">ILIMITADO!</strong>
           </p>
           
           <div className="grid sm:grid-cols-2 gap-4 max-w-3xl mx-auto pt-6">
@@ -105,10 +105,10 @@ export default function App() {
 
           <div className="bg-indigo-50 border border-indigo-100 p-6 rounded-2xl text-center space-y-2 max-w-3xl mx-auto">
             <p className="text-indigo-800 font-medium">
-              A única despesa é sua própria API da OpenAI (Custo: R$0,04 por minuto de vídeo).
+              Acesso online liberado na hora! Você também pode colocar sua própria chave API para uso em escala.
             </p>
             <p className="text-indigo-700 font-bold text-lg">
-              Você paga apenas pelo que usar!
+              Sem limites, sem surpresas!
             </p>
           </div>
         </section>
@@ -121,9 +121,9 @@ export default function App() {
             </h2>
             <ul className="space-y-5 text-gray-600 text-lg md:text-xl font-medium">
               <li className="flex items-center justify-center lg:justify-start gap-4"><Check className="text-green-500 w-6 h-6 shrink-0" /> Você compra uma única vez.</li>
+              <li className="flex items-center justify-center lg:justify-start gap-4"><Check className="text-green-500 w-6 h-6 shrink-0" /> Acesso online imediato.</li>
               <li className="flex items-center justify-center lg:justify-start gap-4"><Check className="text-green-500 w-6 h-6 shrink-0" /> Recebe o código completo.</li>
-              <li className="flex items-center justify-center lg:justify-start gap-4"><Check className="text-green-500 w-6 h-6 shrink-0" /> Instala em poucos minutos.</li>
-              <li className="flex items-center justify-center lg:justify-start gap-4"><Check className="text-green-500 w-6 h-6 shrink-0" /> Coloca sua própria API.</li>
+              <li className="flex items-center justify-center lg:justify-start gap-4"><Check className="text-green-500 w-6 h-6 shrink-0" /> Sua própria API.</li>
             </ul>
             <div className="bg-green-50 border border-green-200 rounded-2xl p-6 text-center lg:text-left shadow-sm">
               <p className="font-bold text-2xl text-green-800">
@@ -155,12 +155,11 @@ export default function App() {
 
         {/* USE CASES & FEATURES */}
         <section className="space-y-16">
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="grid sm:grid-cols-3 gap-4">
             {[
               "Use para criar conteúdo.",
               "Use para clientes.",
-              "Use na sua agência.",
-              "Ou até venda com sua própria marca e cobre assinaturas como eles fazem!"
+              "Use na sua agência."
             ].map((useCase, i) => (
               <div key={i} className="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 text-center font-bold text-gray-800 text-lg flex items-center justify-center">
                 {useCase}
@@ -202,14 +201,13 @@ export default function App() {
           <h3 className="text-3xl md:text-4xl font-bold mb-12 text-center tracking-tight">O que você recebe:</h3>
           <div className="grid sm:grid-cols-2 gap-x-8 gap-y-6 max-w-4xl mx-auto">
             {[
+              "Acesso ONLINE imediato ao software",
               "Código-fonte completo do aplicativo",
-              "Vídeo ensinando a instalar do zero",
-              "Configuração simples em menos de 5 minutos",
+              "Chave API própria",
               "Uso vitalício",
               "Pode modificar",
               "Pode personalizar",
-              "Pode vender como quiser",
-              "Funciona em qualquer computador."
+              "Funciona em qualquer computador ou celular"
             ].map((item, i) => (
               <div key={i} className="flex items-center gap-4">
                 <CheckCircle2 className="w-7 h-7 text-indigo-400 shrink-0" />
@@ -220,6 +218,7 @@ export default function App() {
           <div className="mt-12 bg-gray-800/50 p-8 rounded-3xl text-center border border-gray-700 max-w-3xl mx-auto">
             <p className="text-gray-300 text-xl font-medium leading-relaxed">
               Tudo pronto.<br className="hidden md:block"/> Mesmo quem nunca instalou um sistema consegue colocar para funcionar seguindo a aula em minutos!
+              <br className="hidden md:block"/> <span className="text-indigo-400 mt-2 block text-lg font-bold">(você também irá receber o LINK de acesso de uma versão já online, basta colocar sua chave API como vamos te ensinar).</span>
             </p>
           </div>
         </section>
@@ -230,9 +229,6 @@ export default function App() {
           
           <div className="space-y-4">
             <h2 className="text-4xl md:text-5xl font-black text-gray-900 tracking-tight">Oferta Especial</h2>
-            <p className="text-red-600 font-bold bg-red-50 inline-block px-5 py-2.5 rounded-full text-base uppercase tracking-wider">
-              Em vez de pagar R$ 100,00 TODOS OS MESES por uma assinatura..
-            </p>
           </div>
 
           <div className="py-8 space-y-4">
