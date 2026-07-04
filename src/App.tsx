@@ -86,7 +86,7 @@ export default function App() {
           </div>
 
           <p className="text-center text-lg md:text-xl text-gray-700 leading-relaxed max-w-3xl mx-auto font-medium">
-            Receba o acesso online imediato e o código completo (White Label), instale em menos de 5 minutos com a aula passo a passo e seja dono do seu próprio software de cortes automáticos <strong className="text-indigo-600 underline decoration-indigo-200 underline-offset-4">ILIMITADO!</strong>
+            Receba o acesso online imediato, 100% pronto para uso sem precisar instalar nada, e seja dono do seu próprio software de cortes automáticos <strong className="text-indigo-600 underline decoration-indigo-200 underline-offset-4">ILIMITADO!</strong>
           </p>
           
           <div className="grid sm:grid-cols-2 gap-4 max-w-3xl mx-auto pt-6">
@@ -113,6 +113,100 @@ export default function App() {
           </div>
         </section>
 
+        {/* COMPARISON TABLE - HOW COMPETITORS PROFIT */}
+        <section className="bg-gray-900 rounded-[2.5rem] p-8 md:p-14 shadow-2xl border border-gray-800 space-y-12 relative overflow-hidden">
+          <div className="absolute top-0 inset-x-0 h-2 bg-indigo-500"></div>
+          
+          <div className="text-center space-y-6 relative z-10">
+            <h2 className="text-3xl md:text-5xl font-black text-white tracking-tight">
+              Veja como os <span className="text-red-400">Concorrentes Lucram:</span>
+            </h2>
+            <div className="bg-gray-800/80 inline-block px-6 md:px-10 py-5 rounded-2xl border border-gray-700 max-w-3xl mx-auto shadow-inner">
+              <p className="text-lg md:text-xl text-gray-300 font-medium leading-relaxed">
+                Custo ORIGINAL de API de vídeo: <strong className="text-white bg-indigo-500/20 px-2 py-1 rounded">R$ 0,04 CENTAVOS POR MINUTO.</strong><br/>
+                <span className="text-red-400 font-black mt-3 block text-xl md:text-2xl">Eles te vendem uma MENSALIDADE E LUCRAM O DOBRO em cima do seu uso!</span>
+              </p>
+            </div>
+          </div>
+
+          <div className="space-y-8 relative z-10">
+            <h3 className="text-2xl font-black text-center text-gray-500 tracking-widest uppercase">Compare:</h3>
+            
+            <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+              {/* Competitor 1 */}
+              <div className="bg-red-950/30 border border-red-500/20 rounded-3xl p-8 text-center space-y-5 transition-transform hover:-translate-y-1">
+                <div className="w-16 h-16 bg-red-500/10 rounded-full flex items-center justify-center mx-auto">
+                  <X className="w-8 h-8 text-red-500" />
+                </div>
+                <div>
+                  <h4 className="text-2xl font-black text-white mb-1">REAL OFICIAL</h4>
+                  <p className="text-red-400 font-black text-3xl">R$99,90<span className="text-lg font-bold text-red-400/70">/mês</span></p>
+                </div>
+                <div className="bg-red-500/10 text-red-300 py-3 px-4 rounded-xl font-bold text-sm border border-red-500/20">
+                  Uso Limitado - 16 Horas de Vídeo/Mês
+                </div>
+              </div>
+
+              {/* Competitor 2 */}
+              <div className="bg-red-950/30 border border-red-500/20 rounded-3xl p-8 text-center space-y-5 transition-transform hover:-translate-y-1">
+                <div className="w-16 h-16 bg-red-500/10 rounded-full flex items-center justify-center mx-auto">
+                  <X className="w-8 h-8 text-red-500" />
+                </div>
+                <div>
+                  <h4 className="text-2xl font-black text-white mb-1">OPUSCLIP</h4>
+                  <p className="text-red-400 font-black text-3xl">$ 29 USD<span className="text-lg font-bold text-red-400/70">/mês</span></p>
+                </div>
+                <div className="bg-red-500/10 text-red-300 py-3 px-4 rounded-xl font-bold text-sm border border-red-500/20">
+                  Uso Limitado a 300 Minutos/Mês
+                </div>
+              </div>
+
+              {/* Competitor 3 */}
+              <div className="bg-gray-800/50 border border-gray-700 rounded-3xl p-8 text-center space-y-5 flex flex-col justify-center transition-transform hover:-translate-y-1">
+                 <div className="w-16 h-16 bg-gray-700/50 rounded-full flex items-center justify-center mx-auto">
+                  <X className="w-8 h-8 text-gray-400" />
+                </div>
+                <div>
+                  <h4 className="text-2xl font-black text-gray-300 mb-3">OUTRAS</h4>
+                  <p className="text-gray-400 font-bold text-sm uppercase tracking-wide">TODAS LIMITADAS E COBRAM MENSALIDADES!</p>
+                </div>
+              </div>
+            </div>
+
+            {/* Own Product */}
+            <div className="bg-gradient-to-b from-indigo-600 to-indigo-900 rounded-[2rem] p-8 md:p-10 max-w-4xl mx-auto text-center space-y-8 shadow-2xl border-2 border-indigo-400/50 relative mt-12">
+              <div className="absolute -top-5 inset-x-0 flex justify-center">
+                <span className="bg-green-400 text-green-950 font-black text-sm uppercase tracking-widest py-2 px-6 rounded-full shadow-lg border-2 border-green-300">
+                  A Melhor Escolha
+                </span>
+              </div>
+              
+              <h4 className="text-3xl md:text-4xl font-black text-white pt-4">SEU PRÓPRIO CLIPSAAS:</h4>
+              
+              <div className="flex flex-col md:flex-row items-center justify-center gap-6 md:gap-10 text-white">
+                <div className="text-center bg-white/10 p-6 rounded-3xl border border-white/10 w-full md:w-auto">
+                  <span className="text-5xl md:text-6xl font-black text-green-400 tracking-tighter">R$ 29,90</span>
+                  <p className="font-bold text-indigo-200 mt-2 uppercase tracking-widest text-sm">(Pagamento Único)</p>
+                </div>
+                
+                <div className="text-5xl font-light text-indigo-400 hidden md:block">+</div>
+                <div className="text-3xl font-bold text-indigo-300 md:hidden">+</div>
+                
+                <div className="text-center bg-white/10 p-6 rounded-3xl border border-white/10 w-full md:w-auto">
+                  <span className="text-4xl md:text-5xl font-black tracking-tighter">R$ 0,04</span>
+                  <p className="font-bold text-indigo-200 mt-2 uppercase tracking-widest text-sm">por Minuto</p>
+                </div>
+              </div>
+              
+              <div className="bg-indigo-950/60 p-5 rounded-2xl border border-indigo-500/30 max-w-2xl mx-auto">
+                <p className="text-indigo-100 font-medium text-base md:text-lg">
+                  Custo de API OpenAI. <strong className="text-white">Você mesmo usa sua própria API, não lucramos com seu uso.</strong>
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* MOBILE VIDEO & OWNERSHIP */}
         <section className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           <div className="space-y-8 order-2 lg:order-1 text-center lg:text-left">
@@ -122,7 +216,7 @@ export default function App() {
             <ul className="space-y-5 text-gray-600 text-lg md:text-xl font-medium">
               <li className="flex items-center justify-center lg:justify-start gap-4"><Check className="text-green-500 w-6 h-6 shrink-0" /> Você compra uma única vez.</li>
               <li className="flex items-center justify-center lg:justify-start gap-4"><Check className="text-green-500 w-6 h-6 shrink-0" /> Acesso online imediato.</li>
-              <li className="flex items-center justify-center lg:justify-start gap-4"><Check className="text-green-500 w-6 h-6 shrink-0" /> Recebe o código completo.</li>
+              <li className="flex items-center justify-center lg:justify-start gap-4"><Check className="text-green-500 w-6 h-6 shrink-0" /> Sem configurações técnicas.</li>
               <li className="flex items-center justify-center lg:justify-start gap-4"><Check className="text-green-500 w-6 h-6 shrink-0" /> Sua própria API.</li>
             </ul>
             <div className="bg-green-50 border border-green-200 rounded-2xl p-6 text-center lg:text-left shadow-sm">
@@ -202,11 +296,9 @@ export default function App() {
           <div className="grid sm:grid-cols-2 gap-x-8 gap-y-6 max-w-4xl mx-auto">
             {[
               "Acesso ONLINE imediato ao software",
-              "Código-fonte completo do aplicativo",
+              "Sem necessidade de instalação",
               "Chave API própria",
               "Uso vitalício",
-              "Pode modificar",
-              "Pode personalizar",
               "Funciona em qualquer computador ou celular"
             ].map((item, i) => (
               <div key={i} className="flex items-center gap-4">
@@ -217,8 +309,8 @@ export default function App() {
           </div>
           <div className="mt-12 bg-gray-800/50 p-8 rounded-3xl text-center border border-gray-700 max-w-3xl mx-auto">
             <p className="text-gray-300 text-xl font-medium leading-relaxed">
-              Tudo pronto.<br className="hidden md:block"/> Mesmo quem nunca instalou um sistema consegue colocar para funcionar seguindo a aula em minutos!
-              <br className="hidden md:block"/> <span className="text-indigo-400 mt-2 block text-lg font-bold">(você também irá receber o LINK de acesso de uma versão já online, basta colocar sua chave API como vamos te ensinar).</span>
+              Tudo pronto.<br className="hidden md:block"/> Sem códigos, sem configurações complicadas e sem precisar instalar nada!
+              <br className="hidden md:block"/> <span className="text-indigo-400 mt-2 block text-lg font-bold">Você receberá o acesso direto ao sistema online no seu e-mail, pronto para usar na mesma hora!</span>
             </p>
           </div>
         </section>
