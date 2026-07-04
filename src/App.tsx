@@ -25,12 +25,12 @@ export default function App() {
         </div>
       </div>
 
-      <main className="max-w-5xl mx-auto px-4 py-16 md:py-24 space-y-24">
+      <main className="max-w-5xl mx-auto px-4 py-12 md:py-24 space-y-16 md:space-y-24">
         
         {/* HERO SECTION */}
-        <section className="space-y-12 text-center flex flex-col items-center">
-          <div className="space-y-6 max-w-4xl">
-            <h1 className="text-4xl md:text-6xl lg:text-7xl font-extrabold leading-[1.1] tracking-tight text-gray-900">
+        <section className="space-y-10 md:space-y-12 text-center flex flex-col items-center">
+          <div className="space-y-4 md:space-y-6 max-w-4xl">
+            <h1 className="text-4xl md:text-6xl lg:text-7xl font-extrabold leading-[1.15] tracking-tight text-gray-900 px-2">
               Tenha seu próprio software de cortes com IA por apenas <span className="text-indigo-600">R$ 29,90</span>
             </h1>
             <p className="text-lg md:text-2xl text-gray-600 font-medium">
@@ -66,9 +66,9 @@ export default function App() {
         </section>
 
         {/* COMPARISON / PROBLEM SECTION */}
-        <section className="bg-white rounded-[2rem] p-8 md:p-14 shadow-sm border border-gray-100 space-y-10">
-          <div className="text-center space-y-5">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 tracking-tight">
+        <section className="bg-white rounded-[2rem] p-6 sm:p-8 md:p-14 shadow-sm border border-gray-100 space-y-8 md:space-y-10">
+          <div className="text-center space-y-4 md:space-y-5">
+            <h2 className="text-[1.75rem] md:text-4xl font-bold text-gray-900 tracking-tight leading-tight">
               Chega de pagar mensalidades
             </h2>
             <p className="text-xl text-gray-600 font-medium">Cancele agora sua assinatura do:</p>
@@ -114,14 +114,14 @@ export default function App() {
         </section>
 
         {/* COMPARISON TABLE - HOW COMPETITORS PROFIT */}
-        <section className="bg-gray-900 rounded-[2.5rem] p-8 md:p-14 shadow-2xl border border-gray-800 space-y-12 relative overflow-hidden">
+        <section className="bg-gray-900 rounded-[2rem] sm:rounded-[2.5rem] p-6 sm:p-8 md:p-14 shadow-2xl border border-gray-800 space-y-10 md:space-y-12 relative overflow-hidden">
           <div className="absolute top-0 inset-x-0 h-2 bg-indigo-500"></div>
           
-          <div className="text-center space-y-6 relative z-10">
-            <h2 className="text-3xl md:text-5xl font-black text-white tracking-tight">
+          <div className="text-center space-y-5 md:space-y-6 relative z-10">
+            <h2 className="text-[1.75rem] leading-tight md:text-5xl font-black text-white tracking-tight">
               Veja como os <span className="text-red-400">Concorrentes Lucram:</span>
             </h2>
-            <div className="bg-gray-800/80 inline-block px-6 md:px-10 py-5 rounded-2xl border border-gray-700 max-w-3xl mx-auto shadow-inner">
+            <div className="bg-gray-800/80 inline-block px-5 sm:px-6 md:px-10 py-5 rounded-2xl border border-gray-700 max-w-3xl mx-auto shadow-inner">
               <p className="text-lg md:text-xl text-gray-300 font-medium leading-relaxed">
                 Custo ORIGINAL de API de vídeo: <strong className="text-white bg-indigo-500/20 px-2 py-1 rounded">R$ 0,04 CENTAVOS POR MINUTO.</strong><br/>
                 <span className="text-red-400 font-black mt-3 block text-xl md:text-2xl">Eles te vendem uma MENSALIDADE E LUCRAM O DOBRO em cima do seu uso!</span>
@@ -208,9 +208,9 @@ export default function App() {
         </section>
 
         {/* MOBILE VIDEO & OWNERSHIP */}
-        <section className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-          <div className="space-y-8 order-2 lg:order-1 text-center lg:text-left">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 tracking-tight leading-tight">
+        <section className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+          <div className="space-y-6 md:space-y-8 order-2 lg:order-1 text-center lg:text-left">
+            <h2 className="text-[1.75rem] md:text-4xl font-bold text-gray-900 tracking-tight leading-tight">
               Enquanto todo mundo paga mensalidades... você é dono e lucra muito mais.
             </h2>
             <ul className="space-y-5 text-gray-600 text-lg md:text-xl font-medium">
@@ -248,14 +248,14 @@ export default function App() {
         </section>
 
         {/* USE CASES & FEATURES */}
-        <section className="space-y-16">
-          <div className="grid sm:grid-cols-3 gap-4">
+        <section className="space-y-12 md:space-y-16">
+          <div className="grid sm:grid-cols-3 gap-3 md:gap-4">
             {[
               "Use para criar conteúdo.",
               "Use para clientes.",
               "Use na sua agência."
             ].map((useCase, i) => (
-              <div key={i} className="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 text-center font-bold text-gray-800 text-lg flex items-center justify-center">
+              <div key={i} className="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-gray-100 text-center font-bold text-gray-800 text-base md:text-lg flex items-center justify-center">
                 {useCase}
               </div>
             ))}
@@ -267,16 +267,16 @@ export default function App() {
             <span className="bg-gray-100 text-gray-600 px-6 py-3 rounded-full text-sm font-bold tracking-widest uppercase border border-gray-200">Sem depender de nenhuma plataforma</span>
           </div>
 
-          <div className="space-y-10 pt-4">
-            <h2 className="text-3xl md:text-5xl font-extrabold text-center text-gray-900 tracking-tight">
+          <div className="space-y-8 md:space-y-10 pt-4">
+            <h2 className="text-[1.75rem] md:text-5xl font-extrabold text-center text-gray-900 tracking-tight leading-tight">
               - EDITOR COMPLETO COM LEGENDAS AUTOMÁTICAS
             </h2>
             <div className="w-full max-w-4xl mx-auto rounded-2xl overflow-hidden shadow-2xl border border-gray-200 bg-black relative">
               {/* Fake Browser Header */}
-              <div className="h-10 bg-gray-100 border-b border-gray-200 flex items-center px-4 gap-2">
-                <div className="w-3 h-3 rounded-full bg-red-400"></div>
-                <div className="w-3 h-3 rounded-full bg-amber-400"></div>
-                <div className="w-3 h-3 rounded-full bg-green-400"></div>
+              <div className="h-8 sm:h-10 bg-gray-100 border-b border-gray-200 flex items-center px-3 sm:px-4 gap-1.5 sm:gap-2">
+                <div className="w-2.5 sm:w-3 h-2.5 sm:h-3 rounded-full bg-red-400"></div>
+                <div className="w-2.5 sm:w-3 h-2.5 sm:h-3 rounded-full bg-amber-400"></div>
+                <div className="w-2.5 sm:w-3 h-2.5 sm:h-3 rounded-full bg-green-400"></div>
               </div>
               <video 
                 autoPlay 
@@ -290,10 +290,42 @@ export default function App() {
           </div>
         </section>
 
+        {/* FUNCIONALIDADES */}
+        <section className="bg-white rounded-[2rem] sm:rounded-[2.5rem] p-6 sm:p-10 md:p-14 border border-gray-100 shadow-xl space-y-10 md:space-y-12">
+          <div className="text-center space-y-4 md:space-y-6">
+            <h2 className="text-[2rem] md:text-5xl font-black text-gray-900 tracking-tight leading-tight">
+              Funcionalidades <span className="text-indigo-600">Premium</span>
+            </h2>
+            <p className="text-lg md:text-xl text-gray-600 font-bold uppercase tracking-wide bg-indigo-50 text-indigo-700 py-2 px-6 rounded-full inline-block">
+              Atualizamos novas funções todos os meses!
+            </p>
+          </div>
+          
+          <div className="grid md:grid-cols-2 gap-4 md:gap-6 max-w-5xl mx-auto">
+            {[
+              "Legendas — transcrever e exportar o vídeo inteiro legendado",
+              "Cortes virais — detectar trechos curtos virais de conteúdo de vídeos longos",
+              "Funciona em todos idiomas",
+              "Legendas Prontas e Animadas e Editáveis",
+              "Cortes Editáveis",
+              "Animações completas",
+              "Barra de progresso fake (simulada para aumentar retenção do video)",
+              "Templates e Formatos editáveis virais (tela dividida / choquei etc)",
+              "Detecção automática de palavras-chave (para destacar)",
+              "e muito mais..."
+            ].map((feature, i) => (
+              <div key={i} className="flex items-start gap-4 p-5 md:p-6 bg-gray-50 rounded-2xl border border-gray-100 hover:border-indigo-200 transition-colors shadow-sm">
+                <CheckCircle2 className="w-7 h-7 text-indigo-500 shrink-0 mt-0.5" />
+                <span className="text-gray-800 font-bold text-base md:text-lg leading-snug">{feature}</span>
+              </div>
+            ))}
+          </div>
+        </section>
+
         {/* WHAT YOU GET */}
-        <section className="bg-gray-900 text-white rounded-[2.5rem] p-10 md:p-16 border border-gray-800 shadow-xl">
-          <h3 className="text-3xl md:text-4xl font-bold mb-12 text-center tracking-tight">O que você recebe:</h3>
-          <div className="grid sm:grid-cols-2 gap-x-8 gap-y-6 max-w-4xl mx-auto">
+        <section className="bg-gray-900 text-white rounded-[2rem] sm:rounded-[2.5rem] p-6 sm:p-10 md:p-16 border border-gray-800 shadow-xl">
+          <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-8 md:mb-12 text-center tracking-tight">O que você recebe:</h3>
+          <div className="grid sm:grid-cols-2 gap-x-8 gap-y-4 sm:gap-y-6 max-w-4xl mx-auto">
             {[
               "Acesso ONLINE imediato ao software",
               "Sem necessidade de instalação",
@@ -307,51 +339,51 @@ export default function App() {
               </div>
             ))}
           </div>
-          <div className="mt-12 bg-gray-800/50 p-8 rounded-3xl text-center border border-gray-700 max-w-3xl mx-auto">
-            <p className="text-gray-300 text-xl font-medium leading-relaxed">
+          <div className="mt-10 md:mt-12 bg-gray-800/50 p-6 md:p-8 rounded-3xl text-center border border-gray-700 max-w-3xl mx-auto">
+            <p className="text-gray-300 text-lg md:text-xl font-medium leading-relaxed">
               Tudo pronto.<br className="hidden md:block"/> Sem códigos, sem configurações complicadas e sem precisar instalar nada!
-              <br className="hidden md:block"/> <span className="text-indigo-400 mt-2 block text-lg font-bold">Você receberá o acesso direto ao sistema online no seu e-mail, pronto para usar na mesma hora!</span>
+              <span className="text-indigo-400 mt-3 md:mt-2 block text-base md:text-lg font-bold">Você receberá o acesso direto ao sistema online no seu e-mail, pronto para usar na mesma hora!</span>
             </p>
           </div>
         </section>
 
         {/* PRICING & FINAL CTA */}
-        <section className="text-center space-y-10 bg-white p-10 md:p-16 rounded-[2.5rem] border border-gray-100 shadow-2xl max-w-4xl mx-auto relative overflow-hidden">
+        <section className="text-center space-y-8 md:space-y-10 bg-white p-6 sm:p-10 md:p-16 rounded-[2rem] sm:rounded-[2.5rem] border border-gray-100 shadow-2xl max-w-4xl mx-auto relative overflow-hidden">
           <div className="absolute top-0 inset-x-0 h-3 bg-green-500"></div>
           
-          <div className="space-y-4">
-            <h2 className="text-4xl md:text-5xl font-black text-gray-900 tracking-tight">Oferta Especial</h2>
+          <div className="space-y-2 md:space-y-4 pt-4">
+            <h2 className="text-[2.25rem] md:text-5xl font-black text-gray-900 tracking-tight leading-none">Oferta Especial</h2>
           </div>
 
-          <div className="py-8 space-y-4">
-            <p className="text-gray-400 text-2xl font-bold line-through decoration-gray-300">
+          <div className="py-6 md:py-8 space-y-4">
+            <p className="text-gray-400 text-xl md:text-2xl font-bold line-through decoration-gray-300">
               De R$ 297,00 (valor original)
             </p>
             <div className="flex flex-col items-center justify-center">
-              <span className="text-gray-500 font-bold uppercase tracking-widest text-lg mb-2">Por apenas</span>
-              <span className="text-7xl md:text-9xl font-black text-gray-900 tracking-tighter">
+              <span className="text-gray-500 font-bold uppercase tracking-widest text-base md:text-lg mb-2">Por apenas</span>
+              <span className="text-6xl md:text-9xl font-black text-gray-900 tracking-tighter leading-none">
                 R$29,90
               </span>
-              <span className="bg-green-100 text-green-700 py-1.5 px-5 rounded-full text-sm font-black uppercase tracking-widest mt-6">
+              <span className="bg-green-100 text-green-700 py-1.5 px-5 rounded-full text-xs md:text-sm font-black uppercase tracking-widest mt-4 md:mt-6">
                 *APENAS HOJE*
               </span>
             </div>
-            <p className="text-gray-600 font-bold text-xl pt-6">Pagamento único. Acesso imediato.</p>
+            <p className="text-gray-600 font-bold text-lg md:text-xl pt-4 md:pt-6">Pagamento único. Acesso imediato.</p>
           </div>
 
-          <div className="space-y-2 text-gray-500 bg-gray-50 p-6 rounded-2xl border border-gray-100 max-w-2xl mx-auto">
-            <p className="text-lg">Sem mensalidades. Sem taxas escondidas.</p>
-            <p className="text-gray-900 font-bold text-2xl">Você é dono do software para sempre!</p>
+          <div className="space-y-2 text-gray-500 bg-gray-50 p-4 md:p-6 rounded-2xl border border-gray-100 max-w-2xl mx-auto">
+            <p className="text-base md:text-lg">Sem mensalidades. Sem taxas escondidas.</p>
+            <p className="text-gray-900 font-bold text-xl md:text-2xl">Você é dono do software para sempre!</p>
           </div>
 
-          <div className="pt-8 pb-4">
+          <div className="pt-6 md:pt-8 pb-2 md:pb-4">
             <a 
               href={checkoutLink}
               className="w-full max-w-md mx-auto block group"
             >
-              <button className="w-full relative overflow-hidden bg-green-500 hover:bg-green-600 transition-all active:scale-95 text-white font-black text-2xl py-6 px-8 rounded-2xl shadow-xl shadow-green-500/20 flex items-center justify-center gap-3">
+              <button className="w-full relative overflow-hidden bg-green-500 hover:bg-green-600 transition-all active:scale-95 text-white font-black text-xl md:text-2xl py-5 md:py-6 px-6 md:px-8 rounded-2xl shadow-xl shadow-green-500/20 flex items-center justify-center gap-2 md:gap-3">
                 COMPRAR AGORA
-                <ChevronRight className="w-8 h-8 group-hover:translate-x-1 transition-transform" />
+                <ChevronRight className="w-6 h-6 md:w-8 md:h-8 group-hover:translate-x-1 transition-transform" />
               </button>
             </a>
           </div>
