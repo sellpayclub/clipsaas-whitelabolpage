@@ -1,7 +1,7 @@
 import { Check, CheckCircle2, ChevronRight, X, Video, AlertCircle } from 'lucide-react';
 
 export default function App() {
-  const checkoutLink = "https://pay.cakto.com.br/367eedg_954117";
+  const checkoutLink = "https://pay.lowify.com.br/checkout.php?product_id=kZEZcb";
 
   return (
     <div className="min-h-screen bg-gray-50 text-gray-900 font-sans selection:bg-indigo-500/30 pt-16">
