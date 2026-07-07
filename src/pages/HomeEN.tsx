@@ -188,14 +188,6 @@ export default function HomeEN() {
                   <span className="text-5xl md:text-6xl font-black text-green-400 tracking-tighter">$ 10.00</span>
                   <p className="font-bold text-indigo-200 mt-2 uppercase tracking-widest text-sm">(One-time Payment)</p>
                 </div>
-                
-                <div className="text-5xl font-light text-indigo-400 hidden md:block">+</div>
-                <div className="text-3xl font-bold text-indigo-300 md:hidden">+</div>
-                
-                <div className="text-center bg-white/10 p-6 rounded-3xl border border-white/10 w-full md:w-auto">
-                  <span className="text-3xl md:text-4xl font-black tracking-tighter leading-tight mt-2">LESS THAN 1<br/>CENT</span>
-                  <p className="font-bold text-indigo-200 mt-2 uppercase tracking-widest text-sm">per Minute</p>
-                </div>
               </div>
               
               <div className="bg-indigo-950/60 p-5 rounded-2xl border border-indigo-500/30 max-w-2xl mx-auto">
