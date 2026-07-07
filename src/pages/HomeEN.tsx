@@ -294,16 +294,88 @@ export default function HomeEN() {
             </p>
           </div>
           
+
+          <div className="grid md:grid-cols-2 gap-6 md:gap-8 max-w-5xl mx-auto mb-10">
+            {/* Feature 1 */}
+            <div className="bg-gray-50 rounded-[2rem] border border-gray-100 shadow-sm overflow-hidden flex flex-col">
+              <div className="p-6 md:p-8 flex-1">
+                <h3 className="text-xl md:text-2xl font-black text-gray-900 mb-2">Viral Formats</h3>
+                <p className="text-gray-600 font-medium">Editable viral templates and formats (split screen, reaction styles, etc).</p>
+              </div>
+              <div className="bg-black w-full flex items-center justify-center relative overflow-hidden">
+                <video 
+                  className="w-full h-auto max-h-[600px] object-contain" 
+                  autoPlay 
+                  loop 
+                  muted 
+                  playsInline
+                  src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/demo%201%20formatos%20virais.mp4"
+                />
+              </div>
+            </div>
+
+            {/* Feature 2 */}
+            <div className="bg-gray-50 rounded-[2rem] border border-gray-100 shadow-sm overflow-hidden flex flex-col">
+              <div className="p-6 md:p-8 flex-1">
+                <h3 className="text-xl md:text-2xl font-black text-gray-900 mb-2">Subtitle Styles</h3>
+                <p className="text-gray-600 font-medium">Ready-made, animated and fully editable subtitles.</p>
+              </div>
+              <div className="bg-black w-full flex items-center justify-center relative overflow-hidden">
+                <video 
+                  className="w-full h-auto max-h-[600px] object-contain" 
+                  autoPlay 
+                  loop 
+                  muted 
+                  playsInline
+                  src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/5demo.mov"
+                />
+              </div>
+            </div>
+
+            {/* Feature 3 */}
+            <div className="bg-gray-50 rounded-[2rem] border border-gray-100 shadow-sm overflow-hidden flex flex-col">
+              <div className="p-6 md:p-8 flex-1">
+                <h3 className="text-xl md:text-2xl font-black text-gray-900 mb-2">Headline: Title on video</h3>
+                <p className="text-gray-600 font-medium">Add magnetic and customizable titles to the top of your video to grab attention.</p>
+              </div>
+              <div className="bg-black w-full flex items-center justify-center relative overflow-hidden">
+                <video 
+                  className="w-full h-auto max-h-[600px] object-contain" 
+                  autoPlay 
+                  loop 
+                  muted 
+                  playsInline
+                  src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/2demo%20headline%20titulo.mov"
+                />
+              </div>
+            </div>
+
+            {/* Feature 4 */}
+            <div className="bg-gray-50 rounded-[2rem] border border-gray-100 shadow-sm overflow-hidden flex flex-col">
+              <div className="p-6 md:p-8 flex-1">
+                <h3 className="text-xl md:text-2xl font-black text-gray-900 mb-2">Fake Progress Bar</h3>
+                <p className="text-gray-600 font-medium">Simulated to increase your video retention (exclusive).</p>
+              </div>
+              <div className="bg-black w-full flex items-center justify-center relative overflow-hidden">
+                <video 
+                  className="w-full h-auto max-h-[600px] object-contain" 
+                  autoPlay 
+                  loop 
+                  muted 
+                  playsInline
+                  src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/demo%20barra%20progresso.mp4"
+                />
+              </div>
+            </div>
+          </div>
+
           <div className="grid md:grid-cols-2 gap-4 md:gap-6 max-w-5xl mx-auto">
             {[
               "Subtitles — transcribe and export the entire subtitled video",
               "Viral clips — detect short viral segments from long videos",
               "Works in all languages",
-              "Ready, Animated and Editable Subtitles",
               "Editable Clips",
               "Complete animations",
-              "Fake progress bar (simulated to increase video retention)",
-              "Editable viral templates and formats (split screen / reactions etc)",
               "Automatic keyword detection (for highlighting)",
               "and much more..."
             ].map((feature, i) => (
