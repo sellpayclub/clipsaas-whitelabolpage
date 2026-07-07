@@ -50,7 +50,7 @@ export default function App() {
             
             <iframe 
               className="w-full h-full rounded-[2.2rem] bg-black"
-              src="https://play.tynk.ai/p/11c5221f-f08e-4fd0-82a4-49b4fe1bfab0" 
+              src="https://play.tynk.ai/p/06aad184-7b69-4b58-bcb2-c835dfd9de90" 
               title="Demonstração do Software" 
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
               allowFullScreen
