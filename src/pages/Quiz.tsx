@@ -144,6 +144,21 @@ export default function Quiz() {
           )}
         </div>
       </div>
+
+      {/* Footer / Legal Info */}
+      <footer className="mt-12 text-center text-gray-400 text-xs max-w-2xl px-4 space-y-4">
+        <p className="font-medium">
+          Aviso Legal: Nenhuma informação contida neste produto deve ser interpretada como uma afirmação da obtenção de resultados. Qualquer referência ao desempenho passado ou potencial de uma estratégia abordada no conteúdo não é, e não deve ser interpretada como uma recomendação ou como garantia de qualquer resultado específico.
+        </p>
+        <p className="font-medium">
+          TALITA REGINA GOMES DE PAULA 41071974840 BR
+        </p>
+        <div className="flex items-center justify-center gap-4 pt-2">
+          <a href="#" className="hover:text-gray-600 transition-colors">Termos de Uso</a>
+          <span>|</span>
+          <a href="#" className="hover:text-gray-600 transition-colors">Políticas de Privacidade</a>
+        </div>
+      </footer>
     </div>
   );
 }
