@@ -1,0 +1,382 @@
+import { Check, CheckCircle2, ChevronRight, X, Video, AlertCircle } from 'lucide-react';
+
+export default function HomeProdutorPT() {
+  const checkoutLink = "https://app.clipsaas.site/checkout";
+
+  return (
+    <div className="min-h-screen bg-gray-50 text-gray-900 font-sans selection:bg-indigo-500/30 pt-16">
+      {/* Header / Logo */}
+      <header className="fixed top-0 inset-x-0 h-16 bg-white/90 backdrop-blur-lg border-b border-gray-200 z-50 flex items-center justify-center md:justify-start">
+        <div className="w-full max-w-5xl mx-auto px-4 flex items-center justify-center md:justify-start">
+          <div className="flex items-center gap-2 font-black text-xl tracking-tighter text-gray-900">
+            <div className="bg-indigo-600 p-1.5 rounded-lg">
+              <Video className="w-5 h-5 text-white" />
+            </div>
+            CLIPSAAS
+          </div>
+        </div>
+      </header>
+
+      {/* Top Banner Alert */}
+      
+
+      <main className="max-w-5xl mx-auto px-4 py-12 md:py-24 space-y-16 md:space-y-24">
+        
+        {/* HERO SECTION */}
+                {/* HERO SECTION PRODUTOR */}
+        <section className="space-y-10 md:space-y-12 text-center flex flex-col items-center">
+          <div className="space-y-4 md:space-y-6 max-w-4xl">
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-[1.15] tracking-tight text-gray-900 px-2">
+              Transforme 1 Video Longo, em Dezenas de videos curtos virais.
+            </h1>
+            <p className="text-xl md:text-2xl text-gray-600 font-bold">
+              Prontos para postar e viralizar
+            </p>
+          </div>
+
+          <div className="w-full max-w-4xl mx-auto rounded-3xl overflow-hidden shadow-2xl border-[8px] sm:border-[12px] border-gray-900 bg-gray-900 relative">
+            <video 
+              autoPlay 
+              loop 
+              muted 
+              playsInline 
+              className="w-full h-auto object-cover bg-black"
+              src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/VIDEOS%20CORTES/VIDEO%20GERANDO%20CORTES%20ANIMACAO%20.mp4"
+            ></video>
+          </div>
+        </section>
+
+        {/* ESTRATÉGIA DOS GRANDES PLAYERS */}
+        <section className="space-y-10 md:space-y-12 text-center flex flex-col items-center max-w-4xl mx-auto">
+          <h2 className="text-3xl md:text-4xl font-extrabold text-gray-900 tracking-tight">
+            Use a mesma estratégia dos grandes players:
+          </h2>
+          
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 w-full">
+            <div className="flex flex-col items-center gap-3">
+              <img src="https://s3.talitapaixao.com/typebot/public/workspaces/cmr6myovi00001dnqy3r2x68x/typebots/cmrbdsbgy00051dnqxuoll93l/blocks/bv3314xjspn5kdudbgjnasm6?v=1783512403602" alt="Pablo Marçal" className="w-full max-w-[280px] sm:max-w-[320px] md:w-full h-auto rounded-3xl shadow-2xl border-[6px] border-indigo-50 object-contain" />
+              <p className="font-bold text-gray-800 text-xl">Pablo Marçal</p>
+            </div>
+            <div className="flex flex-col items-center gap-3">
+              <img src="https://s3.talitapaixao.com/typebot/public/workspaces/cmr6myovi00001dnqy3r2x68x/typebots/cmrbdsbgy00051dnqxuoll93l/blocks/dubfqlg05kwuon9o50gzndzg?v=1783512404258" alt="Paulo Vieira" className="w-full max-w-[280px] sm:max-w-[320px] md:w-full h-auto rounded-3xl shadow-2xl border-[6px] border-indigo-50 object-contain" />
+              <p className="font-bold text-gray-800 text-xl">Paulo Vieira</p>
+            </div>
+            <div className="flex flex-col items-center gap-3">
+              <img src="https://s3.talitapaixao.com/typebot/public/workspaces/cmr6myovi00001dnqy3r2x68x/typebots/cmrbdsbgy00051dnqxuoll93l/blocks/bkbboavvwi8emeuupcaeh2g1?v=1783512404805" alt="Renato Cariani" className="w-full max-w-[280px] sm:max-w-[320px] md:w-full h-auto rounded-3xl shadow-2xl border-[6px] border-indigo-50 object-contain" />
+              <p className="font-bold text-gray-800 text-xl">Renato Cariani</p>
+            </div>
+          </div>
+
+          <div className="bg-gray-100 p-8 rounded-3xl mt-8">
+            <p className="text-xl md:text-2xl text-gray-800 font-medium leading-relaxed">
+              Todos os grandes usam essa estratégia para viralizar, é assim que eles conquistaram milhões de seguidores, com: <strong className="text-indigo-600 font-black">Distribuição em MASSA.</strong>
+            </p>
+            <p className="text-lg md:text-xl text-gray-600 mt-6">
+              Porém, não dá pra fazer isso gravando 1 video de cada vez...
+            </p>
+          </div>
+        </section>
+
+        {/* A SOLUÇÃO */}
+        <section className="bg-indigo-600 text-white rounded-[2rem] p-8 md:p-14 shadow-xl text-center space-y-6">
+          <h2 className="text-3xl md:text-5xl font-black tracking-tight">A Solução: CLIPSAAS!</h2>
+          <p className="text-xl md:text-2xl font-medium max-w-3xl mx-auto leading-relaxed text-indigo-100">
+            Você sobe 1 único vídeo, e a plataforma analisa com IA peças de conteúdos e identifica os melhores trechos e faz cortes e te entrega tudo pronto pra você postar.
+          </p>
+        </section>
+
+        {/* ORIGINAL HERO CONTENT */}
+        <section className="space-y-10 md:space-y-12 text-center flex flex-col items-center">
+          <div className="space-y-4 md:space-y-6 max-w-4xl">
+            <h2 className="text-3xl md:text-5xl font-extrabold leading-[1.15] tracking-tight text-gray-900 px-2">
+              Tenha seu próprio software de cortes com IA por apenas <span className="text-indigo-600">R$ 37,00</span>
+            </h2>
+            <p className="text-lg md:text-xl text-gray-600 font-medium">
+              (pagamento único e vitalício)
+            </p>
+          </div>
+          {/* YouTube Video (Mobile/Vertical Format) */}
+          <div className="w-[90vw] sm:w-[380px] max-w-[420px] aspect-[9/16] rounded-[3rem] overflow-hidden shadow-2xl border-[10px] sm:border-[12px] border-gray-900 bg-gray-900 relative">
+            <div className="absolute top-0 inset-x-0 h-7 sm:h-8 flex justify-center z-20 pointer-events-none">
+              <div className="w-32 sm:w-40 h-7 sm:h-8 bg-gray-900 rounded-b-3xl"></div>
+            </div>
+            <div className="absolute top-0 inset-x-0 h-24 z-10 bg-transparent"></div>
+            <iframe 
+              className="w-full h-full rounded-[2.2rem] bg-black"
+              src="https://play.tynk.ai/p/06aad184-7b69-4b58-bcb2-c835dfd9de90" 
+              title="Demonstração do Software" 
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+              allowFullScreen
+            ></iframe>
+          </div>
+          <a href={checkoutLink} className="w-full max-w-md block mx-auto group">
+            <button className="w-full relative overflow-hidden bg-green-500 hover:bg-green-600 transition-all text-white font-black text-xl py-5 px-8 rounded-2xl shadow-xl shadow-green-500/30 flex items-center justify-center gap-3">
+              QUERO MEU SOFTWARE VITALÍCIO
+              <ChevronRight className="w-6 h-6 group-hover:translate-x-1 transition-transform" />
+            </button>
+          </a>
+        </section>
+
+        {/* MOBILE VIDEO & OWNERSHIP */}
+        <section className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+          <div className="space-y-6 md:space-y-8 order-2 lg:order-1 text-center lg:text-left">
+            <h2 className="text-[1.75rem] md:text-4xl font-bold text-gray-900 tracking-tight leading-tight">
+              Enquanto todo mundo paga mensalidades... você é dono e lucra muito mais.
+            </h2>
+            <ul className="space-y-5 text-gray-600 text-lg md:text-xl font-medium">
+              <li className="flex items-center justify-center lg:justify-start gap-4"><Check className="text-green-500 w-6 h-6 shrink-0" /> Você compra uma única vez.</li>
+              <li className="flex items-center justify-center lg:justify-start gap-4"><Check className="text-green-500 w-6 h-6 shrink-0" /> Acesso online imediato.</li>
+              <li className="flex items-center justify-center lg:justify-start gap-4"><Check className="text-green-500 w-6 h-6 shrink-0" /> Sem configurações técnicas.</li>
+              <li className="flex items-center justify-center lg:justify-start gap-4"><Check className="text-green-500 w-6 h-6 shrink-0" /> Sua própria API.</li>
+            </ul>
+            <div className="bg-green-50 border border-green-200 rounded-2xl p-6 text-center lg:text-left shadow-sm">
+              <p className="font-bold text-2xl text-green-800">
+                Pronto. O software agora é seu!<br/>Para sempre!
+              </p>
+            </div>
+          </div>
+
+          <div className="order-1 lg:order-2 flex justify-center w-full">
+            {/* Desktop Mockup */}
+            <div className="w-full max-w-2xl rounded-2xl overflow-hidden shadow-2xl border border-gray-200 bg-black relative">
+              {/* Fake Browser Header */}
+              <div className="h-10 bg-gray-100 border-b border-gray-200 flex items-center px-4 gap-2">
+                <div className="w-3 h-3 rounded-full bg-red-400"></div>
+                <div className="w-3 h-3 rounded-full bg-amber-400"></div>
+                <div className="w-3 h-3 rounded-full bg-green-400"></div>
+              </div>
+              <video 
+                autoPlay 
+                loop 
+                muted 
+                playsInline 
+                className="w-full h-auto aspect-video bg-black object-cover"
+                src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/VIDEOS%20CORTES/VIDEO%20GERANDO%20CORTES%20ANIMACAO%20.mp4"
+              ></video>
+            </div>
+          </div>
+        </section>
+
+        {/* USE CASES & FEATURES */}
+        <section className="space-y-12 md:space-y-16">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 md:gap-4">
+            {[
+              "Use no Celular e também Computador.",
+              "Use para criar conteúdo.",
+              "Use para clientes.",
+              "Use na sua agência."
+            ].map((useCase, i) => (
+              <div key={i} className="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-gray-100 text-center font-bold text-gray-800 text-base md:text-lg flex items-center justify-center">
+                {useCase}
+              </div>
+            ))}
+          </div>
+
+          <div className="flex flex-wrap justify-center gap-4 text-center">
+            <span className="bg-gray-100 text-gray-600 px-6 py-3 rounded-full text-sm font-bold tracking-widest uppercase border border-gray-200">Sem mensalidades</span>
+            <span className="bg-gray-100 text-gray-600 px-6 py-3 rounded-full text-sm font-bold tracking-widest uppercase border border-gray-200">Sem limitações</span>
+            <span className="bg-gray-100 text-gray-600 px-6 py-3 rounded-full text-sm font-bold tracking-widest uppercase border border-gray-200">Sem depender de nenhuma plataforma</span>
+          </div>
+
+          <div className="space-y-8 md:space-y-10 pt-4">
+            <h2 className="text-[1.75rem] md:text-5xl font-extrabold text-center text-gray-900 tracking-tight leading-tight">
+              - EDITOR COMPLETO COM LEGENDAS AUTOMÁTICAS
+            </h2>
+            <div className="w-full max-w-4xl mx-auto rounded-2xl overflow-hidden shadow-2xl border border-gray-200 bg-black relative">
+              {/* Fake Browser Header */}
+              <div className="h-8 sm:h-10 bg-gray-100 border-b border-gray-200 flex items-center px-3 sm:px-4 gap-1.5 sm:gap-2">
+                <div className="w-2.5 sm:w-3 h-2.5 sm:h-3 rounded-full bg-red-400"></div>
+                <div className="w-2.5 sm:w-3 h-2.5 sm:h-3 rounded-full bg-amber-400"></div>
+                <div className="w-2.5 sm:w-3 h-2.5 sm:h-3 rounded-full bg-green-400"></div>
+              </div>
+              <video 
+                autoPlay 
+                loop 
+                muted 
+                playsInline 
+                className="w-full h-auto aspect-video bg-black object-cover"
+                src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/VIDEOS%20CORTES/menor%20video%2002%20demo.mp4"
+              ></video>
+            </div>
+          </div>
+        </section>
+
+        {/* FUNCIONALIDADES */}
+        <section className="bg-white rounded-[2rem] sm:rounded-[2.5rem] p-6 sm:p-10 md:p-14 border border-gray-100 shadow-xl space-y-10 md:space-y-12">
+          <div className="text-center space-y-4 md:space-y-6">
+            <h2 className="text-[2rem] md:text-5xl font-black text-gray-900 tracking-tight leading-tight">
+              Funcionalidades <span className="text-indigo-600">Premium</span>
+            </h2>
+            <p className="text-lg md:text-xl text-gray-600 font-bold uppercase tracking-wide bg-indigo-50 text-indigo-700 py-2 px-6 rounded-full inline-block">
+              Atualizamos novas funções todos os meses!
+            </p>
+          </div>
+          
+
+          <div className="grid md:grid-cols-2 gap-6 md:gap-8 max-w-5xl mx-auto mb-10">
+            {/* Feature 1 */}
+            <div className="bg-gray-50 rounded-[2rem] border border-gray-100 shadow-sm overflow-hidden flex flex-col">
+              <div className="p-6 md:p-8 flex-1">
+                <h3 className="text-xl md:text-2xl font-black text-gray-900 mb-2">Formatos Virais</h3>
+                <p className="text-gray-600 font-medium">Templates e formatos editáveis virais (tela dividida, estilo choquei, etc).</p>
+              </div>
+              <div className="bg-black w-full flex items-center justify-center relative overflow-hidden">
+                <video 
+                  className="w-full h-auto max-h-[600px] object-contain" 
+                  autoPlay 
+                  loop 
+                  muted 
+                  playsInline
+                  src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/demo%201%20formatos%20virais.mp4"
+                />
+              </div>
+            </div>
+
+            {/* Feature 2 */}
+            <div className="bg-gray-50 rounded-[2rem] border border-gray-100 shadow-sm overflow-hidden flex flex-col">
+              <div className="p-6 md:p-8 flex-1">
+                <h3 className="text-xl md:text-2xl font-black text-gray-900 mb-2">Estilos de Legendas</h3>
+                <p className="text-gray-600 font-medium">Legendas prontas, animadas e totalmente editáveis.</p>
+              </div>
+              <div className="bg-black w-full flex items-center justify-center relative overflow-hidden">
+                <video 
+                  className="w-full h-auto max-h-[600px] object-contain" 
+                  autoPlay 
+                  loop 
+                  muted 
+                  playsInline
+                  src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/5demo.mov"
+                />
+              </div>
+            </div>
+
+            {/* Feature 3 */}
+            <div className="bg-gray-50 rounded-[2rem] border border-gray-100 shadow-sm overflow-hidden flex flex-col">
+              <div className="p-6 md:p-8 flex-1">
+                <h3 className="text-xl md:text-2xl font-black text-gray-900 mb-2">Headline: Título sobre o vídeo</h3>
+                <p className="text-gray-600 font-medium">Adicione títulos magnéticos e personalizáveis no topo do seu vídeo para prender a atenção.</p>
+              </div>
+              <div className="bg-black w-full flex items-center justify-center relative overflow-hidden">
+                <video 
+                  className="w-full h-auto max-h-[600px] object-contain" 
+                  autoPlay 
+                  loop 
+                  muted 
+                  playsInline
+                  src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/2demo%20headline%20titulo.mov"
+                />
+              </div>
+            </div>
+
+            {/* Feature 4 */}
+            <div className="bg-gray-50 rounded-[2rem] border border-gray-100 shadow-sm overflow-hidden flex flex-col">
+              <div className="p-6 md:p-8 flex-1">
+                <h3 className="text-xl md:text-2xl font-black text-gray-900 mb-2">Barra de Progresso Fake</h3>
+                <p className="text-gray-600 font-medium">Simulada para aumentar a retenção do seu vídeo (exclusivo).</p>
+              </div>
+              <div className="bg-black w-full flex items-center justify-center relative overflow-hidden">
+                <video 
+                  className="w-full h-auto max-h-[600px] object-contain" 
+                  autoPlay 
+                  loop 
+                  muted 
+                  playsInline
+                  src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/demo%20barra%20progresso.mp4"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-4 md:gap-6 max-w-5xl mx-auto">
+            {[
+              "Legendas — transcrever e exportar o vídeo inteiro legendado",
+              "Cortes virais — detectar trechos curtos virais de conteúdo de vídeos longos",
+              "Funciona em todos idiomas",
+              "Cortes Editáveis",
+              "Animações completas",
+              "Detecção automática de palavras-chave (para destacar)",
+              "e muito mais..."
+            ].map((feature, i) => (
+              <div key={i} className="flex items-start gap-4 p-5 md:p-6 bg-gray-50 rounded-2xl border border-gray-100 hover:border-indigo-200 transition-colors shadow-sm">
+                <CheckCircle2 className="w-7 h-7 text-indigo-500 shrink-0 mt-0.5" />
+                <span className="text-gray-800 font-bold text-base md:text-lg leading-snug">{feature}</span>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* WHAT YOU GET */}
+        <section className="bg-gray-900 text-white rounded-[2rem] sm:rounded-[2.5rem] p-6 sm:p-10 md:p-16 border border-gray-800 shadow-xl">
+          <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-8 md:mb-12 text-center tracking-tight">O que você recebe:</h3>
+          <div className="grid sm:grid-cols-2 gap-x-8 gap-y-4 sm:gap-y-6 max-w-4xl mx-auto">
+            {[
+              "Acesso ONLINE imediato ao software",
+              "Não precisa de VPS ou instalação, já está pronto para uso",
+              "Chave API própria",
+              "Uso vitalício",
+              "Funciona em qualquer computador ou celular"
+            ].map((item, i) => (
+              <div key={i} className="flex items-center gap-4">
+                <CheckCircle2 className="w-7 h-7 text-indigo-400 shrink-0" />
+                <span className="text-gray-200 font-medium text-lg">{item}</span>
+              </div>
+            ))}
+          </div>
+          <div className="mt-10 md:mt-12 bg-gray-800/50 p-6 md:p-8 rounded-3xl text-center border border-gray-700 max-w-3xl mx-auto">
+            <p className="text-gray-300 text-lg md:text-xl font-medium leading-relaxed">
+              Tudo pronto.<br className="hidden md:block"/> Sem códigos, sem configurações complicadas, sem precisar instalar nada ou alugar VPS!
+              <span className="text-indigo-400 mt-3 md:mt-2 block text-base md:text-lg font-bold">Você receberá o acesso direto ao sistema online no seu e-mail, pronto para usar na mesma hora!</span>
+            </p>
+          </div>
+        </section>
+
+        {/* PRICING & FINAL CTA */}
+        <section className="text-center space-y-8 md:space-y-10 bg-white p-6 sm:p-10 md:p-16 rounded-[2rem] sm:rounded-[2.5rem] border border-gray-100 shadow-2xl max-w-4xl mx-auto relative overflow-hidden">
+          <div className="absolute top-0 inset-x-0 h-3 bg-green-500"></div>
+          
+          <div className="space-y-2 md:space-y-4 pt-4">
+            <h2 className="text-[2.25rem] md:text-5xl font-black text-gray-900 tracking-tight leading-none">Oferta Especial</h2>
+          </div>
+
+          <div className="py-6 md:py-8 space-y-4">
+            <p className="text-gray-400 text-xl md:text-2xl font-bold line-through decoration-gray-300">
+              De R$ 297,00 (valor original)
+            </p>
+            <div className="flex flex-col items-center justify-center">
+              <span className="text-gray-500 font-bold uppercase tracking-widest text-base md:text-lg mb-2">Por apenas</span>
+              <span className="text-6xl md:text-9xl font-black text-gray-900 tracking-tighter leading-none">
+                R$37,00
+              </span>
+              <span className="bg-green-100 text-green-700 py-1.5 px-5 rounded-full text-xs md:text-sm font-black uppercase tracking-widest mt-4 md:mt-6">
+                *APENAS HOJE*
+              </span>
+            </div>
+            <p className="text-gray-600 font-bold text-lg md:text-xl pt-4 md:pt-6">Pagamento único. Acesso imediato.</p>
+          </div>
+
+          <div className="space-y-2 text-gray-500 bg-gray-50 p-4 md:p-6 rounded-2xl border border-gray-100 max-w-2xl mx-auto">
+            <p className="text-base md:text-lg">Sem mensalidades. Sem taxas escondidas.</p>
+            <p className="text-gray-900 font-bold text-xl md:text-2xl">Você é dono do software para sempre!</p>
+          </div>
+
+          <div className="pt-6 md:pt-8 pb-2 md:pb-4">
+            <a 
+              href={checkoutLink}
+              className="w-full max-w-md mx-auto block group"
+            >
+              <button className="w-full relative overflow-hidden bg-green-500 hover:bg-green-600 transition-all active:scale-95 text-white font-black text-xl md:text-2xl py-5 md:py-6 px-6 md:px-8 rounded-2xl shadow-xl shadow-green-500/20 flex items-center justify-center gap-2 md:gap-3">
+                COMPRAR AGORA
+                <ChevronRight className="w-6 h-6 md:w-8 md:h-8 group-hover:translate-x-1 transition-transform" />
+              </button>
+            </a>
+          </div>
+          
+          <p className="text-sm text-gray-400 font-bold uppercase tracking-widest flex items-center justify-center gap-2">
+            Pagamento 100% seguro
+          </p>
+        </section>
+
+      </main>
+    </div>
+  );
+}

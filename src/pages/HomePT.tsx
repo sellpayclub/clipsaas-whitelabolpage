@@ -31,7 +31,7 @@ export default function App() {
         <section className="space-y-10 md:space-y-12 text-center flex flex-col items-center">
           <div className="space-y-4 md:space-y-6 max-w-4xl">
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-extrabold leading-[1.15] tracking-tight text-gray-900 px-2">
-              Tenha seu próprio software de cortes com IA por apenas <span className="text-indigo-600">R$ 29,90</span>
+              Tenha seu próprio software de cortes com IA por apenas <span className="text-indigo-600">R$ 37,00</span>
             </h1>
             <p className="text-lg md:text-2xl text-gray-600 font-medium">
               (pagamento único e vitalício)
@@ -185,7 +185,7 @@ export default function App() {
               
               <div className="flex flex-col md:flex-row items-center justify-center gap-6 md:gap-10 text-white">
                 <div className="text-center bg-white/10 p-6 rounded-3xl border border-white/10 w-full md:w-auto">
-                  <span className="text-5xl md:text-6xl font-black text-green-400 tracking-tighter">R$ 29,90</span>
+                  <span className="text-5xl md:text-6xl font-black text-green-400 tracking-tighter">R$ 37,00</span>
                   <p className="font-bold text-indigo-200 mt-2 uppercase tracking-widest text-sm">(Pagamento Único)</p>
                 </div>
               </div>
@@ -427,7 +427,7 @@ export default function App() {
             <div className="flex flex-col items-center justify-center">
               <span className="text-gray-500 font-bold uppercase tracking-widest text-base md:text-lg mb-2">Por apenas</span>
               <span className="text-6xl md:text-9xl font-black text-gray-900 tracking-tighter leading-none">
-                R$29,90
+                R$37,00
               </span>
               <span className="bg-green-100 text-green-700 py-1.5 px-5 rounded-full text-xs md:text-sm font-black uppercase tracking-widest mt-4 md:mt-6">
                 *APENAS HOJE*
