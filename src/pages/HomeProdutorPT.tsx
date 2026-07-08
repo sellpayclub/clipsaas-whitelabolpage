@@ -27,19 +27,18 @@ export default function HomeProdutorPT() {
         <section className="space-y-10 md:space-y-12 text-center flex flex-col items-center">
           <div className="space-y-4 md:space-y-6 max-w-4xl">
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-[1.15] tracking-tight text-gray-900 px-2">
-              Transforme 1 Video Longo, em Dezenas de videos curtos virais.
+              Transforme 1 Vídeo Longo em Dezenas de vídeos curtos engajadores.
             </h1>
             <p className="text-xl md:text-2xl text-gray-600 font-bold">
-              Prontos para postar e viralizar
+              Prontos para postar nas suas redes sociais
             </p>
           </div>
 
           <div className="w-full max-w-4xl mx-auto rounded-3xl overflow-hidden shadow-2xl border-[8px] sm:border-[12px] border-gray-900 bg-gray-900 relative">
-            <video 
+            <video preload="metadata" 
               autoPlay 
               loop 
-              muted 
-              playsInline 
+              muted playsInline 
               className="w-full h-auto object-cover bg-black"
               src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/VIDEOS%20CORTES/VIDEO%20GERANDO%20CORTES%20ANIMACAO%20.mp4"
             ></video>
@@ -54,22 +53,22 @@ export default function HomeProdutorPT() {
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 w-full">
             <div className="flex flex-col items-center gap-3">
-              <img src="https://s3.talitapaixao.com/typebot/public/workspaces/cmr6myovi00001dnqy3r2x68x/typebots/cmrbdsbgy00051dnqxuoll93l/blocks/bv3314xjspn5kdudbgjnasm6?v=1783512403602" alt="Pablo Marçal" className="w-full max-w-[280px] sm:max-w-[320px] md:w-full h-auto rounded-3xl shadow-2xl border-[6px] border-indigo-50 object-contain" />
+              <img fetchPriority="high" decoding="async" src="https://s3.talitapaixao.com/typebot/public/workspaces/cmr6myovi00001dnqy3r2x68x/typebots/cmrbdsbgy00051dnqxuoll93l/blocks/bv3314xjspn5kdudbgjnasm6?v=1783512403602" alt="Pablo Marçal" className="w-full max-w-[280px] sm:max-w-[320px] md:w-full h-auto rounded-3xl shadow-2xl border-[6px] border-indigo-50 object-contain" />
               <p className="font-bold text-gray-800 text-xl">Pablo Marçal</p>
             </div>
             <div className="flex flex-col items-center gap-3">
-              <img src="https://s3.talitapaixao.com/typebot/public/workspaces/cmr6myovi00001dnqy3r2x68x/typebots/cmrbdsbgy00051dnqxuoll93l/blocks/dubfqlg05kwuon9o50gzndzg?v=1783512404258" alt="Paulo Vieira" className="w-full max-w-[280px] sm:max-w-[320px] md:w-full h-auto rounded-3xl shadow-2xl border-[6px] border-indigo-50 object-contain" />
+              <img fetchPriority="high" decoding="async" src="https://s3.talitapaixao.com/typebot/public/workspaces/cmr6myovi00001dnqy3r2x68x/typebots/cmrbdsbgy00051dnqxuoll93l/blocks/dubfqlg05kwuon9o50gzndzg?v=1783512404258" alt="Paulo Vieira" className="w-full max-w-[280px] sm:max-w-[320px] md:w-full h-auto rounded-3xl shadow-2xl border-[6px] border-indigo-50 object-contain" />
               <p className="font-bold text-gray-800 text-xl">Paulo Vieira</p>
             </div>
             <div className="flex flex-col items-center gap-3">
-              <img src="https://s3.talitapaixao.com/typebot/public/workspaces/cmr6myovi00001dnqy3r2x68x/typebots/cmrbdsbgy00051dnqxuoll93l/blocks/bkbboavvwi8emeuupcaeh2g1?v=1783512404805" alt="Renato Cariani" className="w-full max-w-[280px] sm:max-w-[320px] md:w-full h-auto rounded-3xl shadow-2xl border-[6px] border-indigo-50 object-contain" />
+              <img fetchPriority="high" decoding="async" src="https://s3.talitapaixao.com/typebot/public/workspaces/cmr6myovi00001dnqy3r2x68x/typebots/cmrbdsbgy00051dnqxuoll93l/blocks/bkbboavvwi8emeuupcaeh2g1?v=1783512404805" alt="Renato Cariani" className="w-full max-w-[280px] sm:max-w-[320px] md:w-full h-auto rounded-3xl shadow-2xl border-[6px] border-indigo-50 object-contain" />
               <p className="font-bold text-gray-800 text-xl">Renato Cariani</p>
             </div>
           </div>
 
           <div className="bg-gray-100 p-8 rounded-3xl mt-8">
             <p className="text-xl md:text-2xl text-gray-800 font-medium leading-relaxed">
-              Todos os grandes usam essa estratégia para viralizar, é assim que eles conquistaram milhões de seguidores, com: <strong className="text-indigo-600 font-black">Distribuição em MASSA.</strong>
+              Potencialize seu alcance mantendo uma consistência de postagens com: <strong className="text-indigo-600 font-black">Produção Ágil.</strong>
             </p>
             <p className="text-lg md:text-xl text-gray-600 mt-6">
               Porém, não dá pra fazer isso gravando 1 video de cada vez...
@@ -121,7 +120,7 @@ export default function HomeProdutorPT() {
         <section className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
           <div className="space-y-6 md:space-y-8 order-2 lg:order-1 text-center lg:text-left">
             <h2 className="text-[1.75rem] md:text-4xl font-bold text-gray-900 tracking-tight leading-tight">
-              Enquanto todo mundo paga mensalidades... você é dono e lucra muito mais.
+              Esqueça as mensalidades recorrentes... tenha acesso à sua própria ferramenta de cortes.
             </h2>
             <ul className="space-y-5 text-gray-600 text-lg md:text-xl font-medium">
               <li className="flex items-center justify-center lg:justify-start gap-4"><Check className="text-green-500 w-6 h-6 shrink-0" /> Você compra uma única vez.</li>
@@ -145,11 +144,10 @@ export default function HomeProdutorPT() {
                 <div className="w-3 h-3 rounded-full bg-amber-400"></div>
                 <div className="w-3 h-3 rounded-full bg-green-400"></div>
               </div>
-              <video 
+              <video preload="metadata" 
                 autoPlay 
                 loop 
-                muted 
-                playsInline 
+                muted playsInline 
                 className="w-full h-auto aspect-video bg-black object-cover"
                 src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/VIDEOS%20CORTES/VIDEO%20GERANDO%20CORTES%20ANIMACAO%20.mp4"
               ></video>
@@ -189,11 +187,10 @@ export default function HomeProdutorPT() {
                 <div className="w-2.5 sm:w-3 h-2.5 sm:h-3 rounded-full bg-amber-400"></div>
                 <div className="w-2.5 sm:w-3 h-2.5 sm:h-3 rounded-full bg-green-400"></div>
               </div>
-              <video 
+              <video preload="metadata" 
                 autoPlay 
                 loop 
-                muted 
-                playsInline 
+                muted playsInline 
                 className="w-full h-auto aspect-video bg-black object-cover"
                 src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/VIDEOS%20CORTES/menor%20video%2002%20demo.mp4"
               ></video>
@@ -217,16 +214,15 @@ export default function HomeProdutorPT() {
             {/* Feature 1 */}
             <div className="bg-gray-50 rounded-[2rem] border border-gray-100 shadow-sm overflow-hidden flex flex-col">
               <div className="p-6 md:p-8 flex-1">
-                <h3 className="text-xl md:text-2xl font-black text-gray-900 mb-2">Formatos Virais</h3>
-                <p className="text-gray-600 font-medium">Templates e formatos editáveis virais (tela dividida, estilo choquei, etc).</p>
+                <h3 className="text-xl md:text-2xl font-black text-gray-900 mb-2">Formatos Populares</h3>
+                <p className="text-gray-600 font-medium">Templates e formatos editáveis populares (tela dividida, estilo choquei, etc).</p>
               </div>
               <div className="bg-black w-full flex items-center justify-center relative overflow-hidden">
-                <video 
+                <video preload="metadata" 
                   className="w-full h-auto max-h-[600px] object-contain" 
                   autoPlay 
                   loop 
-                  muted 
-                  playsInline
+                  muted playsInline 
                   src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/demo%201%20formatos%20virais.mp4"
                 />
               </div>
@@ -239,12 +235,11 @@ export default function HomeProdutorPT() {
                 <p className="text-gray-600 font-medium">Legendas prontas, animadas e totalmente editáveis.</p>
               </div>
               <div className="bg-black w-full flex items-center justify-center relative overflow-hidden">
-                <video 
+                <video preload="metadata" 
                   className="w-full h-auto max-h-[600px] object-contain" 
                   autoPlay 
                   loop 
-                  muted 
-                  playsInline
+                  muted playsInline 
                   src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/5demo.mov"
                 />
               </div>
@@ -257,12 +252,11 @@ export default function HomeProdutorPT() {
                 <p className="text-gray-600 font-medium">Adicione títulos magnéticos e personalizáveis no topo do seu vídeo para prender a atenção.</p>
               </div>
               <div className="bg-black w-full flex items-center justify-center relative overflow-hidden">
-                <video 
+                <video preload="metadata" 
                   className="w-full h-auto max-h-[600px] object-contain" 
                   autoPlay 
                   loop 
-                  muted 
-                  playsInline
+                  muted playsInline 
                   src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/2demo%20headline%20titulo.mov"
                 />
               </div>
@@ -275,12 +269,11 @@ export default function HomeProdutorPT() {
                 <p className="text-gray-600 font-medium">Simulada para aumentar a retenção do seu vídeo (exclusivo).</p>
               </div>
               <div className="bg-black w-full flex items-center justify-center relative overflow-hidden">
-                <video 
+                <video preload="metadata" 
                   className="w-full h-auto max-h-[600px] object-contain" 
                   autoPlay 
                   loop 
-                  muted 
-                  playsInline
+                  muted playsInline 
                   src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/demo%20barra%20progresso.mp4"
                 />
               </div>
@@ -290,7 +283,7 @@ export default function HomeProdutorPT() {
           <div className="grid md:grid-cols-2 gap-4 md:gap-6 max-w-5xl mx-auto">
             {[
               "Legendas — transcrever e exportar o vídeo inteiro legendado",
-              "Cortes virais — detectar trechos curtos virais de conteúdo de vídeos longos",
+              "Cortes inteligentes — detectar trechos curtos e interessantes de vídeos longos",
               "Funciona em todos idiomas",
               "Cortes Editáveis",
               "Animações completas",
@@ -375,6 +368,20 @@ export default function HomeProdutorPT() {
             Pagamento 100% seguro
           </p>
         </section>
+
+        <footer className="mt-16 pb-12 text-center text-gray-400 text-xs max-w-4xl mx-auto px-4 space-y-4">
+          <p className="font-medium leading-relaxed">
+            Aviso Legal: Nenhuma informação contida neste produto deve ser interpretada como uma afirmação da obtenção de resultados garantidos ou promessa de ganhos financeiros. Qualquer referência ao desempenho de uma estratégia abordada no conteúdo não é, e não deve ser interpretada como uma recomendação ou como garantia de qualquer resultado específico. Os resultados reais podem variar amplamente de pessoa para pessoa com base no esforço, dedicação e diversos outros fatores externos. Este site não é um esquema de enriquecimento rápido.
+          </p>
+          <p className="font-medium">
+            TALITA REGINA GOMES DE PAULA 41071974840 BR
+          </p>
+          <div className="flex items-center justify-center gap-4 pt-4 border-t border-gray-100 mt-6">
+            <a href="#" className="hover:text-gray-600 transition-colors">Termos de Uso</a>
+            <span>|</span>
+            <a href="#" className="hover:text-gray-600 transition-colors">Políticas de Privacidade</a>
+          </div>
+        </footer>
 
       </main>
     </div>

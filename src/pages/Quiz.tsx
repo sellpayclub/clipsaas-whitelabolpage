@@ -31,7 +31,7 @@ export default function Quiz() {
 
         {/* Header Logo */}
         <div className="pt-12 pb-6 flex justify-center items-center">
-          <img 
+          <img fetchPriority="high" 
             src="https://s3.talitapaixao.com/typebot/public/workspaces/cmr6myovi00001dnqy3r2x68x/typebots/cmrbdsbgy00051dnqxuoll93l/blocks/jg1lo0122z7g4l6ort43kbqz?v=1783473154163" 
             alt="Logo CLIPSAAS" 
             className="h-14 md:h-16 object-contain drop-shadow-sm"
@@ -148,7 +148,7 @@ export default function Quiz() {
       {/* Footer / Legal Info */}
       <footer className="mt-12 text-center text-gray-400 text-xs max-w-2xl px-4 space-y-4">
         <p className="font-medium">
-          Aviso Legal: Nenhuma informação contida neste produto deve ser interpretada como uma afirmação da obtenção de resultados. Qualquer referência ao desempenho passado ou potencial de uma estratégia abordada no conteúdo não é, e não deve ser interpretada como uma recomendação ou como garantia de qualquer resultado específico.
+          Aviso Legal: Nenhuma informação contida neste produto deve ser interpretada como uma afirmação da obtenção de resultados garantidos ou promessa de ganhos financeiros. Qualquer referência ao desempenho de uma estratégia abordada no conteúdo não é, e não deve ser interpretada como uma recomendação ou como garantia de qualquer resultado específico. Os resultados reais podem variar amplamente de pessoa para pessoa com base no esforço, dedicação e diversos outros fatores externos. Este site não é um esquema de enriquecimento rápido.
         </p>
         <p className="font-medium">
           TALITA REGINA GOMES DE PAULA 41071974840 BR

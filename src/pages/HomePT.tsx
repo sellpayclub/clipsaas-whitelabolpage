@@ -124,7 +124,7 @@ export default function App() {
             <div className="bg-gray-800/80 inline-block px-5 sm:px-6 md:px-10 py-5 rounded-2xl border border-gray-700 max-w-3xl mx-auto shadow-inner">
               <p className="text-lg md:text-xl text-gray-300 font-medium leading-relaxed">
                 Custo ORIGINAL de API de vídeo: <strong className="text-white bg-indigo-500/20 px-2 py-1 rounded">MENOS DE 1 CENTAVO POR MINUTO.</strong><br/>
-                <span className="text-red-400 font-black mt-3 block text-xl md:text-2xl">Eles te vendem uma MENSALIDADE E LUCRAM O DOBRO em cima do seu uso!</span>
+                <span className="text-red-400 font-black mt-3 block text-xl md:text-2xl">Eles cobram mensalidades recorrentes que se acumulam ao longo do tempo.</span>
               </p>
             </div>
           </div>
@@ -192,7 +192,7 @@ export default function App() {
               
               <div className="bg-indigo-950/60 p-5 rounded-2xl border border-indigo-500/30 max-w-2xl mx-auto">
                 <p className="text-indigo-100 font-medium text-base md:text-lg">
-                  Custo de API OpenAI. <strong className="text-white">Você mesmo usa sua própria API, não lucramos com seu uso.</strong>
+                  Custo de API OpenAI. <strong className="text-white">Você integra diretamente com as plataformas, reduzindo custos intermediários.</strong>
                 </p>
               </div>
             </div>
@@ -203,7 +203,7 @@ export default function App() {
         <section className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
           <div className="space-y-6 md:space-y-8 order-2 lg:order-1 text-center lg:text-left">
             <h2 className="text-[1.75rem] md:text-4xl font-bold text-gray-900 tracking-tight leading-tight">
-              Enquanto todo mundo paga mensalidades... você é dono e lucra muito mais.
+              Esqueça as mensalidades recorrentes... tenha acesso à sua própria ferramenta de cortes.
             </h2>
             <ul className="space-y-5 text-gray-600 text-lg md:text-xl font-medium">
               <li className="flex items-center justify-center lg:justify-start gap-4"><Check className="text-green-500 w-6 h-6 shrink-0" /> Você compra uma única vez.</li>
@@ -227,11 +227,10 @@ export default function App() {
                 <div className="w-3 h-3 rounded-full bg-amber-400"></div>
                 <div className="w-3 h-3 rounded-full bg-green-400"></div>
               </div>
-              <video 
+              <video preload="metadata" 
                 autoPlay 
                 loop 
-                muted 
-                playsInline 
+                muted playsInline 
                 className="w-full h-auto aspect-video bg-black object-cover"
                 src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/VIDEOS%20CORTES/VIDEO%20GERANDO%20CORTES%20ANIMACAO%20.mp4"
               ></video>
@@ -271,11 +270,10 @@ export default function App() {
                 <div className="w-2.5 sm:w-3 h-2.5 sm:h-3 rounded-full bg-amber-400"></div>
                 <div className="w-2.5 sm:w-3 h-2.5 sm:h-3 rounded-full bg-green-400"></div>
               </div>
-              <video 
+              <video preload="metadata" 
                 autoPlay 
                 loop 
-                muted 
-                playsInline 
+                muted playsInline 
                 className="w-full h-auto aspect-video bg-black object-cover"
                 src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/VIDEOS%20CORTES/menor%20video%2002%20demo.mp4"
               ></video>
@@ -299,16 +297,15 @@ export default function App() {
             {/* Feature 1 */}
             <div className="bg-gray-50 rounded-[2rem] border border-gray-100 shadow-sm overflow-hidden flex flex-col">
               <div className="p-6 md:p-8 flex-1">
-                <h3 className="text-xl md:text-2xl font-black text-gray-900 mb-2">Formatos Virais</h3>
-                <p className="text-gray-600 font-medium">Templates e formatos editáveis virais (tela dividida, estilo choquei, etc).</p>
+                <h3 className="text-xl md:text-2xl font-black text-gray-900 mb-2">Formatos Populares</h3>
+                <p className="text-gray-600 font-medium">Templates e formatos editáveis populares (tela dividida, estilo choquei, etc).</p>
               </div>
               <div className="bg-black w-full flex items-center justify-center relative overflow-hidden">
-                <video 
+                <video preload="metadata" 
                   className="w-full h-auto max-h-[600px] object-contain" 
                   autoPlay 
                   loop 
-                  muted 
-                  playsInline
+                  muted playsInline 
                   src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/demo%201%20formatos%20virais.mp4"
                 />
               </div>
@@ -321,12 +318,11 @@ export default function App() {
                 <p className="text-gray-600 font-medium">Legendas prontas, animadas e totalmente editáveis.</p>
               </div>
               <div className="bg-black w-full flex items-center justify-center relative overflow-hidden">
-                <video 
+                <video preload="metadata" 
                   className="w-full h-auto max-h-[600px] object-contain" 
                   autoPlay 
                   loop 
-                  muted 
-                  playsInline
+                  muted playsInline 
                   src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/5demo.mov"
                 />
               </div>
@@ -339,12 +335,11 @@ export default function App() {
                 <p className="text-gray-600 font-medium">Adicione títulos magnéticos e personalizáveis no topo do seu vídeo para prender a atenção.</p>
               </div>
               <div className="bg-black w-full flex items-center justify-center relative overflow-hidden">
-                <video 
+                <video preload="metadata" 
                   className="w-full h-auto max-h-[600px] object-contain" 
                   autoPlay 
                   loop 
-                  muted 
-                  playsInline
+                  muted playsInline 
                   src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/2demo%20headline%20titulo.mov"
                 />
               </div>
@@ -357,12 +352,11 @@ export default function App() {
                 <p className="text-gray-600 font-medium">Simulada para aumentar a retenção do seu vídeo (exclusivo).</p>
               </div>
               <div className="bg-black w-full flex items-center justify-center relative overflow-hidden">
-                <video 
+                <video preload="metadata" 
                   className="w-full h-auto max-h-[600px] object-contain" 
                   autoPlay 
                   loop 
-                  muted 
-                  playsInline
+                  muted playsInline 
                   src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/demo%20barra%20progresso.mp4"
                 />
               </div>
@@ -372,7 +366,7 @@ export default function App() {
           <div className="grid md:grid-cols-2 gap-4 md:gap-6 max-w-5xl mx-auto">
             {[
               "Legendas — transcrever e exportar o vídeo inteiro legendado",
-              "Cortes virais — detectar trechos curtos virais de conteúdo de vídeos longos",
+              "Cortes inteligentes — detectar trechos curtos e interessantes de vídeos longos",
               "Funciona em todos idiomas",
               "Cortes Editáveis",
               "Animações completas",
@@ -457,6 +451,20 @@ export default function App() {
             Pagamento 100% seguro
           </p>
         </section>
+
+        <footer className="mt-16 pb-12 text-center text-gray-400 text-xs max-w-4xl mx-auto px-4 space-y-4">
+          <p className="font-medium leading-relaxed">
+            Aviso Legal: Nenhuma informação contida neste produto deve ser interpretada como uma afirmação da obtenção de resultados garantidos ou promessa de ganhos financeiros. Qualquer referência ao desempenho de uma estratégia abordada no conteúdo não é, e não deve ser interpretada como uma recomendação ou como garantia de qualquer resultado específico. Os resultados reais podem variar amplamente de pessoa para pessoa com base no esforço, dedicação e diversos outros fatores externos. Este site não é um esquema de enriquecimento rápido.
+          </p>
+          <p className="font-medium">
+            TALITA REGINA GOMES DE PAULA 41071974840 BR
+          </p>
+          <div className="flex items-center justify-center gap-4 pt-4 border-t border-gray-100 mt-6">
+            <a href="#" className="hover:text-gray-600 transition-colors">Termos de Uso</a>
+            <span>|</span>
+            <a href="#" className="hover:text-gray-600 transition-colors">Políticas de Privacidade</a>
+          </div>
+        </footer>
 
       </main>
     </div>
