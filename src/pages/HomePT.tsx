@@ -1,4 +1,5 @@
 import { Check, CheckCircle2, ChevronRight, X, Video, AlertCircle } from 'lucide-react';
+import LazyVideo from '../LazyVideo';
 
 export default function App() {
   const checkoutLink = "https://app.clipsaas.site/checkout";
@@ -227,13 +228,7 @@ export default function App() {
                 <div className="w-3 h-3 rounded-full bg-amber-400"></div>
                 <div className="w-3 h-3 rounded-full bg-green-400"></div>
               </div>
-              <video preload="metadata" 
-                autoPlay 
-                loop 
-                muted playsInline 
-                className="w-full h-auto aspect-video bg-black object-cover"
-                src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/VIDEOS%20CORTES/VIDEO%20GERANDO%20CORTES%20ANIMACAO%20.mp4"
-              ></video>
+              <LazyVideo videoClassName="w-full h-auto aspect-video bg-black object-cover" src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/VIDEOS%20CORTES/VIDEO%20GERANDO%20CORTES%20ANIMACAO%20.mp4" />
             </div>
           </div>
         </section>
@@ -270,13 +265,7 @@ export default function App() {
                 <div className="w-2.5 sm:w-3 h-2.5 sm:h-3 rounded-full bg-amber-400"></div>
                 <div className="w-2.5 sm:w-3 h-2.5 sm:h-3 rounded-full bg-green-400"></div>
               </div>
-              <video preload="metadata" 
-                autoPlay 
-                loop 
-                muted playsInline 
-                className="w-full h-auto aspect-video bg-black object-cover"
-                src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/VIDEOS%20CORTES/menor%20video%2002%20demo.mp4"
-              ></video>
+              <LazyVideo videoClassName="w-full h-auto aspect-video bg-black object-cover" src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/VIDEOS%20CORTES/menor%20video%2002%20demo.mp4" />
             </div>
           </div>
         </section>
@@ -301,13 +290,7 @@ export default function App() {
                 <p className="text-gray-600 font-medium">Templates e formatos editáveis populares (tela dividida, estilo choquei, etc).</p>
               </div>
               <div className="bg-black w-full flex items-center justify-center relative overflow-hidden">
-                <video preload="metadata" 
-                  className="w-full h-auto max-h-[600px] object-contain" 
-                  autoPlay 
-                  loop 
-                  muted playsInline 
-                  src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/demo%201%20formatos%20virais.mp4"
-                />
+                <LazyVideo videoClassName="w-full h-auto max-h-[600px] object-contain" src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/demo%201%20formatos%20virais.mp4" />
               </div>
             </div>
 
@@ -318,13 +301,7 @@ export default function App() {
                 <p className="text-gray-600 font-medium">Legendas prontas, animadas e totalmente editáveis.</p>
               </div>
               <div className="bg-black w-full flex items-center justify-center relative overflow-hidden">
-                <video preload="metadata" 
-                  className="w-full h-auto max-h-[600px] object-contain" 
-                  autoPlay 
-                  loop 
-                  muted playsInline 
-                  src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/5demo.mov"
-                />
+                <LazyVideo videoClassName="w-full h-auto max-h-[600px] object-contain" src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/5demo.mov" />
               </div>
             </div>
 
@@ -335,13 +312,7 @@ export default function App() {
                 <p className="text-gray-600 font-medium">Adicione títulos magnéticos e personalizáveis no topo do seu vídeo para prender a atenção.</p>
               </div>
               <div className="bg-black w-full flex items-center justify-center relative overflow-hidden">
-                <video preload="metadata" 
-                  className="w-full h-auto max-h-[600px] object-contain" 
-                  autoPlay 
-                  loop 
-                  muted playsInline 
-                  src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/2demo%20headline%20titulo.mov"
-                />
+                <LazyVideo videoClassName="w-full h-auto max-h-[600px] object-contain" src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/2demo%20headline%20titulo.mov" />
               </div>
             </div>
 
@@ -352,13 +323,7 @@ export default function App() {
                 <p className="text-gray-600 font-medium">Simulada para aumentar a retenção do seu vídeo (exclusivo).</p>
               </div>
               <div className="bg-black w-full flex items-center justify-center relative overflow-hidden">
-                <video preload="metadata" 
-                  className="w-full h-auto max-h-[600px] object-contain" 
-                  autoPlay 
-                  loop 
-                  muted playsInline 
-                  src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/demo%20barra%20progresso.mp4"
-                />
+                <LazyVideo videoClassName="w-full h-auto max-h-[600px] object-contain" src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/demo%20barra%20progresso.mp4" />
               </div>
             </div>
           </div>

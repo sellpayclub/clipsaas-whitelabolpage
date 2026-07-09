@@ -1,4 +1,5 @@
 import { Check, CheckCircle2, ChevronRight, X, Video, AlertCircle } from 'lucide-react';
+import LazyVideo from '../LazyVideo';
 
 export default function HomeProdutorPT() {
   const checkoutLink = "https://app.clipsaas.site/checkout";
@@ -35,13 +36,15 @@ export default function HomeProdutorPT() {
           </div>
 
           <div className="w-full max-w-4xl mx-auto rounded-3xl overflow-hidden shadow-2xl border-[8px] sm:border-[12px] border-gray-900 bg-gray-900 relative">
-            <video preload="metadata" 
-              autoPlay 
-              loop 
-              muted playsInline 
-              className="w-full h-auto object-cover bg-black"
-              src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/VIDEOS%20CORTES/VIDEO%20GERANDO%20CORTES%20ANIMACAO%20.mp4"
-            ></video>
+            <video 
+      autoPlay 
+      loop 
+      muted 
+      playsInline 
+      preload="auto" 
+      className="w-full h-auto object-cover bg-black"
+      src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/VIDEOS%20CORTES/VIDEO%20GERANDO%20CORTES%20ANIMACAO%20.mp4"
+    />
           </div>
         </section>
 
@@ -53,15 +56,15 @@ export default function HomeProdutorPT() {
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 w-full">
             <div className="flex flex-col items-center gap-3">
-              <img fetchPriority="high" decoding="async" src="https://s3.talitapaixao.com/typebot/public/workspaces/cmr6myovi00001dnqy3r2x68x/typebots/cmrbdsbgy00051dnqxuoll93l/blocks/bv3314xjspn5kdudbgjnasm6?v=1783512403602" alt="Pablo Marçal" className="w-full max-w-[280px] sm:max-w-[320px] md:w-full h-auto rounded-3xl shadow-2xl border-[6px] border-indigo-50 object-contain" />
+              <img loading="lazy" decoding="async" src="https://s3.talitapaixao.com/typebot/public/workspaces/cmr6myovi00001dnqy3r2x68x/typebots/cmrbdsbgy00051dnqxuoll93l/blocks/bv3314xjspn5kdudbgjnasm6?v=1783512403602" alt="Pablo Marçal" className="w-full max-w-[280px] sm:max-w-[320px] md:w-full h-auto rounded-3xl shadow-2xl border-[6px] border-indigo-50 object-contain" />
               <p className="font-bold text-gray-800 text-xl">Pablo Marçal</p>
             </div>
             <div className="flex flex-col items-center gap-3">
-              <img fetchPriority="high" decoding="async" src="https://s3.talitapaixao.com/typebot/public/workspaces/cmr6myovi00001dnqy3r2x68x/typebots/cmrbdsbgy00051dnqxuoll93l/blocks/dubfqlg05kwuon9o50gzndzg?v=1783512404258" alt="Paulo Vieira" className="w-full max-w-[280px] sm:max-w-[320px] md:w-full h-auto rounded-3xl shadow-2xl border-[6px] border-indigo-50 object-contain" />
+              <img loading="lazy" decoding="async" src="https://s3.talitapaixao.com/typebot/public/workspaces/cmr6myovi00001dnqy3r2x68x/typebots/cmrbdsbgy00051dnqxuoll93l/blocks/dubfqlg05kwuon9o50gzndzg?v=1783512404258" alt="Paulo Vieira" className="w-full max-w-[280px] sm:max-w-[320px] md:w-full h-auto rounded-3xl shadow-2xl border-[6px] border-indigo-50 object-contain" />
               <p className="font-bold text-gray-800 text-xl">Paulo Vieira</p>
             </div>
             <div className="flex flex-col items-center gap-3">
-              <img fetchPriority="high" decoding="async" src="https://s3.talitapaixao.com/typebot/public/workspaces/cmr6myovi00001dnqy3r2x68x/typebots/cmrbdsbgy00051dnqxuoll93l/blocks/bkbboavvwi8emeuupcaeh2g1?v=1783512404805" alt="Renato Cariani" className="w-full max-w-[280px] sm:max-w-[320px] md:w-full h-auto rounded-3xl shadow-2xl border-[6px] border-indigo-50 object-contain" />
+              <img loading="lazy" decoding="async" src="https://s3.talitapaixao.com/typebot/public/workspaces/cmr6myovi00001dnqy3r2x68x/typebots/cmrbdsbgy00051dnqxuoll93l/blocks/bkbboavvwi8emeuupcaeh2g1?v=1783512404805" alt="Renato Cariani" className="w-full max-w-[280px] sm:max-w-[320px] md:w-full h-auto rounded-3xl shadow-2xl border-[6px] border-indigo-50 object-contain" />
               <p className="font-bold text-gray-800 text-xl">Renato Cariani</p>
             </div>
           </div>
@@ -144,13 +147,7 @@ export default function HomeProdutorPT() {
                 <div className="w-3 h-3 rounded-full bg-amber-400"></div>
                 <div className="w-3 h-3 rounded-full bg-green-400"></div>
               </div>
-              <video preload="metadata" 
-                autoPlay 
-                loop 
-                muted playsInline 
-                className="w-full h-auto aspect-video bg-black object-cover"
-                src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/VIDEOS%20CORTES/VIDEO%20GERANDO%20CORTES%20ANIMACAO%20.mp4"
-              ></video>
+              <LazyVideo videoClassName="w-full h-auto aspect-video bg-black object-cover" src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/VIDEOS%20CORTES/VIDEO%20GERANDO%20CORTES%20ANIMACAO%20.mp4" />
             </div>
           </div>
         </section>
@@ -187,13 +184,7 @@ export default function HomeProdutorPT() {
                 <div className="w-2.5 sm:w-3 h-2.5 sm:h-3 rounded-full bg-amber-400"></div>
                 <div className="w-2.5 sm:w-3 h-2.5 sm:h-3 rounded-full bg-green-400"></div>
               </div>
-              <video preload="metadata" 
-                autoPlay 
-                loop 
-                muted playsInline 
-                className="w-full h-auto aspect-video bg-black object-cover"
-                src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/VIDEOS%20CORTES/menor%20video%2002%20demo.mp4"
-              ></video>
+              <LazyVideo videoClassName="w-full h-auto aspect-video bg-black object-cover" src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/VIDEOS%20CORTES/menor%20video%2002%20demo.mp4" />
             </div>
           </div>
         </section>
@@ -218,13 +209,7 @@ export default function HomeProdutorPT() {
                 <p className="text-gray-600 font-medium">Templates e formatos editáveis populares (tela dividida, estilo choquei, etc).</p>
               </div>
               <div className="bg-black w-full flex items-center justify-center relative overflow-hidden">
-                <video preload="metadata" 
-                  className="w-full h-auto max-h-[600px] object-contain" 
-                  autoPlay 
-                  loop 
-                  muted playsInline 
-                  src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/demo%201%20formatos%20virais.mp4"
-                />
+                <LazyVideo videoClassName="w-full h-auto max-h-[600px] object-contain" src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/demo%201%20formatos%20virais.mp4" />
               </div>
             </div>
 
@@ -235,13 +220,7 @@ export default function HomeProdutorPT() {
                 <p className="text-gray-600 font-medium">Legendas prontas, animadas e totalmente editáveis.</p>
               </div>
               <div className="bg-black w-full flex items-center justify-center relative overflow-hidden">
-                <video preload="metadata" 
-                  className="w-full h-auto max-h-[600px] object-contain" 
-                  autoPlay 
-                  loop 
-                  muted playsInline 
-                  src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/5demo.mov"
-                />
+                <LazyVideo videoClassName="w-full h-auto max-h-[600px] object-contain" src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/5demo.mov" />
               </div>
             </div>
 
@@ -252,13 +231,7 @@ export default function HomeProdutorPT() {
                 <p className="text-gray-600 font-medium">Adicione títulos magnéticos e personalizáveis no topo do seu vídeo para prender a atenção.</p>
               </div>
               <div className="bg-black w-full flex items-center justify-center relative overflow-hidden">
-                <video preload="metadata" 
-                  className="w-full h-auto max-h-[600px] object-contain" 
-                  autoPlay 
-                  loop 
-                  muted playsInline 
-                  src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/2demo%20headline%20titulo.mov"
-                />
+                <LazyVideo videoClassName="w-full h-auto max-h-[600px] object-contain" src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/2demo%20headline%20titulo.mov" />
               </div>
             </div>
 
@@ -269,13 +242,7 @@ export default function HomeProdutorPT() {
                 <p className="text-gray-600 font-medium">Simulada para aumentar a retenção do seu vídeo (exclusivo).</p>
               </div>
               <div className="bg-black w-full flex items-center justify-center relative overflow-hidden">
-                <video preload="metadata" 
-                  className="w-full h-auto max-h-[600px] object-contain" 
-                  autoPlay 
-                  loop 
-                  muted playsInline 
-                  src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/demo%20barra%20progresso.mp4"
-                />
+                <LazyVideo videoClassName="w-full h-auto max-h-[600px] object-contain" src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/demo%20barra%20progresso.mp4" />
               </div>
             </div>
           </div>
