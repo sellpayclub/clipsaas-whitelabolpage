@@ -4,16 +4,15 @@ export default function HomeEN() {
   const checkoutLink = "https://pay.kiwify.com/ibfXqSJ";
 
   return (
-    <div className="min-h-screen bg-gray-50 text-gray-900 font-sans selection:bg-indigo-500/30 pt-16">
+    <div className="min-h-screen bg-gray-50 text-gray-900 font-sans selection:bg-indigo-500/30 pt-20 sm:pt-24">
       {/* Header / Logo */}
-      <header className="fixed top-0 inset-x-0 h-16 bg-white/90 backdrop-blur-lg border-b border-gray-200 z-50 flex items-center justify-center md:justify-start">
+      <header className="fixed top-0 inset-x-0 h-20 sm:h-24 bg-white/90 backdrop-blur-lg border-b border-gray-200 z-50 flex items-center justify-center md:justify-start">
         <div className="w-full max-w-5xl mx-auto px-4 flex items-center justify-center md:justify-start">
-          <div className="flex items-center gap-2 font-black text-xl tracking-tighter text-gray-900">
-            <div className="bg-indigo-600 p-1.5 rounded-lg">
-              <Video className="w-5 h-5 text-white" />
-            </div>
-            CLIPSAAS
-          </div>
+          <img 
+            src="https://s3.talitapaixao.com/typebot/public/workspaces/cmr6myovi00001dnqy3r2x68x/typebots/cmrbdsbgy00051dnqxuoll93l/blocks/jg1lo0122z7g4l6ort43kbqz?v=1783473154163" 
+            alt="Logo CLIPSAAS" 
+            className="h-16 sm:h-16 md:h-16 object-contain drop-shadow-[0_2px_15px_rgba(0,0,0,1)]"
+          />
         </div>
       </header>
 

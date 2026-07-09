@@ -1,20 +1,20 @@
-import { Check, CheckCircle2, ChevronRight, X, Video, AlertCircle } from 'lucide-react';
+import { CheckCircle2, Play, AlertCircle, Sparkles, ChevronRight, Share2, MousePointerClick, Zap, Star, X, Check, Video } from 'lucide-react';
+import CountdownTimer from '../CountdownTimer';
 import LazyVideo from '../LazyVideo';
 
 export default function HomeProdutorPT() {
   const checkoutLink = "https://app.clipsaas.site/checkout";
 
   return (
-    <div className="min-h-screen bg-gray-50 text-gray-900 font-sans selection:bg-indigo-500/30 pt-16">
+    <div className="min-h-screen bg-gray-50 text-gray-900 font-sans selection:bg-indigo-500/30 pt-20 sm:pt-24">
       {/* Header / Logo */}
-      <header className="fixed top-0 inset-x-0 h-16 bg-white/90 backdrop-blur-lg border-b border-gray-200 z-50 flex items-center justify-center md:justify-start">
+      <header className="fixed top-0 inset-x-0 h-20 sm:h-24 bg-white/90 backdrop-blur-lg border-b border-gray-200 z-50 flex items-center justify-center md:justify-start">
         <div className="w-full max-w-5xl mx-auto px-4 flex items-center justify-center md:justify-start">
-          <div className="flex items-center gap-2 font-black text-xl tracking-tighter text-gray-900">
-            <div className="bg-indigo-600 p-1.5 rounded-lg">
-              <Video className="w-5 h-5 text-white" />
-            </div>
-            CLIPSAAS
-          </div>
+          <img 
+            src="https://s3.talitapaixao.com/typebot/public/workspaces/cmr6myovi00001dnqy3r2x68x/typebots/cmrbdsbgy00051dnqxuoll93l/blocks/jg1lo0122z7g4l6ort43kbqz?v=1783473154163" 
+            alt="Logo CLIPSAAS" 
+            className="h-16 sm:h-16 md:h-16 object-contain drop-shadow-[0_2px_15px_rgba(0,0,0,1)]"
+          />
         </div>
       </header>
 
@@ -28,7 +28,7 @@ export default function HomeProdutorPT() {
         <section className="space-y-10 md:space-y-12 text-center flex flex-col items-center">
           <div className="space-y-4 md:space-y-6 max-w-4xl">
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-[1.15] tracking-tight text-gray-900 px-2">
-              Transforme 1 Vídeo Longo em Dezenas de vídeos curtos engajadores.
+              Transforme 1 Vídeo Longo em Dezenas de vídeos VIRAIS.
             </h1>
             <p className="text-xl md:text-2xl text-gray-600 font-bold">
               Prontos para postar nas suas redes sociais
@@ -291,47 +291,48 @@ export default function HomeProdutorPT() {
         </section>
 
         {/* PRICING & FINAL CTA */}
-        <section className="text-center space-y-8 md:space-y-10 bg-white p-6 sm:p-10 md:p-16 rounded-[2rem] sm:rounded-[2.5rem] border border-gray-100 shadow-2xl max-w-4xl mx-auto relative overflow-hidden">
-          <div className="absolute top-0 inset-x-0 h-3 bg-green-500"></div>
+        <section className="text-center space-y-4 sm:space-y-6 md:space-y-8 bg-white p-5 sm:p-8 md:p-12 rounded-[2rem] sm:rounded-[2.5rem] border border-gray-100 shadow-xl sm:shadow-2xl max-w-2xl mx-auto relative overflow-hidden">
+          <div className="absolute top-0 inset-x-0 h-2 sm:h-3 bg-green-500"></div>
           
-          <div className="space-y-2 md:space-y-4 pt-4">
-            <h2 className="text-[2.25rem] md:text-5xl font-black text-gray-900 tracking-tight leading-none">Oferta Especial</h2>
+          <div className="space-y-1 sm:space-y-2 md:space-y-4 pt-1 sm:pt-2">
+            <h2 className="text-[2rem] sm:text-3xl md:text-5xl font-black text-gray-900 tracking-tight leading-none">Oferta Especial</h2>
           </div>
 
-          <div className="py-6 md:py-8 space-y-4">
-            <p className="text-gray-400 text-xl md:text-2xl font-bold line-through decoration-gray-300">
-              De R$ 297,00 (valor original)
-            </p>
-            <div className="flex flex-col items-center justify-center">
-              <span className="text-gray-500 font-bold uppercase tracking-widest text-base md:text-lg mb-2">Por apenas</span>
-              <span className="text-6xl md:text-9xl font-black text-gray-900 tracking-tighter leading-none">
-                R$37,00
-              </span>
-              <span className="bg-green-100 text-green-700 py-1.5 px-5 rounded-full text-xs md:text-sm font-black uppercase tracking-widest mt-4 md:mt-6">
-                *APENAS HOJE*
+          <div className="py-2 space-y-3 sm:space-y-4 max-w-sm mx-auto">
+            <div className="bg-gray-100 text-gray-500 font-bold px-3 py-1.5 sm:px-4 sm:py-2 rounded-lg text-xs sm:text-sm md:text-base line-through opacity-80">
+              LOTE DE LANÇAMENTO: R$ 29,90 (Encerrado)
+            </div>
+            
+            <div className="flex flex-col items-center justify-center pt-1 sm:pt-2">
+              <span className="text-gray-500 font-bold uppercase tracking-widest text-[10px] sm:text-xs md:text-sm mb-0.5 sm:mb-1">Lote Atual</span>
+              <span className="text-[4rem] sm:text-6xl md:text-8xl font-black text-gray-900 tracking-tighter leading-none">
+                R$37<span className="text-2xl sm:text-3xl md:text-5xl text-gray-400">,00</span>
               </span>
             </div>
-            <p className="text-gray-600 font-bold text-lg md:text-xl pt-4 md:pt-6">Pagamento único. Acesso imediato.</p>
+            
+            <CountdownTimer />
+            
+            <p className="text-gray-600 font-bold text-sm sm:text-base md:text-lg pt-2 sm:pt-4">Pagamento único. Acesso imediato.</p>
           </div>
 
-          <div className="space-y-2 text-gray-500 bg-gray-50 p-4 md:p-6 rounded-2xl border border-gray-100 max-w-2xl mx-auto">
-            <p className="text-base md:text-lg">Sem mensalidades. Sem taxas escondidas.</p>
-            <p className="text-gray-900 font-bold text-xl md:text-2xl">Você é dono do software para sempre!</p>
+          <div className="space-y-1 sm:space-y-2 text-gray-500 bg-gray-50 p-3 sm:p-4 rounded-xl sm:rounded-2xl border border-gray-100 w-full mx-auto">
+            <p className="text-xs sm:text-sm md:text-base">Sem mensalidades.</p>
+            <p className="text-gray-900 font-bold text-base sm:text-lg md:text-xl leading-tight">Você é dono do software para sempre!</p>
           </div>
 
-          <div className="pt-6 md:pt-8 pb-2 md:pb-4">
+          <div className="pt-2 pb-1 sm:pb-2">
             <a 
               href={checkoutLink}
-              className="w-full max-w-md mx-auto block group"
+              className="w-full mx-auto block group"
             >
-              <button className="w-full relative overflow-hidden bg-green-500 hover:bg-green-600 transition-all active:scale-95 text-white font-black text-xl md:text-2xl py-5 md:py-6 px-6 md:px-8 rounded-2xl shadow-xl shadow-green-500/20 flex items-center justify-center gap-2 md:gap-3">
+              <button className="w-full relative overflow-hidden bg-green-500 hover:bg-green-600 transition-all active:scale-95 text-white font-black text-lg sm:text-xl md:text-2xl py-3.5 sm:py-4 md:py-5 px-4 sm:px-6 rounded-xl sm:rounded-2xl shadow-xl shadow-green-500/20 flex items-center justify-center gap-2">
                 COMPRAR AGORA
-                <ChevronRight className="w-6 h-6 md:w-8 md:h-8 group-hover:translate-x-1 transition-transform" />
+                <ChevronRight className="w-5 h-5 sm:w-6 sm:h-6 md:w-8 md:h-8 group-hover:translate-x-1 transition-transform" />
               </button>
             </a>
           </div>
           
-          <p className="text-sm text-gray-400 font-bold uppercase tracking-widest flex items-center justify-center gap-2">
+          <p className="text-[10px] sm:text-xs text-gray-400 font-bold uppercase tracking-widest flex items-center justify-center gap-2">
             Pagamento 100% seguro
           </p>
         </section>
