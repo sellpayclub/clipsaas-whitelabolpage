@@ -12,6 +12,7 @@ export default function Quiz() {
   };
 
   const handleFinish = () => {
+    import('../pixel').then(({ trackPixelEvent }) => trackPixelEvent('Lead'));
     setLoading(true);
     setTimeout(() => {
       if (profile === 'clipador') {

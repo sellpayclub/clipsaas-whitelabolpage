@@ -111,7 +111,7 @@ export default function HomeProdutorPT() {
               allowFullScreen
             ></iframe>
           </div>
-          <a href={checkoutLink} className="w-full max-w-md block mx-auto group">
+          <a href={checkoutLink} onClick={() => import('../pixel').then(({ trackPixelEvent }) => trackPixelEvent('InitiateCheckout'))} className="w-full max-w-md block mx-auto group">
             <button className="w-full relative overflow-hidden bg-green-500 hover:bg-green-600 transition-all text-white font-black text-xl py-5 px-8 rounded-2xl shadow-xl shadow-green-500/30 flex items-center justify-center gap-3">
               QUERO MEU SOFTWARE VITALÍCIO
               <ChevronRight className="w-6 h-6 group-hover:translate-x-1 transition-transform" />
@@ -323,6 +323,7 @@ export default function HomeProdutorPT() {
           <div className="pt-2 pb-1 sm:pb-2">
             <a 
               href={checkoutLink}
+              onClick={() => import('../pixel').then(({ trackPixelEvent }) => trackPixelEvent('InitiateCheckout'))}
               className="w-full mx-auto block group"
             >
               <button className="w-full relative overflow-hidden bg-green-500 hover:bg-green-600 transition-all active:scale-95 text-white font-black text-lg sm:text-xl md:text-2xl py-3.5 sm:py-4 md:py-5 px-4 sm:px-6 rounded-xl sm:rounded-2xl shadow-xl shadow-green-500/20 flex items-center justify-center gap-2">

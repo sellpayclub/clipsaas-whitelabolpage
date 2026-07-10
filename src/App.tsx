@@ -4,6 +4,7 @@ import HomeEN from './pages/HomeEN';
 import HomeES from './pages/HomeES';
 import HomeProdutorPT from './pages/HomeProdutorPT';
 import Quiz from './pages/Quiz';
+import { trackPixelEvent } from './pixel';
 
 export default function App() {
   const [path, setPath] = useState(window.location.pathname);
@@ -15,28 +16,7 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    if (typeof window !== 'undefined' && (window as any).fbq) {
-      (window as any).fbq('track', 'PageView');
-      
-      // Send Server-Side Event (CAPI)
-      const em = localStorage.getItem('user_em') || undefined;
-      const ph = localStorage.getItem('user_ph') || undefined;
-      
-      fetch('/api/pixel/event', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json'
-        },
-        body: JSON.stringify({
-          eventName: 'PageView',
-          eventUrl: window.location.href,
-          userData: {
-            em,
-            ph
-          }
-        })
-      }).catch(err => console.error('Failed to send CAPI event', err));
-    }
+    trackPixelEvent('PageView');
   }, [path]);
 
   if (path === '/esp') {

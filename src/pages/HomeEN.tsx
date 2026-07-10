@@ -56,7 +56,7 @@ export default function HomeEN() {
             ></iframe>
           </div>
 
-          <a href={checkoutLink} className="w-full max-w-md block mx-auto group">
+          <a href={checkoutLink} onClick={() => import('../pixel').then(({ trackPixelEvent }) => trackPixelEvent('InitiateCheckout'))} className="w-full max-w-md block mx-auto group">
             <button className="w-full relative overflow-hidden bg-green-500 hover:bg-green-600 transition-all text-white font-black text-xl py-5 px-8 rounded-2xl shadow-xl shadow-green-500/30 flex items-center justify-center gap-3">
               I WANT MY LIFETIME SOFTWARE
               <ChevronRight className="w-6 h-6 group-hover:translate-x-1 transition-transform" />
@@ -443,6 +443,7 @@ export default function HomeEN() {
           <div className="pt-6 md:pt-8 pb-2 md:pb-4">
             <a 
               href={checkoutLink}
+              onClick={() => import('../pixel').then(({ trackPixelEvent }) => trackPixelEvent('InitiateCheckout'))}
               className="w-full max-w-md mx-auto block group"
             >
               <button className="w-full relative overflow-hidden bg-green-500 hover:bg-green-600 transition-all active:scale-95 text-white font-black text-xl md:text-2xl py-5 md:py-6 px-6 md:px-8 rounded-2xl shadow-xl shadow-green-500/20 flex items-center justify-center gap-2 md:gap-3">
