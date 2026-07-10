@@ -15,7 +15,30 @@
     t.src=v;s=b.getElementsByTagName(e)[0];
     s.parentNode.insertBefore(t,s)}(window, document,'script',
     'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '4238854449777594');
+    
+    // Attempt to extract advanced matching data from URL parameters
+    var urlParams = new URLSearchParams(window.location.search);
+    var advancedMatching = {};
+    
+    var email = urlParams.get('em') || urlParams.get('email');
+    if (email) {
+      advancedMatching.em = email.toLowerCase().trim();
+      localStorage.setItem('user_em', advancedMatching.em);
+    } else {
+      var storedEm = localStorage.getItem('user_em');
+      if (storedEm) advancedMatching.em = storedEm;
+    }
+    
+    var phone = urlParams.get('ph') || urlParams.get('phone');
+    if (phone) {
+      advancedMatching.ph = phone.replace(/[^\d]/g, '');
+      localStorage.setItem('user_ph', advancedMatching.ph);
+    } else {
+      var storedPh = localStorage.getItem('user_ph');
+      if (storedPh) advancedMatching.ph = storedPh;
+    }
+
+    fbq('init', '4238854449777594', advancedMatching);
     fbq('track', 'PageView');
     </script>
     <!-- End Meta Pixel Code -->
