@@ -78,7 +78,7 @@ export default function App() {
                 <X className="w-5 h-5" /> OPUSCLIP
               </span>
               <span className="flex items-center gap-2 bg-red-50 text-red-700 px-5 py-2.5 rounded-full border border-red-100 font-bold text-sm md:text-base">
-                <X className="w-5 h-5" /> REAL OFICIAL
+                <X className="w-5 h-5" /> OUTRAS PLATAFORMAS
               </span>
               <span className="flex items-center gap-2 bg-gray-100 text-gray-600 px-5 py-2.5 rounded-full border border-gray-200 font-bold text-sm md:text-base">
                 <X className="w-5 h-5" /> OU QUALQUER OUTRO!
@@ -140,7 +140,7 @@ export default function App() {
                   <X className="w-8 h-8 text-red-500" />
                 </div>
                 <div>
-                  <h4 className="text-2xl font-black text-white mb-1">REAL OFICIAL</h4>
+                  <h4 className="text-2xl font-black text-white mb-1">CONCORRENTES</h4>
                   <p className="text-red-400 font-black text-3xl">R$99,90<span className="text-lg font-bold text-red-400/70">/mês</span></p>
                 </div>
                 <div className="bg-red-500/10 text-red-300 py-3 px-4 rounded-xl font-bold text-sm border border-red-500/20">
@@ -422,9 +422,6 @@ export default function App() {
         <footer className="mt-16 pb-12 text-center text-gray-400 text-xs max-w-4xl mx-auto px-4 space-y-4">
           <p className="font-medium leading-relaxed">
             Aviso Legal: Nenhuma informação contida neste produto deve ser interpretada como uma afirmação da obtenção de resultados garantidos ou promessa de ganhos financeiros. Qualquer referência ao desempenho de uma estratégia abordada no conteúdo não é, e não deve ser interpretada como uma recomendação ou como garantia de qualquer resultado específico. Os resultados reais podem variar amplamente de pessoa para pessoa com base no esforço, dedicação e diversos outros fatores externos. Este site não é um esquema de enriquecimento rápido.
-          </p>
-          <p className="font-medium">
-            TALITA REGINA GOMES DE PAULA 41071974840 BR
           </p>
           <div className="flex items-center justify-center gap-4 pt-4 border-t border-gray-100 mt-6">
             <a href="#" className="hover:text-gray-600 transition-colors">Termos de Uso</a>

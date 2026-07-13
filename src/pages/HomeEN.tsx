@@ -76,7 +76,7 @@ export default function HomeEN() {
                 <X className="w-5 h-5" /> OPUSCLIP
               </span>
               <span className="flex items-center gap-2 bg-red-50 text-red-700 px-5 py-2.5 rounded-full border border-red-100 font-bold text-sm md:text-base">
-                <X className="w-5 h-5" /> REAL OFFICIAL
+                <X className="w-5 h-5" /> OTHER PLATFORMS
               </span>
               <span className="flex items-center gap-2 bg-gray-100 text-gray-600 px-5 py-2.5 rounded-full border border-gray-200 font-bold text-sm md:text-base">
                 <X className="w-5 h-5" /> OR ANY OTHER!
@@ -138,7 +138,7 @@ export default function HomeEN() {
                   <X className="w-8 h-8 text-red-500" />
                 </div>
                 <div>
-                  <h4 className="text-2xl font-black text-white mb-1">REAL OFFICIAL</h4>
+                  <h4 className="text-2xl font-black text-white mb-1">COMPETITORS</h4>
                   <p className="text-red-400 font-black text-3xl">R$99,90<span className="text-lg font-bold text-red-400/70">/mês</span></p>
                 </div>
                 <div className="bg-red-500/10 text-red-300 py-3 px-4 rounded-xl font-bold text-sm border border-red-500/20">

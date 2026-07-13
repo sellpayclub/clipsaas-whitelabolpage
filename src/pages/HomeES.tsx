@@ -116,7 +116,7 @@ export default function HomeES() {
                 <X className="w-5 h-5" /> OPUSCLIP
               </span>
               <span className="flex items-center gap-2 bg-red-50 text-red-700 px-5 py-2.5 rounded-full border border-red-100 font-bold text-sm md:text-base">
-                <X className="w-5 h-5" /> REAL OFICIAL
+                <X className="w-5 h-5" /> OTRAS PLATAFORMAS
               </span>
               <span className="flex items-center gap-2 bg-gray-100 text-gray-600 px-5 py-2.5 rounded-full border border-gray-200 font-bold text-sm md:text-base">
                 <X className="w-5 h-5" /> ¡O CUALQUIER OTRO!
@@ -178,7 +178,7 @@ export default function HomeES() {
                   <X className="w-8 h-8 text-red-500" />
                 </div>
                 <div>
-                  <h4 className="text-2xl font-black text-white mb-1">REAL OFICIAL</h4>
+                  <h4 className="text-2xl font-black text-white mb-1">COMPETIDORES</h4>
                   <p className="text-red-400 font-black text-3xl">$99,90<span className="text-lg font-bold text-red-400/70">/mes</span></p>
                 </div>
                 <div className="bg-red-500/10 text-red-300 py-3 px-4 rounded-xl font-bold text-sm border border-red-500/20">
@@ -462,9 +462,6 @@ export default function HomeES() {
         <footer className="mt-16 pb-12 text-center text-gray-400 text-xs max-w-4xl mx-auto px-4 space-y-4">
           <p className="font-medium leading-relaxed">
             Aviso Legal: Ninguna información contenida en este producto debe ser interpretada como una afirmación de la obtención de resultados garantizados o promesa de ganancias financieras. Cualquier referencia al rendimiento de una estrategia abordada en el contenido no es, y no debe ser interpretada como una recomendación o como garantía de cualquier resultado específico. Los resultados reales pueden variar ampliamente de persona a persona en función del esfuerzo, la dedicación y otros diversos factores externos. Este sitio no es un esquema de enriquecimiento rápido.
-          </p>
-          <p className="font-medium">
-            TALITA REGINA GOMES DE PAULA 41071974840 BR
           </p>
           <div className="flex items-center justify-center gap-4 pt-4 border-t border-gray-100 mt-6">
             <a href="#" className="hover:text-gray-600 transition-colors">Términos de Uso</a>
