@@ -232,7 +232,7 @@ export default function HomeEN() {
                 muted 
                 playsInline 
                 className="w-full h-auto aspect-video bg-black object-cover"
-                src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/VIDEOS%20CORTES/VIDEO%20GERANDO%20CORTES%20ANIMACAO%20.mp4"
+                src="https://lfrzmaacaxvzjbyqhvuf.supabase.co/storage/v1/object/public/videos/clips.mp4"
               ></video>
             </div>
           </div>
@@ -259,27 +259,7 @@ export default function HomeEN() {
             <span className="bg-gray-100 text-gray-600 px-6 py-3 rounded-full text-sm font-bold tracking-widest uppercase border border-gray-200">Independent of any platform</span>
           </div>
 
-          <div className="space-y-8 md:space-y-10 pt-4">
-            <h2 className="text-[1.75rem] md:text-5xl font-extrabold text-center text-gray-900 tracking-tight leading-tight">
-              - FULL EDITOR WITH AUTOMATIC SUBTITLES
-            </h2>
-            <div className="w-full max-w-4xl mx-auto rounded-2xl overflow-hidden shadow-2xl border border-gray-200 bg-black relative">
-              {/* Fake Browser Header */}
-              <div className="h-8 sm:h-10 bg-gray-100 border-b border-gray-200 flex items-center px-3 sm:px-4 gap-1.5 sm:gap-2">
-                <div className="w-2.5 sm:w-3 h-2.5 sm:h-3 rounded-full bg-red-400"></div>
-                <div className="w-2.5 sm:w-3 h-2.5 sm:h-3 rounded-full bg-amber-400"></div>
-                <div className="w-2.5 sm:w-3 h-2.5 sm:h-3 rounded-full bg-green-400"></div>
-              </div>
-              <video 
-                autoPlay 
-                loop 
-                muted 
-                playsInline 
-                className="w-full h-auto aspect-video bg-black object-cover"
-                src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/VIDEOS%20CORTES/menor%20video%2002%20demo.mp4"
-              ></video>
-            </div>
-          </div>
+
         </section>
 
         {/* FUNCIONALIDADES */}
