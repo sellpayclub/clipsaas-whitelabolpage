@@ -11,6 +11,7 @@ export default function App() {
       <header className="fixed top-0 inset-x-0 h-20 sm:h-24 bg-white/90 backdrop-blur-lg border-b border-gray-200 z-50 flex items-center justify-center md:justify-start">
         <div className="w-full max-w-5xl mx-auto px-4 flex items-center justify-center md:justify-start">
           <img 
+            fetchPriority="high"
             src="https://s3.talitapaixao.com/typebot/public/workspaces/cmr6myovi00001dnqy3r2x68x/typebots/cmrbdsbgy00051dnqxuoll93l/blocks/jg1lo0122z7g4l6ort43kbqz?v=1783473154163" 
             alt="Logo CLIPSAAS" 
             className="h-16 sm:h-16 md:h-16 object-contain drop-shadow-[0_2px_15px_rgba(0,0,0,1)]"
@@ -32,7 +33,7 @@ export default function App() {
         <section className="space-y-10 md:space-y-12 text-center flex flex-col items-center">
           <div className="space-y-4 md:space-y-6 max-w-4xl">
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-extrabold leading-[1.15] tracking-tight text-gray-900 px-2">
-              Tenha seu próprio software de cortes com IA por apenas <span className="text-indigo-600">R$ 37,00</span>
+              Acesso vitalício à plataforma e uso ilimitado por apenas <span className="text-indigo-600">R$ 97,00</span>
             </h1>
             <p className="text-lg md:text-2xl text-gray-600 font-medium">
               (pagamento único e vitalício)
@@ -60,7 +61,7 @@ export default function App() {
 
           <a href={checkoutLink} onClick={() => import('../pixel').then(({ trackPixelEvent }) => trackPixelEvent('InitiateCheckout'))} className="w-full max-w-md block mx-auto group">
             <button className="w-full relative overflow-hidden bg-green-500 hover:bg-green-600 transition-all text-white font-black text-xl py-5 px-8 rounded-2xl shadow-xl shadow-green-500/30 flex items-center justify-center gap-3">
-              QUERO MEU SOFTWARE VITALÍCIO
+              QUERO ACESSO VITALÍCIO AGORA
               <ChevronRight className="w-6 h-6 group-hover:translate-x-1 transition-transform" />
             </button>
           </a>
@@ -87,7 +88,7 @@ export default function App() {
           </div>
 
           <p className="text-center text-lg md:text-xl text-gray-700 leading-relaxed max-w-3xl mx-auto font-medium">
-            Receba o acesso online imediato, 100% pronto para uso sem precisar instalar nada, e seja dono do seu próprio software de cortes automáticos <strong className="text-indigo-600 underline decoration-indigo-200 underline-offset-4">ILIMITADO!</strong>
+            Receba o acesso online imediato, 100% pronto para uso sem precisar instalar nada, e garanta seu <strong className="text-indigo-600 underline decoration-indigo-200 underline-offset-4">Acesso vitalício à plataforma e uso ilimitado!</strong>
           </p>
           
           <div className="grid sm:grid-cols-2 gap-4 max-w-3xl mx-auto pt-6">
@@ -186,7 +187,7 @@ export default function App() {
               
               <div className="flex flex-col md:flex-row items-center justify-center gap-6 md:gap-10 text-white">
                 <div className="text-center bg-white/10 p-6 rounded-3xl border border-white/10 w-full md:w-auto">
-                  <span className="text-5xl md:text-6xl font-black text-green-400 tracking-tighter">R$ 37,00</span>
+                  <span className="text-5xl md:text-6xl font-black text-green-400 tracking-tighter">R$ 97,00</span>
                   <p className="font-bold text-indigo-200 mt-2 uppercase tracking-widest text-sm">(Pagamento Único)</p>
                 </div>
               </div>
@@ -214,7 +215,7 @@ export default function App() {
             </ul>
             <div className="bg-green-50 border border-green-200 rounded-2xl p-6 text-center lg:text-left shadow-sm">
               <p className="font-bold text-2xl text-green-800">
-                Pronto. O software agora é seu!<br/>Para sempre!
+                Pronto. Seu acesso é vitalício e ilimitado!<br/>Para sempre!
               </p>
             </div>
           </div>
@@ -338,7 +339,7 @@ export default function App() {
           <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-8 md:mb-12 text-center tracking-tight">O que você recebe:</h3>
           <div className="grid sm:grid-cols-2 gap-x-8 gap-y-4 sm:gap-y-6 max-w-4xl mx-auto">
             {[
-              "Acesso ONLINE imediato ao software",
+              "Acesso ONLINE imediato e vitalício à plataforma",
               "Não precisa de VPS ou instalação, já está pronto para uso",
               "Chave API própria",
               "Uso vitalício",
@@ -358,6 +359,71 @@ export default function App() {
           </div>
         </section>
 
+        {/* BÔNUS EXCLUSIVOS */}
+        <section className="space-y-8 md:space-y-12">
+          <div className="text-center space-y-4">
+            <span className="bg-indigo-100 text-indigo-800 px-4 py-1.5 rounded-full text-xs sm:text-sm font-extrabold tracking-wider uppercase">
+              Oferta Especial por Tempo Limitado
+            </span>
+            <h2 className="text-3xl md:text-5xl font-black text-gray-900 tracking-tight leading-tight">
+              BÔNUS ESPECIAIS INCLUSOS
+            </h2>
+            <p className="text-lg md:text-xl text-gray-600 font-medium max-w-2xl mx-auto">
+              Ao garantir o seu acesso hoje, você também recebe inteiramente grátis estes dois bônus exclusivos para acelerar seus resultados:
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+            {/* Bônus 1 */}
+            <div className="bg-white rounded-3xl border border-gray-100 p-6 md:p-8 shadow-lg flex flex-col justify-between space-y-6 hover:shadow-xl transition-all duration-300">
+              <div className="space-y-4">
+                <span className="bg-green-100 text-green-800 px-3 py-1 rounded-md text-xs font-bold uppercase tracking-wider">
+                  Bônus 01 - Grátis
+                </span>
+                <h3 className="text-xl sm:text-2xl font-black text-gray-950 leading-tight">
+                  Masterclass: "Como Faturar até R$ 30.000,00 por mês com uma Agencia de CORTES virais"
+                </h3>
+                <p className="text-gray-600 text-sm sm:text-base leading-relaxed">
+                  Aprenda o passo a passo definitivo, do absoluto zero até o seu primeiro cliente, para montar uma agência lucrativa de cortes.
+                </p>
+              </div>
+              <div className="flex justify-center items-center pt-2">
+                <img 
+                  loading="lazy" decoding="async"
+                  src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/imagens/bonus%201%20capa.png" 
+                  alt="Bônus 1 Capa" 
+                  className="w-full max-h-[350px] object-contain rounded-2xl shadow-md border border-gray-100"
+                  referrerPolicy="no-referrer"
+                />
+              </div>
+            </div>
+
+            {/* Bônus 2 */}
+            <div className="bg-white rounded-3xl border border-gray-100 p-6 md:p-8 shadow-lg flex flex-col justify-between space-y-6 hover:shadow-xl transition-all duration-300">
+              <div className="space-y-4">
+                <span className="bg-green-100 text-green-800 px-3 py-1 rounded-md text-xs font-bold uppercase tracking-wider">
+                  Bônus 02 - Grátis
+                </span>
+                <h3 className="text-xl sm:text-2xl font-black text-gray-950 leading-tight">
+                  Como ganhar dinheiro com cortes virais
+                </h3>
+                <p className="text-gray-600 text-sm sm:text-base leading-relaxed">
+                  Aprenda todas as formas de lucrar usando a plataforma de cortes e potencialize seus ganhos na internet.
+                </p>
+              </div>
+              <div className="flex justify-center items-center pt-2">
+                <img 
+                  loading="lazy" decoding="async"
+                  src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/imagens/bonus2.png" 
+                  alt="Bônus 2 Capa" 
+                  className="w-full max-h-[350px] object-contain rounded-2xl shadow-md border border-gray-100"
+                  referrerPolicy="no-referrer"
+                />
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* PRICING & FINAL CTA */}
         <section className="text-center space-y-4 sm:space-y-6 md:space-y-8 bg-white p-5 sm:p-8 md:p-12 rounded-[2rem] sm:rounded-[2.5rem] border border-gray-100 shadow-xl sm:shadow-2xl max-w-2xl mx-auto relative overflow-hidden">
           <div className="absolute top-0 inset-x-0 h-2 sm:h-3 bg-green-500"></div>
@@ -368,13 +434,13 @@ export default function App() {
 
           <div className="py-2 space-y-3 sm:space-y-4 max-w-sm mx-auto">
             <div className="bg-gray-100 text-gray-500 font-bold px-3 py-1.5 sm:px-4 sm:py-2 rounded-lg text-xs sm:text-sm md:text-base line-through opacity-80">
-              LOTE DE LANÇAMENTO: R$ 29,90 (Encerrado)
+              DE R$ 597,00 POR:
             </div>
             
             <div className="flex flex-col items-center justify-center pt-1 sm:pt-2">
               <span className="text-gray-500 font-bold uppercase tracking-widest text-[10px] sm:text-xs md:text-sm mb-0.5 sm:mb-1">Lote Atual</span>
               <span className="text-[4rem] sm:text-6xl md:text-8xl font-black text-gray-900 tracking-tighter leading-none">
-                R$37<span className="text-2xl sm:text-3xl md:text-5xl text-gray-400">,00</span>
+                R$97<span className="text-2xl sm:text-3xl md:text-5xl text-gray-400">,00</span>
               </span>
             </div>
             
@@ -385,7 +451,7 @@ export default function App() {
 
           <div className="space-y-1 sm:space-y-2 text-gray-500 bg-gray-50 p-3 sm:p-4 rounded-xl sm:rounded-2xl border border-gray-100 w-full mx-auto">
             <p className="text-xs sm:text-sm md:text-base">Sem mensalidades.</p>
-            <p className="text-gray-900 font-bold text-base sm:text-lg md:text-xl leading-tight">Você é dono do software para sempre!</p>
+            <p className="text-gray-900 font-bold text-base sm:text-lg md:text-xl leading-tight">Acesso vitalício à plataforma e uso ilimitado!</p>
           </div>
 
           <div className="pt-2 pb-1 sm:pb-2">
