@@ -403,8 +403,8 @@ export default function HomeProdutorPT() {
           </div>
 
           <div className="py-2 space-y-3 sm:space-y-4 max-w-sm mx-auto">
-            <div className="bg-gray-100 text-gray-500 font-bold px-3 py-1.5 sm:px-4 sm:py-2 rounded-lg text-xs sm:text-sm md:text-base line-through opacity-80">
-              Lote anterior: R$ 37,00 encerrado
+            <div className="bg-gray-100 text-gray-800 font-bold px-4 py-3 sm:px-5 sm:py-3.5 rounded-xl text-base sm:text-lg md:text-xl border border-gray-200 shadow-sm">
+              Lote anterior: <span className="line-through text-red-500 font-medium">R$ 37,00</span> <span className="text-gray-500 text-sm md:text-base">(Encerrado)</span>
             </div>
             
             <div className="flex flex-col items-center justify-center pt-1 sm:pt-2">
