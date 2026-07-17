@@ -92,7 +92,7 @@ export default function HomeProdutorPT() {
         <section className="space-y-10 md:space-y-12 text-center flex flex-col items-center">
           <div className="space-y-4 md:space-y-6 max-w-4xl">
             <h2 className="text-3xl md:text-5xl font-extrabold leading-[1.15] tracking-tight text-gray-900 px-2">
-              Acesso vitalício à plataforma e uso ilimitado por apenas <span className="text-indigo-600">R$ 97,00</span>
+              Acesso vitalício à plataforma e uso ilimitado.
             </h2>
             <p className="text-lg md:text-xl text-gray-600 font-medium">
               (pagamento único e vitalício)
@@ -278,6 +278,57 @@ export default function HomeProdutorPT() {
           </div>
         </section>
 
+        {/* CORTES COM POTENCIAL */}
+        <section className="space-y-8 md:space-y-12 max-w-5xl mx-auto py-8">
+          <div className="text-center space-y-4">
+            <h2 className="text-3xl md:text-5xl font-black text-gray-900 tracking-tight leading-tight">
+              Cortes com potencial
+            </h2>
+            <p className="text-lg md:text-xl text-gray-600 font-medium max-w-2xl mx-auto">
+              Viralize com cortes inteligentes.<br/>
+              Nossa IA é treinada para detectar cenas:
+            </p>
+          </div>
+          
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div className="bg-white p-6 rounded-3xl border border-gray-100 shadow-lg hover:shadow-xl transition-shadow text-left">
+              <span className="text-4xl font-black text-indigo-100 mb-2 block">1</span>
+              <h3 className="text-xl font-bold text-gray-900 mb-2">Viral</h3>
+              <p className="text-gray-600">Procurando ganchos fortes, apelo amplo e emocional.</p>
+            </div>
+            
+            <div className="bg-white p-6 rounded-3xl border border-gray-100 shadow-lg hover:shadow-xl transition-shadow text-left">
+              <span className="text-4xl font-black text-indigo-100 mb-2 block">2</span>
+              <h3 className="text-xl font-bold text-gray-900 mb-2">Polêmicos</h3>
+              <p className="text-gray-600">Buscando opiniões fortes que geram debates e engajamento.</p>
+            </div>
+            
+            <div className="bg-white p-6 rounded-3xl border border-gray-100 shadow-lg hover:shadow-xl transition-shadow text-left">
+              <span className="text-4xl font-black text-indigo-100 mb-2 block">3</span>
+              <h3 className="text-xl font-bold text-gray-900 mb-2">Engraçados</h3>
+              <p className="text-gray-600">Com humor e piadas que tornam o conteúdo mais compartilhável.</p>
+            </div>
+            
+            <div className="bg-white p-6 rounded-3xl border border-gray-100 shadow-lg hover:shadow-xl transition-shadow text-left">
+              <span className="text-4xl font-black text-indigo-100 mb-2 block">4</span>
+              <h3 className="text-xl font-bold text-gray-900 mb-2">Conteúdo valioso</h3>
+              <p className="text-gray-600">Buscando cortes educativos e dicas práticas.</p>
+            </div>
+            
+            <div className="bg-white p-6 rounded-3xl border border-gray-100 shadow-lg hover:shadow-xl transition-shadow text-left">
+              <span className="text-4xl font-black text-indigo-100 mb-2 block">5</span>
+              <h3 className="text-xl font-bold text-gray-900 mb-2">Inspirador</h3>
+              <p className="text-gray-600">Cortes motivacionais e inspiracionais.</p>
+            </div>
+            
+            <div className="bg-white p-6 rounded-3xl border border-gray-100 shadow-lg hover:shadow-xl transition-shadow text-left">
+              <span className="text-4xl font-black text-indigo-100 mb-2 block">6</span>
+              <h3 className="text-xl font-bold text-gray-900 mb-2">Choque</h3>
+              <p className="text-gray-600">Fatos surpreendentes e chocantes que prendem atenção.</p>
+            </div>
+          </div>
+        </section>
+
         {/* BÔNUS EXCLUSIVOS */}
         <section className="space-y-8 md:space-y-12">
           <div className="text-center space-y-4">
@@ -348,12 +399,12 @@ export default function HomeProdutorPT() {
           <div className="absolute top-0 inset-x-0 h-2 sm:h-3 bg-green-500"></div>
           
           <div className="space-y-1 sm:space-y-2 md:space-y-4 pt-1 sm:pt-2">
-            <h2 className="text-[2rem] sm:text-3xl md:text-5xl font-black text-gray-900 tracking-tight leading-none">Oferta Especial</h2>
+            <h2 className="text-[1.75rem] sm:text-3xl md:text-4xl font-black text-gray-900 tracking-tight leading-none">Acesso vitalício à plataforma e uso ilimitado.</h2>
           </div>
 
           <div className="py-2 space-y-3 sm:space-y-4 max-w-sm mx-auto">
             <div className="bg-gray-100 text-gray-500 font-bold px-3 py-1.5 sm:px-4 sm:py-2 rounded-lg text-xs sm:text-sm md:text-base line-through opacity-80">
-              DE R$ 597,00 POR:
+              Lote anterior: R$ 37,00 encerrado
             </div>
             
             <div className="flex flex-col items-center justify-center pt-1 sm:pt-2">
@@ -368,9 +419,27 @@ export default function HomeProdutorPT() {
             <p className="text-gray-600 font-bold text-sm sm:text-base md:text-lg pt-2 sm:pt-4">Pagamento único. Acesso imediato.</p>
           </div>
 
-          <div className="space-y-1 sm:space-y-2 text-gray-500 bg-gray-50 p-3 sm:p-4 rounded-xl sm:rounded-2xl border border-gray-100 w-full mx-auto">
-            <p className="text-xs sm:text-sm md:text-base">Sem mensalidades.</p>
-            <p className="text-gray-900 font-bold text-base sm:text-lg md:text-xl leading-tight">Acesso vitalício à plataforma e uso ilimitado!</p>
+          <div className="bg-gradient-to-b from-indigo-600 to-indigo-900 rounded-[1.5rem] p-6 md:p-8 max-w-full mx-auto text-center space-y-6 shadow-2xl border-2 border-indigo-400/50 relative mt-6 mb-8">
+            <div className="absolute -top-4 inset-x-0 flex justify-center">
+              <span className="bg-green-400 text-green-950 font-black text-xs uppercase tracking-widest py-1.5 px-4 rounded-full shadow-lg border border-green-300">
+                A Melhor Escolha
+              </span>
+            </div>
+            
+            <h4 className="text-2xl md:text-3xl font-black text-white pt-2">SEU PRÓPRIO CLIPSAAS:</h4>
+            
+            <div className="flex flex-col items-center justify-center gap-2 text-white">
+              <div className="text-center bg-white/10 p-4 rounded-2xl border border-white/10 w-full">
+                <span className="text-4xl md:text-5xl font-black text-green-400 tracking-tighter">R$ 97,00</span>
+                <p className="font-bold text-indigo-200 mt-1 uppercase tracking-widest text-xs">(Pagamento Único)</p>
+              </div>
+            </div>
+            
+            <div className="bg-indigo-950/60 p-4 rounded-xl border border-indigo-500/30">
+              <p className="text-indigo-100 font-medium text-sm md:text-base">
+                Custo de API OpenAI. <strong className="text-white">Você integra diretamente com as plataformas, reduzindo custos intermediários.</strong>
+              </p>
+            </div>
           </div>
 
           <div className="pt-2 pb-1 sm:pb-2">
@@ -389,6 +458,37 @@ export default function HomeProdutorPT() {
           <p className="text-[10px] sm:text-xs text-gray-400 font-bold uppercase tracking-widest flex items-center justify-center gap-2">
             Pagamento 100% seguro
           </p>
+        </section>
+
+        {/* FAQ */}
+        <section className="max-w-3xl mx-auto py-12 md:py-20 space-y-8 px-4">
+          <div className="text-center">
+            <h2 className="text-3xl md:text-5xl font-black text-gray-900 tracking-tight">
+              Dúvidas frequentes
+            </h2>
+          </div>
+          <div className="space-y-4 text-left">
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm">
+              <h4 className="font-bold text-gray-900 text-lg">O acesso é realmente vitalício?</h4>
+              <p className="text-gray-600 mt-2 font-medium">Sim. Você paga uma única vez e mantém o acesso à plataforma conforme as condições da oferta.</p>
+            </div>
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm">
+              <h4 className="font-bold text-gray-900 text-lg">Preciso instalar algum programa?</h4>
+              <p className="text-gray-600 mt-2 font-medium">Não. O ClipSaaS funciona online, direto do navegador, no computador ou celular.</p>
+            </div>
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm">
+              <h4 className="font-bold text-gray-900 text-lg">Posso editar os cortes gerados?</h4>
+              <p className="text-gray-600 mt-2 font-medium">Sim. Você pode ajustar seus cortes e personalizar o conteúdo antes de publicar.</p>
+            </div>
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm">
+              <h4 className="font-bold text-gray-900 text-lg">Como vou receber acesso?</h4>
+              <p className="text-gray-600 mt-2 font-medium">Você receberá no seu e-mail o link de acesso, login e senha para entrar na plataforma.</p>
+            </div>
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm">
+              <h4 className="font-bold text-gray-900 text-lg">Tem suporte?</h4>
+              <p className="text-gray-600 mt-2 font-medium">Sim. Você conta com suporte pelo WhatsApp e também dentro da plataforma.</p>
+            </div>
+          </div>
         </section>
 
         <footer className="mt-16 pb-12 text-center text-gray-400 text-xs max-w-4xl mx-auto px-4 space-y-4">
