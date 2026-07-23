@@ -3,7 +3,7 @@ import CountdownTimer from '../CountdownTimer';
 import LazyVideo from '../LazyVideo';
 
 export default function App() {
-  const checkoutLink = "https://pay.lowify.com.br/checkout.php?product_id=kZEZcb";
+  const checkoutLink = "https://app.clipsaas.site/checkout";
 
   return (
     <div className="min-h-screen bg-gray-50 text-gray-900 font-sans selection:bg-indigo-500/30 pt-20 sm:pt-24">
@@ -32,11 +32,11 @@ export default function App() {
         {/* HERO SECTION */}
         <section className="space-y-10 md:space-y-12 text-center flex flex-col items-center">
           <div className="space-y-4 md:space-y-6 max-w-4xl">
-            <h1 className="text-4xl md:text-6xl lg:text-7xl font-extrabold leading-[1.15] tracking-tight text-gray-900 px-2">
-              Acesso vitalício à plataforma e uso ilimitado.
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-[1.15] tracking-tight text-gray-900 px-2">
+              <span className="text-indigo-600">Seu próprio sistema</span> de cortes com IA, legendas automáticas e edição virais em minutos!
             </h1>
-            <p className="text-lg md:text-2xl text-gray-600 font-medium">
-              (pagamento único e vitalício)
+            <p className="text-xl md:text-2xl text-gray-600 font-medium">
+              Acesso vitalício à plataforma e uso ilimitado.
             </p>
           </div>
 
@@ -65,27 +65,6 @@ export default function App() {
               <ChevronRight className="w-6 h-6 group-hover:translate-x-1 transition-transform" />
             </button>
           </a>
-        </section>
-
-        {/* COMPARISON / PROBLEM SECTION */}
-        <section className="bg-white rounded-[2rem] p-6 sm:p-8 md:p-14 shadow-sm border border-gray-100 space-y-8 md:space-y-10">
-          <div className="text-center space-y-4 md:space-y-5">
-            <h2 className="text-[1.75rem] md:text-4xl font-bold text-gray-900 tracking-tight leading-tight">
-              Chega de pagar mensalidades
-            </h2>
-            <p className="text-xl text-gray-600 font-medium">Cancele agora sua assinatura do:</p>
-            <div className="flex flex-wrap justify-center items-center gap-3">
-              <span className="flex items-center gap-2 bg-red-50 text-red-700 px-5 py-2.5 rounded-full border border-red-100 font-bold text-sm md:text-base">
-                <X className="w-5 h-5" /> OPUSCLIP
-              </span>
-              <span className="flex items-center gap-2 bg-red-50 text-red-700 px-5 py-2.5 rounded-full border border-red-100 font-bold text-sm md:text-base">
-                <X className="w-5 h-5" /> OUTRAS PLATAFORMAS
-              </span>
-              <span className="flex items-center gap-2 bg-gray-100 text-gray-600 px-5 py-2.5 rounded-full border border-gray-200 font-bold text-sm md:text-base">
-                <X className="w-5 h-5" /> OU QUALQUER OUTRO!
-              </span>
-            </div>
-          </div>
 
           <p className="text-center text-lg md:text-xl text-gray-700 leading-relaxed max-w-3xl mx-auto font-medium">
             Receba o acesso online imediato, 100% pronto para uso sem precisar instalar nada, e garanta seu <strong className="text-indigo-600 underline decoration-indigo-200 underline-offset-4">Acesso vitalício à plataforma e uso ilimitado!</strong>
@@ -254,7 +233,7 @@ export default function App() {
                 <p className="text-gray-600 font-medium">Templates e formatos editáveis populares (tela dividida, estilo choquei, etc).</p>
               </div>
               <div className="bg-black w-full flex items-center justify-center relative overflow-hidden">
-                <LazyVideo videoClassName="w-full h-auto max-h-[600px] object-contain" src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/demo%201%20formatos%20virais.mp4" />
+                <LazyVideo videoClassName="w-full h-auto max-h-[600px] object-contain" src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/imagens/clipsaas/formato-virais.mp4" />
               </div>
             </div>
 
@@ -265,7 +244,7 @@ export default function App() {
                 <p className="text-gray-600 font-medium">Legendas prontas, animadas e totalmente editáveis.</p>
               </div>
               <div className="bg-black w-full flex items-center justify-center relative overflow-hidden">
-                <LazyVideo videoClassName="w-full h-auto max-h-[600px] object-contain" src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/5demo.mov" />
+                <LazyVideo videoClassName="w-full h-auto max-h-[600px] object-contain" src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/imagens/clipsaas/legendas.mp4" />
               </div>
             </div>
 
@@ -276,7 +255,7 @@ export default function App() {
                 <p className="text-gray-600 font-medium">Adicione títulos magnéticos e personalizáveis no topo do seu vídeo para prender a atenção.</p>
               </div>
               <div className="bg-black w-full flex items-center justify-center relative overflow-hidden">
-                <LazyVideo videoClassName="w-full h-auto max-h-[600px] object-contain" src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/2demo%20headline%20titulo.mov" />
+                <LazyVideo videoClassName="w-full h-auto max-h-[600px] object-contain" src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/imagens/clipsaas/headline.mp4" />
               </div>
             </div>
 
@@ -287,7 +266,17 @@ export default function App() {
                 <p className="text-gray-600 font-medium">Simulada para aumentar a retenção do seu vídeo (exclusivo).</p>
               </div>
               <div className="bg-black w-full flex items-center justify-center relative overflow-hidden">
-                <LazyVideo videoClassName="w-full h-auto max-h-[600px] object-contain" src="https://lvioaotwjwfgaqomsshi.supabase.co/storage/v1/object/public/videos/demo%20barra%20progresso.mp4" />
+                <LazyVideo videoClassName="w-full h-auto max-h-[600px] object-contain" src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/imagens/clipsaas/barra-progresso.mp4" />
+              </div>
+                        </div>
+            {/* Feature 5 */}
+            <div className="bg-gray-50 rounded-[2rem] border border-gray-100 shadow-sm overflow-hidden flex flex-col md:col-span-2 lg:flex-row items-center">
+              <div className="p-6 md:p-12 flex-1 w-full lg:w-1/2">
+                <h3 className="text-2xl md:text-4xl font-black text-gray-900 mb-4">Use pelo celular ou computador</h3>
+                <p className="text-gray-600 font-medium text-lg md:text-xl leading-relaxed">Acesse a plataforma de qualquer dispositivo. Crie, edite e exporte seus vídeos virais com a mesma facilidade tanto no desktop quanto no mobile.</p>
+              </div>
+              <div className="w-full lg:w-1/2 flex items-center justify-center relative overflow-hidden p-6 md:p-8">
+                <img src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/imagens/clipsaas/mockup.png" alt="Use pelo celular ou computador" className="w-full h-auto object-contain max-h-[400px] hover:scale-105 transition-transform duration-500" />
               </div>
             </div>
           </div>
@@ -461,13 +450,13 @@ export default function App() {
 
           <div className="py-2 space-y-3 sm:space-y-4 max-w-sm mx-auto">
             <div className="bg-gray-100 text-gray-800 font-bold px-4 py-3 sm:px-5 sm:py-3.5 rounded-xl text-base sm:text-lg md:text-xl border border-gray-200 shadow-sm">
-              Lote anterior: <span className="line-through text-red-500 font-medium">R$ 37,00</span> <span className="text-gray-500 text-sm md:text-base">(Encerrado)</span>
+              Lote anterior: <span className="line-through text-red-500 font-medium">R$ 29,90</span> <span className="text-gray-500 text-sm md:text-base">(Encerrado)</span>
             </div>
             
             <div className="flex flex-col items-center justify-center pt-1 sm:pt-2">
               <span className="text-gray-500 font-bold uppercase tracking-widest text-[10px] sm:text-xs md:text-sm mb-0.5 sm:mb-1">Lote Atual</span>
               <span className="text-[4rem] sm:text-6xl md:text-8xl font-black text-gray-900 tracking-tighter leading-none">
-                R$97<span className="text-2xl sm:text-3xl md:text-5xl text-gray-400">,00</span>
+                R$37<span className="text-2xl sm:text-3xl md:text-5xl text-gray-400">,00</span>
               </span>
             </div>
             
@@ -487,7 +476,7 @@ export default function App() {
             
             <div className="flex flex-col items-center justify-center gap-2 text-white">
               <div className="text-center bg-white/10 p-4 rounded-2xl border border-white/10 w-full">
-                <span className="text-4xl md:text-5xl font-black text-green-400 tracking-tighter">R$ 97,00</span>
+                <span className="text-4xl md:text-5xl font-black text-green-400 tracking-tighter">R$ 37,00</span>
                 <p className="font-bold text-indigo-200 mt-1 uppercase tracking-widest text-xs">(Pagamento Único)</p>
               </div>
             </div>
