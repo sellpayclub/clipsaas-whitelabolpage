@@ -1,16 +1,20 @@
 import { useEffect, useState } from 'react';
 import HomePT from './pages/HomePT';
-import HomeEN from './pages/HomeEN';
-import HomeES from './pages/HomeES';
 import HomeProdutorPT from './pages/HomeProdutorPT';
+import HomeClipperEN from './pages/HomeClipperEN';
+import HomeCreatorEN from './pages/HomeCreatorEN';
+import QuizEN from './pages/QuizEN';
+import HomeES from './pages/HomeES';
 import Quiz from './pages/Quiz';
 import { trackPixelEvent } from './pixel';
 
 export default function App() {
-  const [path, setPath] = useState(window.location.pathname);
+  const [path, setPath] = useState(window.location.pathname.replace(/\/+$/, '') || '/');
 
   useEffect(() => {
-    const handlePopState = () => setPath(window.location.pathname);
+    const handlePopState = () => {
+      setPath(window.location.pathname.replace(/\/+$/, '') || '/');
+    };
     window.addEventListener('popstate', handlePopState);
     return () => window.removeEventListener('popstate', handlePopState);
   }, []);
@@ -19,14 +23,34 @@ export default function App() {
     trackPixelEvent('PageView');
   }, [path]);
 
+  // Spanish route
   if (path === '/esp') {
     return <HomeES />;
   }
-  
-  if (path === '/en') {
-    return <HomeEN />;
+
+  // English Quiz routes
+  if (path === '/en' || path === '/en/quiz' || path === '/quiz-en' || path === '/en-quiz') {
+    return <QuizEN />;
   }
 
+  // English Clipper Sales Page routes
+  if (path === '/en/clipper' || path === '/en/clippers' || path === '/en/offer' || path === '/en-clipper') {
+    return <HomeClipperEN />;
+  }
+
+  // English Creator/Producer Sales Page routes
+  if (
+    path === '/en/creator' ||
+    path === '/en/creators' ||
+    path === '/en/producer' ||
+    path === '/en/producers' ||
+    path === '/en-creator' ||
+    path === '/en-producer'
+  ) {
+    return <HomeCreatorEN />;
+  }
+
+  // Portuguese Sales Page routes
   if (path === '/oferta') {
     return <HomePT />;
   }
@@ -35,6 +59,6 @@ export default function App() {
     return <HomeProdutorPT />;
   }
 
-  // Default route is the quiz
+  // Default route is the Portuguese quiz
   return <Quiz />;
 }
