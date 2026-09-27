@@ -15,10 +15,11 @@ export default function QuizEN() {
     import('../pixel').then(({ trackPixelEvent }) => trackPixelEvent('Lead'));
     setLoading(true);
     setTimeout(() => {
+      const search = window.location.search || '';
       if (profile === 'clipper') {
-        window.location.href = '/en/clipper';
+        window.location.href = `/en/clipper${search}`;
       } else {
-        window.location.href = '/en/creator';
+        window.location.href = `/en/creator${search}`;
       }
     }, 1500);
   };

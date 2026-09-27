@@ -15,10 +15,11 @@ export default function Quiz() {
     import('../pixel').then(({ trackPixelEvent }) => trackPixelEvent('Lead'));
     setLoading(true);
     setTimeout(() => {
+      const search = window.location.search || '';
       if (profile === 'clipador') {
-        window.location.href = '/oferta'; // or whatever route for HomePT
+        window.location.href = `/oferta${search}`; // or whatever route for HomePT
       } else {
-        window.location.href = '/produtor'; // route for HomeProdutorPT
+        window.location.href = `/produtor${search}`; // route for HomeProdutorPT
       }
     }, 1500);
   };
