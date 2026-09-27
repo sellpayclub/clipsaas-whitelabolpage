@@ -12,8 +12,8 @@ app.use(express.json());
 app.use(cookieParser());
 
 // Meta CAPI settings
-const META_PIXEL_ID = "1979027819702315";
-const META_ACCESS_TOKEN = "EAAXuX0UItWwBRyro5p93GudSIrTN4mB66J7Al7NZCjE7MGXqQLNZAfkiacQVK9MrqBquA36aoleN7oHZANo5767Lnobids18vL5yVp4EGTd6BMEjKeCucYgZByji8JiOFFd4RPPmv3eUKfyceQWhCGwl2an2J6iH9C9EBEXvgDt85iJOBhO5gVQXV6fcZBLo1cAZDZD";
+const META_PIXEL_ID = process.env.META_PIXEL_ID || "1979027819702315";
+const META_ACCESS_TOKEN = process.env.META_ACCESS_TOKEN || "";
 
 function hashData(data: string | undefined): string | undefined {
   if (!data) return undefined;
@@ -23,7 +23,16 @@ function hashData(data: string | undefined): string | undefined {
 app.post("/api/pixel/event", async (req, res) => {
   try {
     const { eventName, eventUrl, userData } = req.body;
-    
+
+    // If no valid Meta Conversions API access token is configured, safely bypass
+    if (!META_ACCESS_TOKEN) {
+      return res.json({ 
+        success: true, 
+        skipped: true, 
+        message: "CAPI bypassed (Configure META_ACCESS_TOKEN in environment to enable server-side CAPI)" 
+      });
+    }
+
     // Retrieve cookies for fbp and fbc
     const fbp = req.cookies._fbp;
     const fbc = req.cookies._fbc;
@@ -72,13 +81,18 @@ app.post("/api/pixel/event", async (req, res) => {
       body: JSON.stringify(payload)
     });
 
-    const responseData = await response.json();
-    console.log("Meta CAPI Response:", responseData);
+    const responseData = await response.json().catch(() => ({}));
+    
+    if (responseData?.error) {
+      return res.json({ 
+        success: false, 
+        warning: responseData.error.message || "Meta API rejected event" 
+      });
+    }
 
     res.json({ success: true, metaResponse: responseData });
-  } catch (error) {
-    console.error("Meta CAPI Error:", error);
-    res.status(500).json({ success: false, error: "Failed to send CAPI event" });
+  } catch {
+    res.json({ success: false, message: "Non-blocking CAPI dispatch error" });
   }
 });
 

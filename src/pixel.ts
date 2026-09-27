@@ -19,6 +19,8 @@ export function trackPixelEvent(eventName: string) {
           ph
         }
       })
-    }).catch(err => console.error(`Failed to send CAPI event ${eventName}`, err));
+    }).catch(() => {
+      // Non-blocking background event
+    });
   }
 }

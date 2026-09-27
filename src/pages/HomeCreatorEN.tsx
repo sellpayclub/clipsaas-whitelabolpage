@@ -1,9 +1,18 @@
 import { CheckCircle2, ChevronRight, X, Check } from 'lucide-react';
 import CountdownTimer from '../CountdownTimer';
 import LazyVideo from '../LazyVideo';
+import VideoPlayerWithPlayButton from '../VideoPlayerWithPlayButton';
 
 export default function HomeCreatorEN() {
   const checkoutLink = "https://checkout.sellpay.com.br/c/kepv";
+
+  const scrollToPricing = (e?: React.MouseEvent) => {
+    if (e) e.preventDefault();
+    const el = document.getElementById('pricing');
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
 
   return (
     <div className="min-h-screen bg-gray-50 text-gray-900 font-sans selection:bg-indigo-500/30 pt-20 sm:pt-24">
@@ -31,18 +40,6 @@ export default function HomeCreatorEN() {
               Ready to post on TikTok, Instagram Reels, and YouTube Shorts
             </p>
           </div>
-
-          <div className="w-full max-w-4xl mx-auto rounded-3xl overflow-hidden shadow-2xl border-[8px] sm:border-[12px] border-gray-900 bg-gray-900 relative">
-            <video 
-              autoPlay 
-              loop 
-              muted 
-              playsInline 
-              preload="auto" 
-              className="w-full h-auto object-cover bg-black"
-              src="https://lfrzmaacaxvzjbyqhvuf.supabase.co/storage/v1/object/public/videos/clips.mp4"
-            />
-          </div>
         </section>
 
         {/* THE SOLUTION */}
@@ -64,27 +61,15 @@ export default function HomeCreatorEN() {
             </p>
           </div>
 
-          {/* YouTube Video (Mobile/Vertical Format) */}
-          <div className="w-[90vw] sm:w-[380px] max-w-[420px] aspect-[9/16] rounded-[3rem] overflow-hidden shadow-2xl border-[10px] sm:border-[12px] border-gray-900 bg-gray-900 relative">
-            <div className="absolute top-0 inset-x-0 h-7 sm:h-8 flex justify-center z-20 pointer-events-none">
-              <div className="w-32 sm:w-40 h-7 sm:h-8 bg-gray-900 rounded-b-3xl"></div>
-            </div>
-
-            <div className="absolute top-0 inset-x-0 h-24 z-10 bg-transparent"></div>
-            
-            <iframe 
-              className="w-full h-full rounded-[2.2rem] bg-black"
-              src="https://play.tynk.ai/p/06aad184-7b69-4b58-bcb2-c835dfd9de90" 
-              title="Software Demonstration" 
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-              allowFullScreen
-            ></iframe>
-          </div>
+          {/* Video Demonstration (16:9 Format with Big Red Play Button) */}
+          <VideoPlayerWithPlayButton 
+            src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/VIDEOS%20CORTES/video%2001%20clipsaas.mp4"
+          />
 
           <a 
-            href={checkoutLink} 
-            onClick={() => import('../pixel').then(({ trackPixelEvent }) => trackPixelEvent('InitiateCheckout'))} 
-            className="w-full max-w-md block mx-auto group"
+            href="#pricing" 
+            onClick={scrollToPricing} 
+            className="w-full max-w-md block mx-auto group cursor-pointer"
           >
             <button className="w-full relative overflow-hidden bg-green-500 hover:bg-green-600 transition-all text-white font-black text-xl py-5 px-8 rounded-2xl shadow-xl shadow-green-500/30 flex items-center justify-center gap-3">
               CLAIM LIFETIME ACCESS NOW
@@ -192,7 +177,7 @@ export default function HomeCreatorEN() {
               
               <div className="flex flex-col md:flex-row items-center justify-center gap-6 md:gap-10 text-white">
                 <div className="text-center bg-white/10 p-6 rounded-3xl border border-white/10 w-full md:w-auto">
-                  <span className="text-5xl md:text-6xl font-black text-green-400 tracking-tighter">$27.00</span>
+                  <span className="text-5xl md:text-6xl font-black text-green-400 tracking-tighter">$27</span>
                   <p className="font-bold text-indigo-200 mt-2 uppercase tracking-widest text-sm">(One-Time Lifetime Payment)</p>
                 </div>
               </div>
@@ -369,7 +354,7 @@ export default function HomeCreatorEN() {
         </section>
 
         {/* PRICING & FINAL CTA */}
-        <section className="text-center space-y-4 sm:space-y-6 md:space-y-8 bg-white p-5 sm:p-8 md:p-12 rounded-[2rem] sm:rounded-[2.5rem] border border-gray-100 shadow-xl sm:shadow-2xl max-w-2xl mx-auto relative overflow-hidden">
+        <section id="pricing" className="scroll-mt-24 sm:scroll-mt-28 text-center space-y-4 sm:space-y-6 md:space-y-8 bg-white p-5 sm:p-8 md:p-12 rounded-[2rem] sm:rounded-[2.5rem] border border-gray-100 shadow-xl sm:shadow-2xl max-w-2xl mx-auto relative overflow-hidden">
           <div className="absolute top-0 inset-x-0 h-2 sm:h-3 bg-green-500"></div>
           
           <div className="space-y-1 sm:space-y-2 md:space-y-4 pt-1 sm:pt-2">
@@ -380,17 +365,17 @@ export default function HomeCreatorEN() {
 
           <div className="py-2 space-y-3 sm:space-y-4 max-w-sm mx-auto">
             <div className="bg-gray-100 text-gray-800 font-bold px-4 py-3 sm:px-5 sm:py-3.5 rounded-xl text-base sm:text-lg md:text-xl border border-gray-200 shadow-sm">
-              Regular Price: <span className="line-through text-red-500 font-medium">$89.00</span> <span className="text-gray-500 text-sm md:text-base">(Save 70%)</span>
+              Regular Price: <span className="line-through text-red-500 font-medium">$89</span> <span className="text-gray-500 text-sm md:text-base">(Save 70%)</span>
             </div>
             
             <div className="flex flex-col items-center justify-center pt-1 sm:pt-2">
               <span className="text-gray-500 font-bold uppercase tracking-widest text-[10px] sm:text-xs md:text-sm mb-0.5 sm:mb-1">Special Batch Offer</span>
               <span className="text-[4rem] sm:text-6xl md:text-8xl font-black text-gray-900 tracking-tighter leading-none">
-                $27<span className="text-2xl sm:text-3xl md:text-5xl text-gray-400">.00</span>
+                $27
               </span>
             </div>
             
-            <CountdownTimer label="Special promotional price increases to" nextPrice="$89.00" />
+            <CountdownTimer label="Special promotional price increases to" nextPrice="$89" />
             
             <p className="text-gray-600 font-bold text-sm sm:text-base md:text-lg pt-2 sm:pt-4">One-time payment. Instant access.</p>
           </div>
@@ -406,15 +391,9 @@ export default function HomeCreatorEN() {
             
             <div className="flex flex-col items-center justify-center gap-2 text-white">
               <div className="text-center bg-white/10 p-4 rounded-2xl border border-white/10 w-full">
-                <span className="text-4xl md:text-5xl font-black text-green-400 tracking-tighter">$27.00</span>
+                <span className="text-4xl md:text-5xl font-black text-green-400 tracking-tighter">$27</span>
                 <p className="font-bold text-indigo-200 mt-1 uppercase tracking-widest text-xs">(One-Time Lifetime Payment)</p>
               </div>
-            </div>
-            
-            <div className="bg-indigo-950/60 p-4 rounded-xl border border-indigo-500/30">
-              <p className="text-indigo-100 font-medium text-sm md:text-base">
-                Direct AI API access. <strong className="text-white">You connect directly, cutting out recurring middleman markup fees forever.</strong>
-              </p>
             </div>
           </div>
 

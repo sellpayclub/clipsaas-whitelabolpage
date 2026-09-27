@@ -5,6 +5,14 @@ import LazyVideo from '../LazyVideo';
 export default function HomeProdutorPT() {
   const checkoutLink = "https://checkout.sellpay.com.br/c/59qn";
 
+  const scrollToPricing = (e?: React.MouseEvent) => {
+    if (e) e.preventDefault();
+    const el = document.getElementById('pricing');
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
+
   return (
     <div className="min-h-screen bg-gray-50 text-gray-900 font-sans selection:bg-indigo-500/30 pt-20 sm:pt-24">
       {/* Header / Logo */}
@@ -112,7 +120,7 @@ export default function HomeProdutorPT() {
               allowFullScreen
             ></iframe>
           </div>
-          <a href={checkoutLink} onClick={() => import('../pixel').then(({ trackPixelEvent }) => trackPixelEvent('InitiateCheckout'))} className="w-full max-w-md block mx-auto group">
+          <a href="#pricing" onClick={scrollToPricing} className="w-full max-w-md block mx-auto group cursor-pointer">
             <button className="w-full relative overflow-hidden bg-green-500 hover:bg-green-600 transition-all text-white font-black text-xl py-5 px-8 rounded-2xl shadow-xl shadow-green-500/30 flex items-center justify-center gap-3">
               QUERO ACESSO VITALÍCIO AGORA
               <ChevronRight className="w-6 h-6 group-hover:translate-x-1 transition-transform" />
@@ -385,7 +393,7 @@ export default function HomeProdutorPT() {
         </section>
 
         {/* PRICING & FINAL CTA */}
-        <section className="text-center space-y-4 sm:space-y-6 md:space-y-8 bg-white p-5 sm:p-8 md:p-12 rounded-[2rem] sm:rounded-[2.5rem] border border-gray-100 shadow-xl sm:shadow-2xl max-w-2xl mx-auto relative overflow-hidden">
+        <section id="pricing" className="scroll-mt-24 sm:scroll-mt-28 text-center space-y-4 sm:space-y-6 md:space-y-8 bg-white p-5 sm:p-8 md:p-12 rounded-[2rem] sm:rounded-[2.5rem] border border-gray-100 shadow-xl sm:shadow-2xl max-w-2xl mx-auto relative overflow-hidden">
           <div className="absolute top-0 inset-x-0 h-2 sm:h-3 bg-green-500"></div>
           
           <div className="space-y-1 sm:space-y-2 md:space-y-4 pt-1 sm:pt-2">
