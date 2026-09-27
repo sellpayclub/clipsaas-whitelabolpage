@@ -6,6 +6,7 @@ import HomeCreatorEN from './pages/HomeCreatorEN';
 import QuizEN from './pages/QuizEN';
 import HomeES from './pages/HomeES';
 import Quiz from './pages/Quiz';
+import MembersArea from './pages/MembersArea';
 import { trackPixelEvent } from './pixel';
 
 export default function App() {
@@ -26,6 +27,31 @@ export default function App() {
   // Spanish route
   if (path === '/esp') {
     return <HomeES />;
+  }
+
+  // Members Area Routes (English)
+  if (
+    path === '/members' || 
+    path === '/en/members' || 
+    path === '/members-area' || 
+    path === '/en/members-area' ||
+    path === '/member' ||
+    path === '/en/member'
+  ) {
+    return <MembersArea initialLang="en" />;
+  }
+
+  // Members Area Routes (Portuguese)
+  if (
+    path === '/membros' || 
+    path === '/pt/membros' || 
+    path === '/area-membros' || 
+    path === '/area-de-membros' ||
+    path === '/aluno' ||
+    path === '/alunos' ||
+    path === '/membro'
+  ) {
+    return <MembersArea initialLang="pt" />;
   }
 
   // English Quiz routes
@@ -62,3 +88,4 @@ export default function App() {
   // Default route is the Portuguese quiz
   return <Quiz />;
 }
+

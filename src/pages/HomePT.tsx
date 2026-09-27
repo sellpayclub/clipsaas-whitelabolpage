@@ -3,7 +3,7 @@ import CountdownTimer from '../CountdownTimer';
 import LazyVideo from '../LazyVideo';
 
 export default function App() {
-  const checkoutLink = "https://app.clipsaas.site/checkout";
+  const checkoutLink = "https://checkout.sellpay.com.br/c/59qn";
 
   return (
     <div className="min-h-screen bg-gray-50 text-gray-900 font-sans selection:bg-indigo-500/30 pt-20 sm:pt-24">

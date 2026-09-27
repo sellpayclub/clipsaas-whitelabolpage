@@ -1,6 +1,37 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <script>
+    /* Safe fetch getter/setter shim for sandboxed environments where window.fetch is getter-only */
+    (function() {
+      try {
+        var rawFetch = window.fetch;
+        if (typeof rawFetch === 'function') {
+          var currentFetch = function() {
+            return rawFetch.apply(window, arguments);
+          };
+          try {
+            Object.defineProperty(window, 'fetch', {
+              get: function() { return currentFetch; },
+              set: function(v) { currentFetch = v; },
+              configurable: true,
+              enumerable: true
+            });
+          } catch (e1) {
+            var proto = Object.getPrototypeOf(window);
+            if (proto) {
+              Object.defineProperty(proto, 'fetch', {
+                get: function() { return currentFetch; },
+                set: function(v) { currentFetch = v; },
+                configurable: true,
+                enumerable: true
+              });
+            }
+          }
+        }
+      } catch (e) {}
+    })();
+    </script>
     <link rel="preconnect" href="https://lcbczyzedluaoxtuajoz.supabase.co" />
     <link rel="preconnect" href="https://lfrzmaacaxvzjbyqhvuf.supabase.co" />
     <link rel="preconnect" href="https://lvioaotwjwfgaqomsshi.supabase.co" />
@@ -43,6 +74,9 @@
       if (storedPh) advancedMatching.ph = storedPh;
     }
 
+    try {
+      fbq('set', 'autoConfig', false, '4238854449777594');
+    } catch(e) {}
     fbq('init', '4238854449777594', advancedMatching);
     fbq('track', 'PageView');
     </script>
