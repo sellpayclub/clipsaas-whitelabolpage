@@ -12,7 +12,7 @@ app.use(express.json());
 app.use(cookieParser());
 
 // Meta CAPI settings
-const META_PIXEL_ID = "4238854449777594";
+const META_PIXEL_ID = "1979027819702315";
 const META_ACCESS_TOKEN = "EAAXuX0UItWwBRyro5p93GudSIrTN4mB66J7Al7NZCjE7MGXqQLNZAfkiacQVK9MrqBquA36aoleN7oHZANo5767Lnobids18vL5yVp4EGTd6BMEjKeCucYgZByji8JiOFFd4RPPmv3eUKfyceQWhCGwl2an2J6iH9C9EBEXvgDt85iJOBhO5gVQXV6fcZBLo1cAZDZD";
 
 function hashData(data: string | undefined): string | undefined {
