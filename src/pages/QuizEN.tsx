@@ -35,9 +35,9 @@ export default function QuizEN() {
         <div className="pt-12 pb-6 flex justify-center items-center">
           <img 
             fetchPriority="high" 
-            src="https://s3.talitapaixao.com/typebot/public/workspaces/cmr6myovi00001dnqy3r2x68x/typebots/cmrbdsbgy00051dnqxuoll93l/blocks/jg1lo0122z7g4l6ort43kbqz?v=1783473154163" 
-            alt="Logo CLIPSAAS" 
-            className="h-14 md:h-16 object-contain drop-shadow-[0_2px_15px_rgba(0,0,0,1)]"
+            src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/imagens/logo%20clipshortpreto.png" 
+            alt="Logo ClipShort" 
+            className="h-12 md:h-14 object-contain"
           />
         </div>
 

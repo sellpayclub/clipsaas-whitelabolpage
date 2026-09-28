@@ -19,9 +19,9 @@ export default function HomeES() {
       <header className="fixed top-0 inset-x-0 h-20 sm:h-24 bg-white/90 backdrop-blur-lg border-b border-gray-200 z-50 flex items-center justify-center md:justify-start">
         <div className="w-full max-w-5xl mx-auto px-4 flex items-center justify-center md:justify-start">
           <img 
-            src="https://s3.talitapaixao.com/typebot/public/workspaces/cmr6myovi00001dnqy3r2x68x/typebots/cmrbdsbgy00051dnqxuoll93l/blocks/jg1lo0122z7g4l6ort43kbqz?v=1783473154163" 
-            alt="Logo CLIPSAAS" 
-            className="h-16 sm:h-16 md:h-16 object-contain drop-shadow-[0_2px_15px_rgba(0,0,0,1)]"
+            src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/imagens/logo%20clipshortpreto.png" 
+            alt="Logo ClipShort" 
+            className="h-12 sm:h-14 md:h-16 object-contain"
           />
         </div>
       </header>
@@ -69,7 +69,7 @@ export default function HomeES() {
 
         {/* A SOLUÇÃO (Translated) */}
         <section className="bg-indigo-600 text-white rounded-[2rem] p-8 md:p-14 shadow-xl text-center space-y-6">
-          <h2 className="text-3xl md:text-5xl font-black tracking-tight">La Solución: ¡CLIPSAAS!</h2>
+          <h2 className="text-3xl md:text-5xl font-black tracking-tight">La Solución: ¡ClipShort!</h2>
           <p className="text-xl md:text-2xl font-medium max-w-3xl mx-auto leading-relaxed text-indigo-100">
             Subes 1 solo video, y la plataforma analiza con IA piezas de contenido, identifica los mejores fragmentos, hace cortes y te entrega todo listo para publicar.
           </p>
@@ -228,7 +228,7 @@ export default function HomeES() {
                 </span>
               </div>
               
-              <h4 className="text-3xl md:text-4xl font-black text-white pt-4">TU PROPIO CLIPSAAS:</h4>
+              <h4 className="text-3xl md:text-4xl font-black text-white pt-4">TU PROPIO CLIPSHORT:</h4>
               
               <div className="flex flex-col md:flex-row items-center justify-center gap-6 md:gap-10 text-white">
                 <div className="text-center bg-white/10 p-6 rounded-3xl border border-white/10 w-full md:w-auto">

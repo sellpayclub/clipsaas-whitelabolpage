@@ -207,7 +207,7 @@ OUTPUT_DIR=./cortes_prontos
 `;
 
   const windowsBatInstaller = `@echo off
-title Instalador Automatico - ClipSaaS
+title Instalador Automatico - ClipShort
 echo ========================================================
 echo   INSTALADOR AUTOMATICO - GERADOR DE CORTES E LEGENDAS
 echo ========================================================
@@ -413,9 +413,9 @@ requests>=2.31.0
             <a href="/" className="flex items-center">
               <img 
                 fetchPriority="high"
-                src="https://s3.talitapaixao.com/typebot/public/workspaces/cmr6myovi00001dnqy3r2x68x/typebots/cmrbdsbgy00051dnqxuoll93l/blocks/jg1lo0122z7g4l6ort43kbqz?v=1783473154163" 
-                alt="Logo CLIPSAAS" 
-                className="h-12 sm:h-14 md:h-16 object-contain drop-shadow-[0_2px_15px_rgba(0,0,0,0.15)]"
+                src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/imagens/logo%20clipshortpreto.png" 
+                alt="Logo ClipShort" 
+                className="h-10 sm:h-12 md:h-14 object-contain"
               />
             </a>
             
@@ -1444,7 +1444,7 @@ requests>=2.31.0
                       </div>
                       <button
                         onClick={() => handleDownloadFile(
-                          lang === 'pt' ? 'Guia_Instalacao_ClipSaaS.txt' : 'ClipSaaS_Install_Guide.txt',
+                          lang === 'pt' ? 'Guia_Instalacao_ClipShort.txt' : 'ClipShort_Install_Guide.txt',
                           quickGuideContent
                         )}
                         className="w-full py-2.5 bg-gray-800 hover:bg-gray-900 text-white rounded-xl text-xs font-bold flex items-center justify-center gap-2 transition-colors shadow-sm"
@@ -1691,7 +1691,7 @@ requests>=2.31.0
       {/* FOOTER (MATCHES SALES PAGE STYLE) */}
       <footer className="mt-16 border-t border-gray-200 bg-white py-8 text-center text-xs text-gray-500 font-medium">
         <div className="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p>© {new Date().getFullYear()} CLIPSAAS. {lang === 'pt' ? 'Todos os direitos reservados.' : 'All rights reserved.'}</p>
+          <p>© {new Date().getFullYear()} ClipShort. {lang === 'pt' ? 'Todos os direitos reservados.' : 'All rights reserved.'}</p>
           <div className="flex items-center gap-4">
             <button onClick={() => switchLanguage(lang === 'pt' ? 'en' : 'pt')} className="text-gray-600 hover:text-indigo-600 underline">
               {lang === 'pt' ? 'Switch to English' : 'Mudar para Português'}

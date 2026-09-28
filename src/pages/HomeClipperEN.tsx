@@ -21,9 +21,9 @@ export default function HomeClipperEN() {
         <div className="w-full max-w-5xl mx-auto px-4 flex items-center justify-center md:justify-start">
           <img 
             fetchPriority="high"
-            src="https://s3.talitapaixao.com/typebot/public/workspaces/cmr6myovi00001dnqy3r2x68x/typebots/cmrbdsbgy00051dnqxuoll93l/blocks/jg1lo0122z7g4l6ort43kbqz?v=1783473154163" 
-            alt="Logo CLIPSAAS" 
-            className="h-16 sm:h-16 md:h-16 object-contain drop-shadow-[0_2px_15px_rgba(0,0,0,1)]"
+            src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/imagens/logo%20clipshortpreto.png" 
+            alt="Logo ClipShort" 
+            className="h-12 sm:h-14 md:h-16 object-contain"
           />
         </div>
       </header>
@@ -161,7 +161,7 @@ export default function HomeClipperEN() {
                 </span>
               </div>
               
-              <h4 className="text-3xl md:text-4xl font-black text-white pt-4">YOUR OWN CLIPSAAS:</h4>
+              <h4 className="text-3xl md:text-4xl font-black text-white pt-4">YOUR OWN CLIPSHORT:</h4>
               
               <div className="flex flex-col md:flex-row items-center justify-center gap-6 md:gap-10 text-white">
                 <div className="text-center bg-white/10 p-6 rounded-3xl border border-white/10 w-full md:w-auto">
@@ -437,7 +437,7 @@ export default function HomeClipperEN() {
               </span>
             </div>
             
-            <h4 className="text-2xl md:text-3xl font-black text-white pt-2">YOUR OWN CLIPSAAS:</h4>
+            <h4 className="text-2xl md:text-3xl font-black text-white pt-2">YOUR OWN CLIPSHORT:</h4>
             
             <div className="flex flex-col items-center justify-center gap-2 text-white">
               <div className="text-center bg-white/10 p-4 rounded-2xl border border-white/10 w-full">
@@ -487,7 +487,7 @@ export default function HomeClipperEN() {
             </div>
             <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm">
               <h4 className="font-bold text-gray-900 text-lg">Can I create clips in languages other than English?</h4>
-              <p className="text-gray-600 mt-2 font-medium">Yes! CLIPSAAS works with video content in Spanish, Portuguese, French, German, and over 50+ languages with high transcription accuracy.</p>
+              <p className="text-gray-600 mt-2 font-medium">Yes! ClipShort works with video content in Spanish, Portuguese, French, German, and over 50+ languages with high transcription accuracy.</p>
             </div>
           </div>
         </section>
