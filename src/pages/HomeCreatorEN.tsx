@@ -177,7 +177,7 @@ export default function HomeCreatorEN() {
               
               <div className="flex flex-col md:flex-row items-center justify-center gap-6 md:gap-10 text-white">
                 <div className="text-center bg-white/10 p-6 rounded-3xl border border-white/10 w-full md:w-auto">
-                  <span className="text-5xl md:text-6xl font-black text-green-400 tracking-tighter">$27</span>
+                  <span className="text-5xl md:text-6xl font-black text-green-400 tracking-tighter">$17</span>
                   <p className="font-bold text-indigo-200 mt-2 uppercase tracking-widest text-sm">(One-Time Lifetime Payment)</p>
                 </div>
               </div>
@@ -371,7 +371,7 @@ export default function HomeCreatorEN() {
             <div className="flex flex-col items-center justify-center pt-1 sm:pt-2">
               <span className="text-gray-500 font-bold uppercase tracking-widest text-[10px] sm:text-xs md:text-sm mb-0.5 sm:mb-1">Special Batch Offer</span>
               <span className="text-[4rem] sm:text-6xl md:text-8xl font-black text-gray-900 tracking-tighter leading-none">
-                $27
+                $17
               </span>
             </div>
             
@@ -391,7 +391,7 @@ export default function HomeCreatorEN() {
             
             <div className="flex flex-col items-center justify-center gap-2 text-white">
               <div className="text-center bg-white/10 p-4 rounded-2xl border border-white/10 w-full">
-                <span className="text-4xl md:text-5xl font-black text-green-400 tracking-tighter">$27</span>
+                <span className="text-4xl md:text-5xl font-black text-green-400 tracking-tighter">$17</span>
                 <p className="font-bold text-indigo-200 mt-1 uppercase tracking-widest text-xs">(One-Time Lifetime Payment)</p>
               </div>
             </div>
@@ -404,7 +404,7 @@ export default function HomeCreatorEN() {
               className="w-full mx-auto block group"
             >
               <button className="w-full relative overflow-hidden bg-green-500 hover:bg-green-600 transition-all active:scale-95 text-white font-black text-lg sm:text-xl md:text-2xl py-3.5 sm:py-4 md:py-5 px-4 sm:px-6 rounded-xl sm:rounded-2xl shadow-xl shadow-green-500/20 flex items-center justify-center gap-2">
-                BUY NOW FOR $27
+                BUY NOW FOR $17
                 <ChevronRight className="w-5 h-5 sm:w-6 sm:h-6 md:w-8 md:h-8 group-hover:translate-x-1 transition-transform" />
               </button>
             </a>
@@ -428,8 +428,8 @@ export default function HomeCreatorEN() {
               <p className="text-gray-600 mt-2 font-medium">Yes! ClipShort is built specifically to digest 30-minute to 3-hour long videos and automatically extract the highest-engagement moments.</p>
             </div>
             <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm">
-              <h4 className="font-bold text-gray-900 text-lg">Is this really a one-time payment of $27?</h4>
-              <p className="text-gray-600 mt-2 font-medium">Yes! You pay $27 once and receive permanent lifetime access to the platform without any recurring monthly software subscriptions.</p>
+              <h4 className="font-bold text-gray-900 text-lg">Is this really a one-time payment of $17?</h4>
+              <p className="text-gray-600 mt-2 font-medium">Yes! You pay $17 once and receive permanent lifetime access to the platform without any recurring monthly software subscriptions.</p>
             </div>
             <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm">
               <h4 className="font-bold text-gray-900 text-lg">Can I edit the generated clips?</h4>
