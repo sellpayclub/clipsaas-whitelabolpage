@@ -7,6 +7,7 @@ import QuizEN from './pages/QuizEN';
 import HomeES from './pages/HomeES';
 import Quiz from './pages/Quiz';
 import MembersArea from './pages/MembersArea';
+import EnzoGabriel from './pages/EnzoGabriel';
 import { trackPixelEvent } from './pixel';
 
 export default function App() {
@@ -83,6 +84,11 @@ export default function App() {
 
   if (path === '/produtor') {
     return <HomeProdutorPT />;
+  }
+
+  // Enzo Gabriel VSL + Clipadores Delayed Sales Page route
+  if (path === '/enzogabriel' || path === '/enzo-gabriel') {
+    return <EnzoGabriel />;
   }
 
   // Default route is the Portuguese quiz

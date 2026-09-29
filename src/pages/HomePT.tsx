@@ -75,7 +75,7 @@ export default function App() {
           </a>
 
           <p className="text-center text-lg md:text-xl text-gray-700 leading-relaxed max-w-3xl mx-auto font-medium">
-            Receba o acesso online imediato, 100% pronto para uso sem precisar instalar nada, e garanta seu <strong className="text-indigo-600 underline decoration-indigo-200 underline-offset-4">Acesso vitalício à plataforma e uso ilimitado!</strong>
+            Receba o acesso com instalação simples com IA no seu computador ou VPS em minutos, e garanta seu <strong className="text-indigo-600 underline decoration-indigo-200 underline-offset-4">Acesso vitalício à plataforma e uso ilimitado!</strong>
           </p>
           
           <div className="grid sm:grid-cols-2 gap-4 max-w-3xl mx-auto pt-6">
@@ -312,23 +312,17 @@ export default function App() {
           <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-8 md:mb-12 text-center tracking-tight">O que você recebe:</h3>
           <div className="grid sm:grid-cols-2 gap-x-8 gap-y-4 sm:gap-y-6 max-w-4xl mx-auto">
             {[
-              "Acesso ONLINE imediato e vitalício à plataforma",
-              "Não precisa de VPS ou instalação, já está pronto para uso",
+              "Acesso vitalício à plataforma",
+              "Instalação simples com IA no seu computador ou VPS em minutos",
               "Chave API própria",
               "Uso vitalício",
-              "Funciona em qualquer computador ou celular"
+              "Funciona no seu computador ou VPS"
             ].map((item, i) => (
               <div key={i} className="flex items-center gap-4">
                 <CheckCircle2 className="w-7 h-7 text-indigo-400 shrink-0" />
                 <span className="text-gray-200 font-medium text-lg">{item}</span>
               </div>
             ))}
-          </div>
-          <div className="mt-10 md:mt-12 bg-gray-800/50 p-6 md:p-8 rounded-3xl text-center border border-gray-700 max-w-3xl mx-auto">
-            <p className="text-gray-300 text-lg md:text-xl font-medium leading-relaxed">
-              Tudo pronto.<br className="hidden md:block"/> Sem códigos, sem configurações complicadas, sem precisar instalar nada ou alugar VPS!
-              <span className="text-indigo-400 mt-3 md:mt-2 block text-base md:text-lg font-bold">Você receberá o acesso direto ao sistema online no seu e-mail, pronto para usar na mesma hora!</span>
-            </p>
           </div>
         </section>
 
@@ -528,7 +522,7 @@ export default function App() {
             </div>
             <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm">
               <h4 className="font-bold text-gray-900 text-lg">Preciso instalar algum programa?</h4>
-              <p className="text-gray-600 mt-2 font-medium">Não. O ClipShort funciona online, direto do navegador, no computador ou celular.</p>
+              <p className="text-gray-600 mt-2 font-medium">A instalação é simples com IA no seu computador ou VPS em minutos, com passo a passo prático e suporte.</p>
             </div>
             <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm">
               <h4 className="font-bold text-gray-900 text-lg">Posso editar os cortes gerados?</h4>
