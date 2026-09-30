@@ -15,7 +15,7 @@ import CountdownTimer from '../CountdownTimer';
 import LazyVideo from '../LazyVideo';
 
 export default function EnzoGabriel() {
-  const checkoutLink = "https://checkout.sellpay.com.br/c/59qn";
+  const [checkoutLink, setCheckoutLink] = useState("https://checkout.sellpay.com.br/c/59qn");
   
   // 11 minutes and 45 seconds = 705 seconds
   const DELAY_SECONDS = 11 * 60 + 45; // 705s
@@ -23,6 +23,15 @@ export default function EnzoGabriel() {
   const [isUnlocked, setIsUnlocked] = useState(false);
 
   useEffect(() => {
+    // Preserve UTMs and tracking parameters directly on checkout links
+    try {
+      const currentParams = new URLSearchParams(window.location.search);
+      const url = new URL("https://checkout.sellpay.com.br/c/59qn");
+      currentParams.forEach((val, key) => {
+        url.searchParams.set(key, val);
+      });
+      setCheckoutLink(url.toString());
+    } catch (_) {}
     // Clear any previous cached flags
     try {
       localStorage.removeItem('clipshort_enzogabriel_unlocked');
