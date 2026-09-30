@@ -101,7 +101,7 @@ export default function EnzoGabriel() {
           <div className="w-full max-w-4xl mx-auto aspect-video rounded-2xl md:rounded-3xl overflow-hidden shadow-2xl border-4 md:border-8 border-gray-900 bg-black relative">
             <iframe 
               className="w-full h-full bg-black"
-              src="https://play.tynk.ai/p/74986158-19d2-489f-bd90-8688974e5499" 
+              src="https://play.tynk.ai/p/f9e8ad88-7e9b-4dc1-ac62-ecd4eee6b45e" 
               title="Aula VSL ClipShort" 
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
               allowFullScreen
