@@ -23,7 +23,13 @@ export default function EnzoGabriel() {
   const [isUnlocked, setIsUnlocked] = useState(false);
 
   useEffect(() => {
-    // 1. Check URL parameters for instant preview/testing
+    // Clear any previous cached flags
+    try {
+      localStorage.removeItem('clipshort_enzogabriel_unlocked');
+      sessionStorage.removeItem('clipshort_enzogabriel_start_time');
+    } catch (_) {}
+
+    // Check URL parameters for instant preview/testing of the unlocked sales page
     const searchParams = new URLSearchParams(window.location.search);
     if (
       searchParams.get('show') === 'true' || 
@@ -35,34 +41,11 @@ export default function EnzoGabriel() {
       return;
     }
 
-    // 2. Check if already unlocked previously in localStorage
-    if (localStorage.getItem('clipshort_enzogabriel_unlocked') === 'true') {
-      setIsUnlocked(true);
-      return;
-    }
-
-    // 3. Track time elapsed in sessionStorage
-    const storageKey = 'clipshort_enzogabriel_start_time';
-    let startTime = parseInt(sessionStorage.getItem(storageKey) || '', 10);
-    
-    if (isNaN(startTime)) {
-      startTime = Date.now();
-      sessionStorage.setItem(storageKey, startTime.toString());
-    }
-
-    const elapsedSeconds = Math.floor((Date.now() - startTime) / 1000);
-
-    if (elapsedSeconds >= DELAY_SECONDS) {
-      setIsUnlocked(true);
-      localStorage.setItem('clipshort_enzogabriel_unlocked', 'true');
-      return;
-    }
-
-    const remainingMs = (DELAY_SECONDS - elapsedSeconds) * 1000;
+    // Normal visit: delay starts from 0 so the Enzo card is visible
+    setIsUnlocked(false);
     const timer = setTimeout(() => {
       setIsUnlocked(true);
-      localStorage.setItem('clipshort_enzogabriel_unlocked', 'true');
-    }, remainingMs);
+    }, DELAY_SECONDS * 1000);
 
     return () => clearTimeout(timer);
   }, []);
@@ -95,12 +78,12 @@ export default function EnzoGabriel() {
             AULA EXCLUSIVA LIBERADA
           </div>
 
-          <div className="space-y-4 md:space-y-6 max-w-4xl">
-            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-gray-900 leading-[1.18] tracking-tight">
+          <div className="space-y-3 sm:space-y-4 max-w-3xl">
+            <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-extrabold text-gray-900 leading-snug tracking-tight px-2">
               Aprenda Como Fazer uma Renda de <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 via-green-600 to-teal-600">7 a 12k</span> Apenas Postando Vídeos Sem Precisar Aparecer, Gravar ou Saber Editar..
             </h1>
             
-            <p className="text-lg sm:text-xl md:text-2xl text-gray-600 font-medium max-w-3xl mx-auto leading-relaxed">
+            <p className="text-sm sm:text-base md:text-lg text-gray-600 font-medium max-w-2xl mx-auto leading-relaxed px-2">
               Nova IA transforma vídeos longos em vários conteúdos curtos e editados prontos para você postar e receba monetização por views
             </p>
           </div>
@@ -122,9 +105,48 @@ export default function EnzoGabriel() {
             <span>Certifique-se de que o som está ligado. Assista com atenção!</span>
           </div>
 
-          {/* FAST ACTION CTA WHEN UNLOCKED (appears right under the video) */}
+          {/* Enzo Gabriel Card (Apenas durante o delay - desaparece quando o delay acabar) */}
+          {!isUnlocked && (
+            <div className="w-full max-w-xl mx-auto bg-white rounded-3xl p-6 sm:p-8 border border-gray-200/90 shadow-xl flex flex-col items-center gap-6 text-center mt-3 transition-all animate-fade-in">
+              <div className="relative w-full max-w-[280px] sm:max-w-[340px] aspect-square mx-auto">
+                <img 
+                  src="https://ekfkrwueqwpqakpsrsjt.supabase.co/storage/v1/object/public/imagens%20daniel/enzo.png" 
+                  alt="Enzo Gabriel" 
+                  className="w-full h-full rounded-2xl sm:rounded-3xl object-cover ring-4 ring-indigo-50 shadow-lg bg-gray-50"
+                  referrerPolicy="no-referrer"
+                  loading="eager"
+                />
+                <span className="absolute -bottom-2 -right-2 bg-green-500 text-white p-2 rounded-full ring-4 ring-white shadow-md">
+                  <CheckCircle2 className="w-5 h-5" />
+                </span>
+              </div>
+
+              <div className="space-y-3 w-full">
+                <div className="flex flex-col items-center gap-1.5">
+                  <h3 className="text-xl sm:text-2xl font-black text-gray-900">Enzo Gabriel</h3>
+                  <a 
+                    href="https://instagram.com/eusou.enzogabriel" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="text-sm font-bold text-indigo-600 hover:text-indigo-700 transition-colors"
+                  >
+                    @eusou.enzogabriel
+                  </a>
+                  <span className="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200 mt-1">
+                    <Sparkles className="w-3.5 h-3.5 text-emerald-600" /> +Bilhões de Views
+                  </span>
+                </div>
+
+                <p className="text-gray-700 text-base sm:text-lg leading-relaxed font-medium pt-2">
+                  Fiquei Milionário aos 21, conheci +30 países e aposentei meus pais sem precisar vender nada pra ninguém. Pela primeira vez decidi abrir e mostrar como eu fabrico Bilhões de visualizações todos os anos e coloco milhões no meu bolso com Monetização e Cortes feitos por IA de forma 100% automática. <span className="font-bold text-indigo-600">@eusou.enzogabriel</span>
+                </p>
+              </div>
+            </div>
+          )}
+
+          {/* FAST ACTION CTA WHEN UNLOCKED (appears right under the video & bio) */}
           {isUnlocked && (
-            <div className="w-full max-w-lg mx-auto pt-4 transition-all duration-700 transform animate-fade-in">
+            <div className="w-full max-w-lg mx-auto pt-2 transition-all duration-700 transform animate-fade-in">
               <a href="#pricing" onClick={scrollToPricing} className="block group cursor-pointer">
                 <button className="w-full relative overflow-hidden bg-green-500 hover:bg-green-600 transition-all active:scale-95 text-white font-black text-lg sm:text-xl md:text-2xl py-5 px-6 rounded-2xl shadow-xl shadow-green-500/30 flex items-center justify-center gap-3">
                   QUERO MEU ACESSO POR R$ 47
@@ -147,28 +169,28 @@ export default function EnzoGabriel() {
           <div className="space-y-16 md:space-y-24 pt-8 transition-opacity duration-1000 ease-in-out opacity-100">
             
             {/* CLIPADORES SECTION HERO */}
-            <section className="space-y-10 md:space-y-12 text-center flex flex-col items-center border-t border-gray-200 pt-12">
-              <div className="space-y-4 md:space-y-6 max-w-4xl">
+            <section className="space-y-8 md:space-y-10 text-center flex flex-col items-center border-t border-gray-200 pt-12">
+              <div className="space-y-3 sm:space-y-4 max-w-3xl">
                 <span className="bg-indigo-100 text-indigo-800 px-4 py-1.5 rounded-full text-xs sm:text-sm font-extrabold tracking-wider uppercase">
                   A Ferramenta Definitiva para Criadores e Clipadores
                 </span>
-                <h2 className="text-3xl md:text-5xl lg:text-6xl font-extrabold leading-[1.15] tracking-tight text-gray-900 px-2">
+                <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold leading-snug tracking-tight text-gray-900 px-2">
                   <span className="text-indigo-600">Seu próprio sistema</span> de cortes com IA, legendas automáticas e edição virais em minutos!
                 </h2>
-                <p className="text-xl md:text-2xl text-gray-600 font-medium">
+                <p className="text-base sm:text-lg md:text-xl text-gray-600 font-medium">
                   Acesso vitalício à plataforma e uso ilimitado.
                 </p>
               </div>
 
-              {/* YouTube / Vertical Format Video */}
-              <div className="w-[90vw] sm:w-[380px] max-w-[420px] aspect-[9/16] rounded-[3rem] overflow-hidden shadow-2xl border-[10px] sm:border-[12px] border-gray-900 bg-gray-900 relative">
-                {/* Fake Notch */}
-                <div className="absolute top-0 inset-x-0 h-7 sm:h-8 flex justify-center z-20 pointer-events-none">
-                  <div className="w-32 sm:w-40 h-7 sm:h-8 bg-gray-900 rounded-b-3xl"></div>
+              {/* YouTube / Sleek Modern Vertical Phone Mockup */}
+              <div className="w-[260px] sm:w-[280px] aspect-[9/16] rounded-[2.5rem] overflow-hidden shadow-2xl border-[5px] border-gray-900 bg-black relative">
+                {/* Dynamic Island / Sleek Pill */}
+                <div className="absolute top-2 inset-x-0 flex justify-center z-20 pointer-events-none">
+                  <div className="w-16 h-3.5 bg-gray-900 rounded-full"></div>
                 </div>
 
                 {/* Transparent overlay over top portion */}
-                <div className="absolute top-0 inset-x-0 h-24 z-10 bg-transparent"></div>
+                <div className="absolute top-0 inset-x-0 h-16 z-10 bg-transparent"></div>
                 
                 <iframe 
                   className="w-full h-full rounded-[2.2rem] bg-black"
