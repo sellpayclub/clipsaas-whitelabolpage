@@ -399,17 +399,17 @@ export default function App() {
                   Bônus 01 - Grátis
                 </span>
                 <h3 className="text-xl sm:text-2xl font-black text-gray-950 leading-tight">
-                  Masterclass: "Como Faturar até R$ 30.000,00 por mês com uma Agencia de CORTES virais"
+                  Como Monetizar páginas Facebook, TikTok e canal do YouTube em tempo recorde
                 </h3>
                 <p className="text-gray-600 text-sm sm:text-base leading-relaxed">
-                  Aprenda o passo a passo definitivo, do absoluto zero até o seu primeiro cliente, para montar uma agência lucrativa de cortes.
+                  Aprenda o método definitivo e as estratégias comprovadas para monetizar suas páginas e canais no Facebook, TikTok e YouTube em tempo recorde.
                 </p>
               </div>
               <div className="flex justify-center items-center pt-2">
                 <img 
                   loading="lazy" decoding="async"
-                  src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/imagens/bonus%201%20capa.png" 
-                  alt="Bônus 1 Capa" 
+                  src="https://ekfkrwueqwpqakpsrsjt.supabase.co/storage/v1/object/public/imagens%20daniel/capa2.%20bonus.png" 
+                  alt="Bônus 1 - Como Monetizar páginas Facebook, TikTok e canal do YouTube em tempo recorde" 
                   className="w-full max-h-[350px] object-contain rounded-2xl shadow-md border border-gray-100"
                   referrerPolicy="no-referrer"
                 />
@@ -423,7 +423,7 @@ export default function App() {
                   Bônus 02 - Grátis
                 </span>
                 <h3 className="text-xl sm:text-2xl font-black text-gray-950 leading-tight">
-                  Como ganhar dinheiro com cortes virais
+                  Guia Completo: Como ganhar dinheiro com cortes virais
                 </h3>
                 <p className="text-gray-600 text-sm sm:text-base leading-relaxed">
                   Aprenda todas as formas de lucrar usando a plataforma de cortes e potencialize seus ganhos na internet.
@@ -432,8 +432,8 @@ export default function App() {
               <div className="flex justify-center items-center pt-2">
                 <img 
                   loading="lazy" decoding="async"
-                  src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/imagens/bonus2.png" 
-                  alt="Bônus 2 Capa" 
+                  src="https://ekfkrwueqwpqakpsrsjt.supabase.co/storage/v1/object/public/imagens%20daniel/capa1bonus%20como%20ganhar.png" 
+                  alt="Bônus 2 - Guia Completo Como Ganhar Dinheiro com Cortes" 
                   className="w-full max-h-[350px] object-contain rounded-2xl shadow-md border border-gray-100"
                   referrerPolicy="no-referrer"
                 />
