@@ -192,7 +192,7 @@ export default function App() {
                 <div className="w-3 h-3 rounded-full bg-amber-400"></div>
                 <div className="w-3 h-3 rounded-full bg-green-400"></div>
               </div>
-              <LazyVideo videoClassName="w-full h-auto aspect-video bg-black object-cover" src="https://lfrzmaacaxvzjbyqhvuf.supabase.co/storage/v1/object/public/videos/clips.mp4" />
+              <LazyVideo videoClassName="w-full h-auto aspect-video bg-black object-cover" src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/imagens/clipsaas/video%20animacao%20clipshort%20gerando%20video.mov" />
             </div>
           </div>
         </section>
@@ -284,7 +284,7 @@ export default function App() {
                 <p className="text-gray-600 font-medium text-lg md:text-xl leading-relaxed">Acesse a plataforma de qualquer dispositivo. Crie, edite e exporte seus vídeos virais com a mesma facilidade tanto no desktop quanto no mobile.</p>
               </div>
               <div className="w-full lg:w-1/2 flex items-center justify-center relative overflow-hidden p-6 md:p-8">
-                <img src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/imagens/clipsaas/mockup.png" alt="Use pelo celular ou computador" className="w-full h-auto object-contain max-h-[400px] hover:scale-105 transition-transform duration-500" />
+                <img src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/imagens/clipsaas/clipshort%20mockup1.png" alt="Use pelo celular ou computador" className="w-full h-auto object-contain max-h-[400px] hover:scale-105 transition-transform duration-500" loading="eager" />
               </div>
             </div>
           </div>
@@ -407,11 +407,10 @@ export default function App() {
               </div>
               <div className="flex justify-center items-center pt-2">
                 <img 
-                  loading="lazy" decoding="async"
                   src="https://ekfkrwueqwpqakpsrsjt.supabase.co/storage/v1/object/public/imagens%20daniel/capa2.%20bonus.png" 
                   alt="Bônus 1 - Como Monetizar páginas Facebook, TikTok e canal do YouTube em tempo recorde" 
                   className="w-full max-h-[350px] object-contain rounded-2xl shadow-md border border-gray-100"
-                  referrerPolicy="no-referrer"
+                  loading="eager"
                 />
               </div>
             </div>
@@ -431,11 +430,10 @@ export default function App() {
               </div>
               <div className="flex justify-center items-center pt-2">
                 <img 
-                  loading="lazy" decoding="async"
                   src="https://ekfkrwueqwpqakpsrsjt.supabase.co/storage/v1/object/public/imagens%20daniel/capa1bonus%20como%20ganhar.png" 
                   alt="Bônus 2 - Guia Completo Como Ganhar Dinheiro com Cortes" 
                   className="w-full max-h-[350px] object-contain rounded-2xl shadow-md border border-gray-100"
-                  referrerPolicy="no-referrer"
+                  loading="eager"
                 />
               </div>
             </div>

@@ -51,7 +51,7 @@ export default function HomeClipperEN() {
 
           {/* Video Demonstration (16:9 Format with Big Red Play Button) */}
           <VideoPlayerWithPlayButton 
-            src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/VIDEOS%20CORTES/video%2001%20clipsaas.mp4"
+            src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/imagens/clipsaas/video%20animacao%20clipshort%20gerando%20video.mov"
           />
 
           <a 
@@ -213,7 +213,7 @@ export default function HomeClipperEN() {
                 muted 
                 playsInline 
                 className="w-full h-auto aspect-video bg-black object-cover"
-                src="https://lfrzmaacaxvzjbyqhvuf.supabase.co/storage/v1/object/public/videos/clips.mp4"
+                src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/imagens/clipsaas/video%20animacao%20clipshort%20gerando%20video.mov"
               ></video>
             </div>
           </div>
@@ -304,7 +304,7 @@ export default function HomeClipperEN() {
                 <p className="text-gray-600 font-medium text-lg md:text-xl leading-relaxed">Access the platform from any web browser. Create, edit, and export your viral videos seamlessly on both desktop and smartphone.</p>
               </div>
               <div className="w-full lg:w-1/2 flex items-center justify-center relative overflow-hidden p-6 md:p-8">
-                <img src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/imagens/clipsaas/mockup.png" alt="Use on phone or computer" className="w-full h-auto object-contain max-h-[400px] hover:scale-105 transition-transform duration-500" />
+                <img src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/imagens/clipsaas/clipshort%20mockup1.png" alt="Use on phone or computer" className="w-full h-auto object-contain max-h-[400px] hover:scale-105 transition-transform duration-500" loading="eager" />
               </div>
             </div>
           </div>

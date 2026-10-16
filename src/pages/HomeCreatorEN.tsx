@@ -254,7 +254,7 @@ export default function HomeCreatorEN() {
                 <p className="text-gray-600 font-medium text-lg md:text-xl leading-relaxed">Access your clipping dashboard anywhere. Generate clips right from your phone after recording or manage bulk exports on desktop.</p>
               </div>
               <div className="w-full lg:w-1/2 flex items-center justify-center relative overflow-hidden p-6 md:p-8">
-                <img src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/imagens/clipsaas/mockup.png" alt="Use on phone or computer" className="w-full h-auto object-contain max-h-[400px] hover:scale-105 transition-transform duration-500" />
+                <img src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/imagens/clipsaas/clipshort%20mockup1.png" alt="Use on phone or computer" className="w-full h-auto object-contain max-h-[400px] hover:scale-105 transition-transform duration-500" loading="eager" />
               </div>
             </div>
           </div>

@@ -21,6 +21,7 @@ export default function EnzoGabriel() {
   const DELAY_SECONDS = 11 * 60 + 45; // 705s
 
   const [isUnlocked, setIsUnlocked] = useState(false);
+  const [useBackupVideo, setUseBackupVideo] = useState(false);
 
   useEffect(() => {
     // Preserve UTMs and tracking parameters directly on checkout links
@@ -32,28 +33,28 @@ export default function EnzoGabriel() {
       });
       setCheckoutLink(url.toString());
     } catch (_) {}
-    // Clear any previous cached flags
-    try {
-      localStorage.removeItem('clipshort_enzogabriel_unlocked');
-      sessionStorage.removeItem('clipshort_enzogabriel_start_time');
-    } catch (_) {}
 
-    // Check URL parameters for instant preview/testing of the unlocked sales page
+    // Check URL parameters or saved state for preview/testing
     const searchParams = new URLSearchParams(window.location.search);
-    if (
+    const hasPreviewParam = 
       searchParams.get('show') === 'true' || 
       searchParams.get('preview') === 'true' || 
       searchParams.get('liberar') === 'true' ||
-      searchParams.get('test') === 'true'
-    ) {
-      setIsUnlocked(true);
-      return;
-    }
+      searchParams.get('test') === 'true';
 
-    // Normal visit: delay starts from 0 so the Enzo card is visible
-    setIsUnlocked(false);
+    try {
+      if (hasPreviewParam || localStorage.getItem('clipshort_enzogabriel_unlocked') === 'true') {
+        setIsUnlocked(true);
+        return;
+      }
+    } catch (_) {}
+
+    // Normal visit: timer to unlock
     const timer = setTimeout(() => {
       setIsUnlocked(true);
+      try {
+        localStorage.setItem('clipshort_enzogabriel_unlocked', 'true');
+      } catch (_) {}
     }, DELAY_SECONDS * 1000);
 
     return () => clearTimeout(timer);
@@ -99,19 +100,38 @@ export default function EnzoGabriel() {
 
           {/* Main 16:9 VSL Video */}
           <div className="w-full max-w-4xl mx-auto aspect-video rounded-2xl md:rounded-3xl overflow-hidden shadow-2xl border-4 md:border-8 border-gray-900 bg-black relative">
-            <iframe 
-              className="w-full h-full bg-black"
-              src="https://play.tynk.ai/p/f9e8ad88-7e9b-4dc1-ac62-ecd4eee6b45e" 
-              title="Aula VSL ClipShort" 
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-              allowFullScreen
-            ></iframe>
+            {!useBackupVideo ? (
+              <iframe 
+                className="w-full h-full bg-black"
+                src="https://play.tynk.ai/p/f9e8ad88-7e9b-4dc1-ac62-ecd4eee6b45e" 
+                title="Aula VSL ClipShort" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowFullScreen
+              ></iframe>
+            ) : (
+              <video 
+                controls 
+                autoPlay 
+                playsInline
+                className="w-full h-full bg-black object-contain"
+                src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/VIDEOS%20CORTES/video%2001%20clipsaas.mp4"
+              />
+            )}
           </div>
 
-          {/* Sound Notification hint */}
-          <div className="flex items-center justify-center gap-2 text-gray-500 font-bold text-xs sm:text-sm uppercase tracking-wider">
-            <Volume2 className="w-4 h-4 text-indigo-600 animate-pulse" />
-            <span>Certifique-se de que o som está ligado. Assista com atenção!</span>
+          {/* Sound Notification hint & Player switch */}
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4 text-gray-500 font-bold text-xs sm:text-sm">
+            <div className="flex items-center gap-2">
+              <Volume2 className="w-4 h-4 text-indigo-600 animate-pulse" />
+              <span>Certifique-se de que o som está ligado. Assista com atenção!</span>
+            </div>
+            <button 
+              type="button"
+              onClick={() => setUseBackupVideo(!useBackupVideo)}
+              className="text-xs text-indigo-600 hover:text-indigo-800 underline font-semibold transition-colors cursor-pointer"
+            >
+              {useBackupVideo ? "Voltar ao Player Tynk" : "Vídeo não carregou? Clique aqui para o player direto"}
+            </button>
           </div>
 
           {/* Enzo Gabriel Card (Apenas durante o delay - desaparece quando o delay acabar) */}
@@ -122,7 +142,6 @@ export default function EnzoGabriel() {
                   src="https://ekfkrwueqwpqakpsrsjt.supabase.co/storage/v1/object/public/imagens%20daniel/enzo.png" 
                   alt="Enzo Gabriel" 
                   className="w-full h-full rounded-2xl sm:rounded-3xl object-cover ring-4 ring-indigo-50 shadow-lg bg-gray-50"
-                  referrerPolicy="no-referrer"
                   loading="eager"
                 />
                 <span className="absolute -bottom-2 -right-2 bg-green-500 text-white p-2 rounded-full ring-4 ring-white shadow-md">
@@ -201,13 +220,10 @@ export default function EnzoGabriel() {
                 {/* Transparent overlay over top portion */}
                 <div className="absolute top-0 inset-x-0 h-16 z-10 bg-transparent"></div>
                 
-                <iframe 
-                  className="w-full h-full rounded-[2.2rem] bg-black"
-                  src="https://play.tynk.ai/p/e0886cb3-aa39-4a87-85b0-8b894609d6fd" 
-                  title="Demonstração do Software Clipadores" 
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                  allowFullScreen
-                ></iframe>
+                <LazyVideo 
+                  videoClassName="w-full h-full rounded-[2.2rem] object-cover bg-black"
+                  src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/imagens/clipsaas/formato-virais.mp4" 
+                />
               </div>
 
               <a href="#pricing" onClick={scrollToPricing} className="w-full max-w-md block mx-auto group cursor-pointer">
@@ -335,7 +351,7 @@ export default function EnzoGabriel() {
                     <div className="w-3 h-3 rounded-full bg-amber-400"></div>
                     <div className="w-3 h-3 rounded-full bg-green-400"></div>
                   </div>
-                  <LazyVideo videoClassName="w-full h-auto aspect-video bg-black object-cover" src="https://lfrzmaacaxvzjbyqhvuf.supabase.co/storage/v1/object/public/videos/clips.mp4" />
+                  <LazyVideo videoClassName="w-full h-auto aspect-video bg-black object-cover" src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/imagens/clipsaas/video%20animacao%20clipshort%20gerando%20video.mov" />
                 </div>
               </div>
             </section>
@@ -425,7 +441,7 @@ export default function EnzoGabriel() {
                     <p className="text-gray-600 font-medium text-lg md:text-xl leading-relaxed">Acesse a plataforma de qualquer dispositivo. Crie, edite e exporte seus vídeos virais com a mesma facilidade tanto no desktop quanto no mobile.</p>
                   </div>
                   <div className="w-full lg:w-1/2 flex items-center justify-center relative overflow-hidden p-6 md:p-8">
-                    <img src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/imagens/clipsaas/mockup.png" alt="Use pelo celular ou computador" className="w-full h-auto object-contain max-h-[400px] hover:scale-105 transition-transform duration-500" />
+                    <img src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/imagens/clipsaas/clipshort%20mockup1.png" alt="Use pelo celular ou computador" className="w-full h-auto object-contain max-h-[400px] hover:scale-105 transition-transform duration-500" loading="eager" />
                   </div>
                 </div>
               </div>
@@ -548,11 +564,10 @@ export default function EnzoGabriel() {
                   </div>
                   <div className="flex justify-center items-center pt-2">
                     <img 
-                      loading="lazy" decoding="async"
                       src="https://ekfkrwueqwpqakpsrsjt.supabase.co/storage/v1/object/public/imagens%20daniel/capa2.%20bonus.png" 
                       alt="Bônus 1 - Como Monetizar páginas Facebook, TikTok e canal do YouTube em tempo recorde" 
                       className="w-full max-h-[350px] object-contain rounded-2xl shadow-md border border-gray-100"
-                      referrerPolicy="no-referrer"
+                      loading="eager"
                     />
                   </div>
                 </div>
@@ -572,11 +587,10 @@ export default function EnzoGabriel() {
                   </div>
                   <div className="flex justify-center items-center pt-2">
                     <img 
-                      loading="lazy" decoding="async"
                       src="https://ekfkrwueqwpqakpsrsjt.supabase.co/storage/v1/object/public/imagens%20daniel/capa1bonus%20como%20ganhar.png" 
                       alt="Bônus 2 - Guia Completo Como Ganhar Dinheiro com Cortes" 
                       className="w-full max-h-[350px] object-contain rounded-2xl shadow-md border border-gray-100"
-                      referrerPolicy="no-referrer"
+                      loading="eager"
                     />
                   </div>
                 </div>
@@ -698,6 +712,24 @@ export default function EnzoGabriel() {
         )}
 
       </main>
+
+      {/* Floating preview toggle for testing */}
+      <div className="fixed bottom-3 right-3 z-50">
+        <button
+          type="button"
+          onClick={() => {
+            const next = !isUnlocked;
+            setIsUnlocked(next);
+            try {
+              if (next) localStorage.setItem('clipshort_enzogabriel_unlocked', 'true');
+              else localStorage.removeItem('clipshort_enzogabriel_unlocked');
+            } catch (_) {}
+          }}
+          className="bg-gray-900/85 hover:bg-black text-white text-[11px] font-bold px-3 py-1.5 rounded-full shadow-lg backdrop-blur-sm border border-white/20 transition-all opacity-75 hover:opacity-100 cursor-pointer flex items-center gap-1.5"
+        >
+          <span>{isUnlocked ? "👁️ Ocultar Oferta / Modo Vídeo" : "👁️ Ver Bônus e Oferta Completa"}</span>
+        </button>
+      </div>
     </div>
   );
 }

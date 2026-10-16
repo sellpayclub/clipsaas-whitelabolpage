@@ -91,7 +91,6 @@ export default function QuizEnzo() {
                     src="https://ekfkrwueqwpqakpsrsjt.supabase.co/storage/v1/object/public/imagens%20daniel/enzo.png" 
                     alt="Enzo Gabriel" 
                     className="w-full h-full rounded-3xl object-cover ring-4 ring-indigo-50 shadow-xl bg-gray-50"
-                    referrerPolicy="no-referrer"
                     loading="eager"
                   />
                   <span className="absolute -bottom-2 -right-2 bg-green-500 text-white p-2 rounded-full ring-4 ring-white shadow-md">

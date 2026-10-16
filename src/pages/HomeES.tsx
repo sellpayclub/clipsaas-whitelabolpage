@@ -50,7 +50,7 @@ export default function HomeES() {
           <div className="w-full max-w-4xl mx-auto rounded-3xl overflow-hidden shadow-2xl border-[8px] sm:border-[12px] border-gray-900 bg-gray-900 relative">
             <LazyVideo 
                videoClassName="w-full h-auto object-cover bg-black"
-               src="https://lfrzmaacaxvzjbyqhvuf.supabase.co/storage/v1/object/public/videos/clips.mp4"
+               src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/VIDEOS%20CORTES/video%2001%20clipsaas.mp4"
             />
           </div>
         </section>
@@ -275,7 +275,7 @@ export default function HomeES() {
                 <div className="w-3 h-3 rounded-full bg-amber-400"></div>
                 <div className="w-3 h-3 rounded-full bg-green-400"></div>
               </div>
-              <LazyVideo videoClassName="w-full h-auto aspect-video bg-black object-cover" src="https://lfrzmaacaxvzjbyqhvuf.supabase.co/storage/v1/object/public/videos/clips.mp4" />
+              <LazyVideo videoClassName="w-full h-auto aspect-video bg-black object-cover" src="https://lcbczyzedluaoxtuajoz.supabase.co/storage/v1/object/public/VIDEOS%20CORTES/video%2001%20clipsaas.mp4" />
             </div>
           </div>
         </section>
